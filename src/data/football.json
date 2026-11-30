@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-11-29T20:19:23.528Z",
+  "updatedUtc": "2026-11-30T03:16:19.078Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-11-29T20:19:23.213Z",
+      "updatedUtc": "2026-11-30T03:16:18.514Z",
       "matches": [
         {
           "id": "401915311",
@@ -2841,7 +2841,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-11-29T20:19:23.149Z",
+      "updatedUtc": "2026-11-30T03:16:18.591Z",
       "matches": [
         {
           "id": "401915551",
@@ -5681,7 +5681,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-11-29T20:19:23.367Z",
+      "updatedUtc": "2026-11-30T03:16:18.858Z",
       "matches": [
         {
           "id": "401879233",
@@ -7713,12 +7713,52 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+          "title": "VAR review: No Man City penalty vs. Arsenal was a big error",
+          "description": "VAR often causes controversy, but how are decisions made? Our resident ref, Andy Davies, explains all.",
+          "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753152_1296x729_16-9.jpg",
+          "publishedUtc": "2026-11-29T23:16:31Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50637693/maresca-waiting-apology-handball-decision-man-city-draw-arsenal",
+          "title": "Maresca 'waiting for apology' over handball decision in Man City's draw at Arsenal",
+          "description": "Enzo Maresca and Mikel Arteta react to the late handball controversy during Arsenal vs. Manchester City.",
+          "url": "https://www.espn.com/video/clip/_/id/50637693/maresca-waiting-apology-handball-decision-man-city-draw-arsenal",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/dm_261129_COM_SOC_Presser_Maresca_waiting_for_apology_over_handball_decision_in_Man_Citys_draw_at_Arsenal/dm_261129_COM_SOC_Presser_Maresca_waiting_for_apology_over_handball_decision_in_Man_Citys_draw_at_Arsenal.jpg",
+          "publishedUtc": "2026-11-29T21:49:00Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50630837/transfer-rumors-news-manchester-united-bassey",
+          "title": "Transfer rumors, news: Could Real Madrid's Endrick be on the move?",
+          "description": "AC Milan have made Real Madrid forward Endrick their top attacking target for January. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50630837/transfer-rumors-news-manchester-united-bassey",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0908/r1713127_1296x729_16-9.jpg",
+          "publishedUtc": "2026-11-29T20:35:14Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50636131/jurrien-timber-jeremy-doku-arsenal-man-city",
+          "title": "Jurriën Timber denies deliberate hair pull on Jérémy Doku in Arsenal-Man City draw",
+          "description": "Jurriën Timber has denied intentionally pulling Jérémy Doku's hair after the Arsenal defender avoided a red card during the Gunners' controversial 2-2 draw with Manchester City on Sunday.",
+          "url": "https://www.espn.com/soccer/story/_/id/50636131/jurrien-timber-jeremy-doku-arsenal-man-city",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753159_1296x729_16-9.jpg",
+          "publishedUtc": "2026-11-29T20:21:18Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50636077/erling-haaland-father-man-city-arsenal",
           "title": "Erling Haaland's father fumes at 'joke' VAR call in Man City vs. Arsenal",
           "description": "Erling Haaland's father, Aflie, has angrily hit out at the decision to not award Manchester City a penalty late on in their draw against Arsenal.",
           "url": "https://www.espn.com/soccer/story/_/id/50636077/erling-haaland-father-man-city-arsenal",
           "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753152_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-29T20:07:02Z",
+          "publishedUtc": "2026-11-29T20:16:18Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7728,17 +7768,7 @@
           "description": "Manchester City manager Enzo Maresca said he is \"waiting for an apology\" from Premier League referee group Pro Ref after his team was denied a stoppage-time penalty in a 2-2 draw against Arsenal on Sunday.",
           "url": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball",
           "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753149_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-29T20:07:08Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-          "title": "VAR review: No Man City penalty vs. Arsenal was a big error",
-          "description": "VAR often causes controversy, but how are decisions made? Our resident ref, Andy Davies, explains all.",
-          "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753152_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-29T20:03:25Z",
+          "publishedUtc": "2026-11-29T20:35:41Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7758,7 +7788,7 @@
           "description": "Mikel Arteta has admitted he was \"super worried\" that Arsenal would concede a late penalty against Manchester City as Viktor Gyökeres escaped censure for handball.",
           "url": "https://www.espn.com/soccer/story/_/id/50636048/mikel-arteta-arsenal-man-city-gyokeres",
           "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753154_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-29T19:51:50Z",
+          "publishedUtc": "2026-11-29T20:17:23Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7775,10 +7805,10 @@
         {
           "id": "https://www.espn.com/soccer/story/_/id/50634488/arsenal-man-city-referee-controversy-var-penalty-thriller-premier-league",
           "title": "Arsenal, Man City battle in thriller that'll be remembered for controversy",
-          "description": "Arsenal and Man City gave us a top-of-the-table thriller with lots to dig into -- instead everyone's talking about the referee.",
+          "description": "Arsenal and Man City gave us a top-of-the-table thriller with lots to dig into -- instead, everyone's talking about the referee.",
           "url": "https://www.espn.com/soccer/story/_/id/50634488/arsenal-man-city-referee-controversy-var-penalty-thriller-premier-league",
           "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753125_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-29T19:29:06Z",
+          "publishedUtc": "2026-11-29T20:54:47Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7808,7 +7838,7 @@
           "description": "Manchester City were denied a late penalty appeal in a 2-2 draw against Arsenal on Sunday in the Premier League.",
           "url": "https://www.espn.com/soccer/story/_/id/50634775/arsenal-draw-man-city-gianluigi-donnarumma",
           "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753126_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-29T19:57:50Z",
+          "publishedUtc": "2026-11-29T20:15:34Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7909,36 +7939,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50632805/iraola-backs-frimpong-own-goal-everton",
           "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1752945_594x334_16-9.jpg",
           "publishedUtc": "2026-11-29T15:41:57Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50632458/nicol-disappointed-liverpool-merseyside-derby-draw",
-          "title": "Nicol 'disappointed with Liverpool' in Merseyside derby draw",
-          "description": "Steve Nicol reacts to Liverpool's 1-1 draw with Everton in the Premier League.",
-          "url": "https://www.espn.com/video/clip/_/id/50632458/nicol-disappointed-liverpool-merseyside-derby-draw",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/dm_261129_COM_SOC_Analysis_Nicol_disappointed_with_Liverpool_in_Merseyside_derby_draw_20261129_GLOBAL/dm_261129_COM_SOC_Analysis_Nicol_disappointed_with_Liverpool_in_Merseyside_derby_draw_20261129_GLOBAL.jpg",
-          "publishedUtc": "2026-11-29T14:31:30Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401879229",
-          "title": "Everton hold Liverpool to a draw after Jeremie Frimpong own goal",
-          "description": "Liverpool's three-match winning run was brought to an end by Jeremie Frimpong's own-goal in a 1-1 draw with Everton in a frenetic Merseyside derby in the Premier League on Sunday.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401879229",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1752884_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-29T15:01:01Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50632276/everton-liverpool-merseyside-derby-frimpong",
-          "title": "Everton deny Liverpool in Merseyside derby draw after Frimpong own goal",
-          "description": "An own goal by Jeremie Frimpong ensured Liverpool and Everton played out a 1-1 draw in Sunday's Merseyside derby.",
-          "url": "https://www.espn.com/soccer/story/_/id/50632276/everton-liverpool-merseyside-derby-frimpong",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1752911_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-29T15:36:30Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -8687,7 +8687,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-11-29T20:19:23.423Z",
+      "updatedUtc": "2026-11-30T03:16:18.908Z",
       "matches": [
         {
           "id": "401882828",
@@ -9642,12 +9642,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
           },
           "venue": "Reale Arena, San Sebastian",
-          "status": "live",
+          "status": "finished",
           "score": {
-            "home": 0,
-            "away": 1
+            "home": 2,
+            "away": 4
           },
-          "note": "16'"
+          "note": "FT"
         },
         {
           "id": "401882792",
@@ -10404,19 +10404,36 @@
             },
             {
               "team": {
+                "id": "243",
+                "name": "Sevilla",
+                "abbreviation": "SEV",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+              },
+              "rank": 5,
+              "played": 14,
+              "won": 6,
+              "drawn": 4,
+              "lost": 4,
+              "gf": 22,
+              "ga": 22,
+              "gd": 0,
+              "points": 22
+            },
+            {
+              "team": {
                 "id": "89",
                 "name": "Real Sociedad",
                 "abbreviation": "RSO",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
               },
-              "rank": 5,
-              "played": 13,
+              "rank": 6,
+              "played": 14,
               "won": 7,
               "drawn": 1,
-              "lost": 5,
-              "gf": 23,
-              "ga": 23,
-              "gd": 0,
+              "lost": 6,
+              "gf": 25,
+              "ga": 27,
+              "gd": -2,
               "points": 22
             },
             {
@@ -10426,7 +10443,7 @@
                 "abbreviation": "RAC",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
               },
-              "rank": 6,
+              "rank": 7,
               "played": 14,
               "won": 6,
               "drawn": 2,
@@ -10443,7 +10460,7 @@
                 "abbreviation": "ATH",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
               },
-              "rank": 7,
+              "rank": 8,
               "played": 13,
               "won": 5,
               "drawn": 4,
@@ -10460,7 +10477,7 @@
                 "abbreviation": "ALA",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
               },
-              "rank": 8,
+              "rank": 9,
               "played": 14,
               "won": 5,
               "drawn": 4,
@@ -10468,23 +10485,6 @@
               "gf": 20,
               "ga": 19,
               "gd": 1,
-              "points": 19
-            },
-            {
-              "team": {
-                "id": "243",
-                "name": "Sevilla",
-                "abbreviation": "SEV",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
-              },
-              "rank": 9,
-              "played": 13,
-              "won": 5,
-              "drawn": 4,
-              "lost": 4,
-              "gf": 18,
-              "ga": 20,
-              "gd": -2,
               "points": 19
             },
             {
@@ -10678,6 +10678,16 @@
         }
       ],
       "news": [
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50637860/real-sociedad-vs-sevilla-game-highlights",
+          "title": "Real Sociedad vs. Sevilla - Game Highlights",
+          "description": "Watch the Game Highlights from Real Sociedad vs. Sevilla, 11/30/2026",
+          "url": "https://www.espn.com/video/clip/_/id/50637860/real-sociedad-vs-sevilla-game-highlights",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/2247eb4b-4f2d-42f0-8f00-780d7d4eaf81/2247eb4b-4f2d-42f0-8f00-780d7d4eaf81.jpg",
+          "publishedUtc": "2026-11-29T22:08:32Z",
+          "source": "ESPN",
+          "transfer": false
+        },
         {
           "id": "https://www.espn.com/video/clip/_/id/50635888/celta-vigo-vs-villarreal-game-highlights",
           "title": "Celta Vigo vs. Villarreal - Game Highlights",
@@ -10905,16 +10915,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50591117/being-best-player-world-means-me",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1125/dm_261125_COM_SOC_Presser_Bellingham_Being_the_best_player_in_the_world_means_nothing_to_me_20261125_GLOB/dm_261125_COM_SOC_Presser_Bellingham_Being_the_best_player_in_the_world_means_nothing_to_me_20261125_GLOB.jpg",
           "publishedUtc": "2026-11-25T08:52:10Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50576820/levante-vs-elche-game-highlights",
-          "title": "Levante vs. Elche - Game Highlights",
-          "description": "Watch the Game Highlights from Levante vs. Elche, 11/23/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50576820/levante-vs-elche-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1123/2604c537-9eeb-47e5-a1d1-f8c889360f1a/2604c537-9eeb-47e5-a1d1-f8c889360f1a.jpg",
-          "publishedUtc": "2026-11-23T22:03:25Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -11661,7 +11661,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-11-29T20:19:23.323Z",
+      "updatedUtc": "2026-11-30T03:16:18.688Z",
       "matches": [
         {
           "id": "401874980",
@@ -12808,12 +12808,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
           },
           "venue": "Giuseppe Sinigaglia, Como",
-          "status": "live",
+          "status": "finished",
           "score": {
-            "home": 0,
+            "home": 3,
             "away": 0
           },
-          "note": "32'"
+          "note": "FT"
         },
         {
           "id": "401875095",
@@ -13513,12 +13513,29 @@
             },
             {
               "team": {
+                "id": "2572",
+                "name": "Como",
+                "abbreviation": "COMO",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
+              },
+              "rank": 4,
+              "played": 13,
+              "won": 9,
+              "drawn": 2,
+              "lost": 2,
+              "gf": 23,
+              "ga": 10,
+              "gd": 13,
+              "points": 29
+            },
+            {
+              "team": {
                 "id": "103",
                 "name": "Milan",
                 "abbreviation": "MIL",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
               },
-              "rank": 4,
+              "rank": 5,
               "played": 12,
               "won": 8,
               "drawn": 3,
@@ -13527,23 +13544,6 @@
               "ga": 14,
               "gd": 14,
               "points": 27
-            },
-            {
-              "team": {
-                "id": "2572",
-                "name": "Como",
-                "abbreviation": "COMO",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
-              },
-              "rank": 5,
-              "played": 12,
-              "won": 8,
-              "drawn": 2,
-              "lost": 2,
-              "gf": 20,
-              "ga": 10,
-              "gd": 10,
-              "points": 26
             },
             {
               "team": {
@@ -13570,13 +13570,13 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
               },
               "rank": 7,
-              "played": 12,
+              "played": 13,
               "won": 6,
               "drawn": 3,
-              "lost": 3,
+              "lost": 4,
               "gf": 19,
-              "ga": 12,
-              "gd": 7,
+              "ga": 15,
+              "gd": 4,
               "points": 21
             },
             {
@@ -13804,6 +13804,16 @@
         }
       ],
       "news": [
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
+          "title": "Randal Kolo Muani sent off for striking player as Juventus lose 3-0 at Como",
+          "description": "Juventus forward Randal Kolo Muani was sent off in the fifth minute for slapping Como defender Álex Valle in the face in a Serie A match on Sunday.",
+          "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753272_1296x729_16-9.jpg",
+          "publishedUtc": "2026-11-29T22:42:25Z",
+          "source": "ESPN",
+          "transfer": false
+        },
         {
           "id": "https://www.espn.com/soccer/story/_/id/50603870/cesc-fabregas-barcelona-como-hansi-flick",
           "title": "Cesc Fàbregas plays down Barcelona links, pledges immediate future to Como",
@@ -14033,16 +14043,6 @@
           "publishedUtc": "2026-10-30T18:36:04Z",
           "source": "ESPN",
           "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50312487/top-20-soccer-teams-world-ranked",
-          "title": "Global power ranking: The top 20 soccer teams in the world, ranked!",
-          "description": "If we look beyond the Premier League and beyond those who qualified for the Champions League, which are the best teams in the world?",
-          "url": "https://www.espn.com/soccer/story/_/id/50312487/top-20-soccer-teams-world-ranked",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1030/r1738425_1296x729_16-9.jpg",
-          "publishedUtc": "2026-10-30T12:06:05Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -14792,7 +14792,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-11-29T20:19:23.283Z",
+      "updatedUtc": "2026-11-30T03:16:18.771Z",
       "matches": [
         {
           "id": "401884746",
@@ -15651,12 +15651,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
           },
           "venue": "Signal Iduna Park, Aue",
-          "status": "live",
+          "status": "finished",
           "score": {
             "home": 1,
             "away": 2
           },
-          "note": "88'"
+          "note": "FT"
         },
         {
           "id": "401884718",
@@ -16211,13 +16211,13 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
               },
               "rank": 1,
-              "played": 10,
+              "played": 11,
               "won": 7,
               "drawn": 3,
-              "lost": 0,
-              "gf": 17,
-              "ga": 7,
-              "gd": 10,
+              "lost": 1,
+              "gf": 18,
+              "ga": 9,
+              "gd": 9,
               "points": 24
             },
             {
@@ -16279,14 +16279,14 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
               },
               "rank": 5,
-              "played": 10,
-              "won": 6,
+              "played": 11,
+              "won": 7,
               "drawn": 1,
               "lost": 3,
-              "gf": 24,
-              "ga": 17,
-              "gd": 7,
-              "points": 19
+              "gf": 26,
+              "ga": 18,
+              "gd": 8,
+              "points": 22
             },
             {
               "team": {
@@ -16513,6 +16513,16 @@
         }
       ],
       "news": [
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50636837/manuel-neuer-bayern-munich",
+          "title": "Bayern Munich's Manuel Neuer hints at retirement at the end of the season",
+          "description": "Bayern Munich goalkeeper Manuel Neuer has indicated he will retire at the end of the season, bringing to an end a career which shaped how modern goalkeepers play.",
+          "url": "https://www.espn.com/soccer/story/_/id/50636837/manuel-neuer-bayern-munich",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753192_1296x729_16-9.jpg",
+          "publishedUtc": "2026-11-29T21:01:20Z",
+          "source": "ESPN",
+          "transfer": false
+        },
         {
           "id": "https://www.espn.com/soccer/story/_/id/50632536/bayern-munich-konrad-laimer-injury-bundesliga",
           "title": "Konrad Laimer needs surgery on ankle as Bayern Munich injuries add up",
@@ -16742,16 +16752,6 @@
           "publishedUtc": "2026-11-07T16:57:55Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50406508/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich",
-          "title": "Transfer rumors, news: Liverpool's Rio Ngumoha still a Bayern Munich target",
-          "description": "Bayern Munich still have Liverpool and England winger Rio Ngumoha firmly in their sights. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50406508/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1107/r1742332_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-20T15:50:35Z",
-          "source": "ESPN",
-          "transfer": true
         }
       ],
       "leaders": {
@@ -17498,7 +17498,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-11-29T20:19:23.449Z",
+      "updatedUtc": "2026-11-30T03:16:18.813Z",
       "matches": [
         {
           "id": "401876422",
@@ -18381,12 +18381,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
           },
           "venue": "Groupama Stadium, Lyon",
-          "status": "live",
+          "status": "finished",
           "score": {
             "home": 1,
-            "away": 1
+            "away": 3
           },
-          "note": "34'"
+          "note": "FT"
         },
         {
           "id": "401876378",
@@ -18840,29 +18840,12 @@
             },
             {
               "team": {
-                "id": "167",
-                "name": "Lyon",
-                "abbreviation": "LYON",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
-              },
-              "rank": 6,
-              "played": 11,
-              "won": 6,
-              "drawn": 2,
-              "lost": 3,
-              "gf": 16,
-              "ga": 9,
-              "gd": 7,
-              "points": 20
-            },
-            {
-              "team": {
                 "id": "2502",
                 "name": "Nice",
                 "abbreviation": "NICE",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png"
               },
-              "rank": 7,
+              "rank": 6,
               "played": 12,
               "won": 6,
               "drawn": 2,
@@ -18874,12 +18857,46 @@
             },
             {
               "team": {
+                "id": "167",
+                "name": "Lyon",
+                "abbreviation": "LYON",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
+              },
+              "rank": 7,
+              "played": 12,
+              "won": 6,
+              "drawn": 2,
+              "lost": 4,
+              "gf": 17,
+              "ga": 12,
+              "gd": 5,
+              "points": 20
+            },
+            {
+              "team": {
+                "id": "174",
+                "name": "Monaco",
+                "abbreviation": "MON",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
+              },
+              "rank": 8,
+              "played": 12,
+              "won": 5,
+              "drawn": 5,
+              "lost": 2,
+              "gf": 17,
+              "ga": 13,
+              "gd": 4,
+              "points": 20
+            },
+            {
+              "team": {
                 "id": "175",
                 "name": "Lens",
                 "abbreviation": "RCL",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
               },
-              "rank": 8,
+              "rank": 9,
               "played": 12,
               "won": 5,
               "drawn": 2,
@@ -18896,30 +18913,13 @@
                 "abbreviation": "TOU",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
               },
-              "rank": 9,
+              "rank": 10,
               "played": 12,
               "won": 4,
               "drawn": 5,
               "lost": 3,
               "gf": 19,
               "ga": 17,
-              "gd": 2,
-              "points": 17
-            },
-            {
-              "team": {
-                "id": "174",
-                "name": "Monaco",
-                "abbreviation": "MON",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
-              },
-              "rank": 10,
-              "played": 11,
-              "won": 4,
-              "drawn": 5,
-              "lost": 2,
-              "gf": 14,
-              "ga": 12,
               "gd": 2,
               "points": 17
             },
@@ -20037,7 +20037,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-11-29T20:19:23.181Z",
+      "updatedUtc": "2026-11-30T03:16:19.078Z",
       "matches": [
         {
           "id": "401861146",
@@ -23266,32 +23266,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-11-29T20:19:23.528Z",
+      "updatedUtc": "2026-11-30T03:16:19.023Z",
       "matches": [
-        {
-          "id": "761904",
-          "utc": "2026-10-26T01:00Z",
-          "phase": "Regular Season",
-          "home": {
-            "id": "18966",
-            "name": "LAFC",
-            "abbreviation": "LAFC",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png"
-          },
-          "away": {
-            "id": "187",
-            "name": "LA Galaxy",
-            "abbreviation": "LA",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/187.png"
-          },
-          "venue": "BMO Stadium, Los Angeles, California",
-          "status": "finished",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "note": "FT"
-        },
         {
           "id": "761907",
           "utc": "2026-10-28T23:30Z",
@@ -26483,7 +26459,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-11-29T20:19:23.233Z",
+      "updatedUtc": "2026-11-30T03:16:18.951Z",
       "matches": [
         {
           "id": "760415",
