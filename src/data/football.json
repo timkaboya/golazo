@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-04T06:49:18.553Z",
+  "updatedUtc": "2026-12-05T10:28:06.763Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-04T06:49:18.219Z",
+      "updatedUtc": "2026-12-05T10:28:06.406Z",
       "matches": [
         {
           "id": "401915311",
@@ -2841,7 +2841,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-04T06:49:18.409Z",
+      "updatedUtc": "2026-12-05T10:28:06.379Z",
       "matches": [
         {
           "id": "401915551",
@@ -4689,6 +4689,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50683300/marseille-levski-sofia-violence",
+          "title": "Marseille supporter investigated for violence after Levski Sofia clash",
+          "description": "A Marseille supporter was placed under investigation for violence following clashes between fans from the French league club and their Levski Sofia counterparts before a Europa League game.",
+          "url": "https://www.espn.com/soccer/story/_/id/50683300/marseille-levski-sofia-violence",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1754163_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T10:13:09Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50656071/marseille-levski-sofia-europa-league-fan-violence",
           "title": "Marseille, Levski Sofia violence prompts attempted murder investigation",
           "description": "Bulgarian prosecutors have started pre-trial proceedings for attempted murder on behalf of two Levski Sofia supporters who were seriously injured in clashes at a Europa League soccer match in Marseille last week.",
@@ -4914,16 +4924,6 @@
           "url": "http://www.espn.com/soccer/report/_/gameId/401915552",
           "imageUrl": "https://a.espncdn.com/photo/2026/1022/r1734718_1296x729_16-9.jpg",
           "publishedUtc": "2026-10-25T17:15:40Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401915553",
-          "title": "Crystal Palace forced to settle for draw at 10-man Besiktas",
-          "description": "Jean-Philippe Mateta scored on his first start since the opening day but Crystal Palace could not capitalise on a Besiktas red card to produce a winner in their 2-2 Europa League draw in Istanbul.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401915553",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1022/r1734735_1296x729_16-9.jpg",
-          "publishedUtc": "2026-10-22T21:34:00Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -5681,7 +5681,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-04T06:49:18.277Z",
+      "updatedUtc": "2026-12-05T10:28:06.641Z",
       "matches": [
         {
           "id": "401879233",
@@ -7753,6 +7753,166 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich",
+          "title": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
+          "description": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1205/r1755808_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-05T09:44:04Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
+          "title": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
+          "description": "Several clubs in the Premier League are reportedly looking to sign USMNT and Bayer Leverkusen's Malik Tillman. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755657_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T21:50:33Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50685491/newcastle-sunderland-tyne-wear-derby",
+          "title": "Newcastle boss told of Tyne-Wear derby importance at petrol station",
+          "description": "Mattias Jaissle has revealed how Newcastle fans stressed the importance of his first Tyne-Wear derby to him at the petrol station.",
+          "url": "https://www.espn.com/soccer/story/_/id/50685491/newcastle-sunderland-tyne-wear-derby",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755538_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T17:43:40Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50685164/arteta-frustrated-arsenal-run-draws-ahead-spurs-clash",
+          "title": "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash",
+          "description": "Arteta shares his frustration with Arsenal's run of four straight draws in all competitions as they prepare for the North London Derby with Tottenham in the Premier League.",
+          "url": "https://www.espn.com/video/clip/_/id/50685164/arteta-frustrated-arsenal-run-draws-ahead-spurs-clash",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_Arteta_frustrated_by_Arsenals_run_of_draws_ahead_of_Spurs_clash/dm_261204_Arteta_frustrated_by_Arsenals_run_of_draws_ahead_of_Spurs_clash.jpg",
+          "publishedUtc": "2026-12-04T16:23:11Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50684819/chelsea-xabi-alonso-premier-league-manager",
+          "title": "Chelsea boss Xabi Alonso dismisses job under threat: 'Paper talk than real talk'",
+          "description": "Xabi Alonso dismissed as \"paper talk\" any suggestion that his job could be under threat if Wednesday's win over Crystal Palace fails to spark an upturn in form.",
+          "url": "https://www.espn.com/soccer/story/_/id/50684819/chelsea-xabi-alonso-premier-league-manager",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755508_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T16:01:24Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50684750/bruno-fernandes-man-united-mauricio-pochettino",
+          "title": "Mauricio Pochettino warns Bruno Fernandes to watch his 'manners' with referees",
+          "description": "Mauricio Pochettino suggested Manchester United skipper Bruno Fernandes needs to improve his \"manners\" after nearly getting himself into trouble with officials this week.",
+          "url": "https://www.espn.com/soccer/story/_/id/50684750/bruno-fernandes-man-united-mauricio-pochettino",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755504_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T15:46:05Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around",
+          "title": "Pochettino says he doesn't have 'magic touch' to turn Man United around",
+          "description": "Mauricio Pochettino has said he doesn't have a \"magic touch\" and insists it will take time to turn things around at Manchester United.",
+          "url": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1202/r1754731_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T14:51:32Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50683882/james-maddison-tottenham-arsenal-north-london-derby",
+          "title": "James Maddison set to return for Tottenham in north London derby",
+          "description": "James Maddison should return to boost Tottenham for Sunday's north London derby with Arsenal.",
+          "url": "https://www.espn.com/soccer/story/_/id/50683882/james-maddison-tottenham-arsenal-north-london-derby",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755453_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T12:55:54Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50683669/fabian-hurzeler-brighton-premier-league-handball-grey-zone",
+          "title": "Fabian Hürzeler calls for Premier League clarity over handball 'grey zone'",
+          "description": "Brighton boss Fabian Hürzeler has called on the Premier League to address inconsistencies in the application of handball decisions, saying there is a lack of clarity over incidents in the \"grey zone.\"",
+          "url": "https://www.espn.com/soccer/story/_/id/50683669/fabian-hurzeler-brighton-premier-league-handball-grey-zone",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755446_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T12:15:21Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50683728/maresca-hopes-audio-var-gyokeres-handball-decision-released",
+          "title": "Maresca hopes audio of VAR's Gyökeres handball decision is released",
+          "description": "Enzo Maresca calls for the the release of the audio of VAR's decision-making process to not award Manchester City a late penalty against Arsenal.",
+          "url": "https://www.espn.com/video/clip/_/id/50683728/maresca-hopes-audio-var-gyokeres-handball-decision-released",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_Maresca_hopes_audio_of_VARs_Gyokeres_handball_decision_is_released/dm_261204_Maresca_hopes_audio_of_VARs_Gyokeres_handball_decision_is_released.jpg",
+          "publishedUtc": "2026-12-04T12:13:50Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50673819/manchester-united-premier-league-relegation-transfers-january",
+          "title": "Man United transfer targets assessed: Who could help avoid Premier League relegation?",
+          "description": "Manchester United are battling against relegation and need to use the January transfer window to land a center back, left back and forward. But which of those linked could work out?",
+          "url": "https://www.espn.com/soccer/story/_/id/50673819/manchester-united-premier-league-relegation-transfers-january",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1203/r1754975_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T12:10:57Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50683392/enzo-maresca-man-city-transfers",
+          "title": "Man City boss Enzo Maresca: Let fans hear audio of VAR decision-making",
+          "description": "Enzo Maresca wants fans to hear the discussion between officials during VAR decisions after the controversial draw between Manchester City and Arsenal.",
+          "url": "https://www.espn.com/soccer/story/_/id/50683392/enzo-maresca-man-city-transfers",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1013/r1730084_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T12:14:24Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50683079/erling-haaland-oli-mcburnie-player-month",
+          "title": "Erling Haaland backs Oli McBurnie for award, outscored by Hull striker",
+          "description": "Erling Haaland has pointed to Oli McBurnie to win the Premier League Player of the Month award, after he was outscored by the Hull City striker.",
+          "url": "https://www.espn.com/soccer/story/_/id/50683079/erling-haaland-oli-mcburnie-player-month",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755424_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T09:46:38Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50669348/premier-league-distance-data-sprinting-running-teams-ranked",
+          "title": "Premier League distance data: Does running equal winning?",
+          "description": "How much distance does every Premier League team run? All 20 teams ranked -- but does it really mean anything?",
+          "url": "https://www.espn.com/soccer/story/_/id/50669348/premier-league-distance-data-sprinting-running-teams-ranked",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755361_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T08:34:38Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50663565/arsenal-tottenham-hotspur-north-london-derby",
+          "title": "Why 200th Arsenal vs. Tottenham Hotspur clash is only 192nd North London derby",
+          "description": "Tottenham Hotspur host Arsenal on Sunday in the 200th competitive match between the two clubs. So why isn't it the 200th North London derby?",
+          "url": "https://www.espn.com/soccer/story/_/id/50663565/arsenal-tottenham-hotspur-north-london-derby",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1202/r1754478_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T08:44:30Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/49637958/arteta-alonso-iraola-tiny-basque-club-shaped-premier-league-top-bosses",
+          "title": "Arteta, Alonso, Iraola: Three Premier League managers all come from one tiny club",
+          "description": "Whether it be the Premier League, Champions League or World Cup, hiring a coach from Spain's northern coast is bringing clubs guaranteed success.",
+          "url": "https://www.espn.com/soccer/story/_/id/49637958/arteta-alonso-iraola-tiny-basque-club-shaped-premier-league-top-bosses",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0817/r1702904_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T08:28:15Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50679459/tottenham-roberto-de-zerbi-omar-marmoush-fulham",
           "title": "De Zerbi demands more from Marmoush after shot-shy Spurs held to draw",
           "description": "Tottenham coach Roberto De Zerbi said forward Omar Marmoush must find more belief in himself after his side again struggled in attack during a 1-1 draw with Fulham.",
@@ -7831,166 +7991,6 @@
           "publishedUtc": "2026-12-03T18:47:47Z",
           "source": "ESPN",
           "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50675960/bradley-barcola-liverpool-virgil-van-dijk",
-          "title": "Virgil van Dijk urges Bradley Barcola to find consistency after hero moment",
-          "description": "Bradley Barcola has been challenged to find the consistency required from Liverpool forwards after finally scoring his first Premier League goal.",
-          "url": "https://www.espn.com/soccer/story/_/id/50675960/bradley-barcola-liverpool-virgil-van-dijk",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1203/r1755087_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T16:10:38Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50674792/mauricio-pochettino-man-united-premier-league-relegation",
-          "title": "Mauricio Pochettino: Man United players getting 'microdoses' of preseason training",
-          "description": "Mauricio Pochettino is giving Manchester United players a crash course of \"micro-doses\" of preseason training to halt their slide towards relegation.",
-          "url": "https://www.espn.com/soccer/story/_/id/50674792/mauricio-pochettino-man-united-premier-league-relegation",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1203/r1755023_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T13:44:00Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50674438/marc-guehi-manchester-city-arsenal-premier-league",
-          "title": "Marc Guéhi: Arsenal draw a 'turning point' for Man City",
-          "description": "Marc Guéhi believes Manchester City turned a corner in Sunday's pulsating draw at Arsenal.",
-          "url": "https://www.espn.com/soccer/story/_/id/50674438/marc-guehi-manchester-city-arsenal-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1203/r1754996_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T12:46:36Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50674158/carlos-tevez-alex-ferguson-manchester-united-real-madrid",
-          "title": "Carlos Tevez reveals Real Madrid agreement, says Sir Alex Ferguson 'lied to my face'",
-          "description": "Former Manchester United striker Carlos Tevez has revealed how close he was to joining Real Madrid in 2009.",
-          "url": "https://www.espn.com/soccer/story/_/id/50674158/carlos-tevez-alex-ferguson-manchester-united-real-madrid",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1203/r1754989_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T12:03:01Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50674092/mauricio-pochettino-manchester-united-premier-league",
-          "title": "Mauricio Pochettino accepts 'reality' as poor start continues at Man United",
-          "description": "Mauricio Pochettino is not shying away from Manchester United's \"reality\" after his miserable start continued on a night when a fan in the stands handed under-fire chief executive Omar Berrada a mock P45.",
-          "url": "https://www.espn.com/soccer/story/_/id/50674092/mauricio-pochettino-manchester-united-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1203/r1754988_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T11:58:36Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50673749/nottingham-forest-pro-ref-premier-league",
-          "title": "Nottingham Forest to make Pro Ref complaint over decisions in Hull draw - sources",
-          "description": "Nottingham Forest will launch an official complaint to Pro Ref over several decisions in their 1-1 draw with Hull City sources have told ESPN.",
-          "url": "https://www.espn.com/soccer/story/_/id/50673749/nottingham-forest-pro-ref-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1203/r1754958_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T10:20:09Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50664059/pascal-gross-brighton-premier-league-dortmund-fpl",
-          "title": "How Brighton's Pascal Gross rose to become Premier League's best player this season",
-          "description": "He's among the Premier League's oldest players, had re-joined Brighton in an under-the-radar transfer, but is now one of the league's best performers. ESPN speaks to Gross himself to find out why.",
-          "url": "https://www.espn.com/soccer/story/_/id/50664059/pascal-gross-brighton-premier-league-dortmund-fpl",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1203/r1754952_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T13:27:13Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50673497/pro-ref-var-viktor-gyokeres-handball-man-city",
-          "title": "Pro Ref admits VAR error over Viktor Gyökeres handball in Arsenal-Man City - sources",
-          "description": "Pro Ref has accepted that Viktor Gyökeres' handball should have been sent for an on-field review by the VAR team, sources have told ESPN.",
-          "url": "https://www.espn.com/soccer/story/_/id/50673497/pro-ref-var-viktor-gyokeres-handball-man-city",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753107_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T09:28:19Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50664323/liverpool-manager-chelsea-andoni-iraola-xabi-alonso",
-          "title": "Were Liverpool right to pick Iraola over Alonso? A win over Chelsea would confirm it",
-          "description": "In an alternate universe, Chelsea boss Xabi Alonso may well have been in the away dugout at Stamford Bridge on Saturday when Liverpool visit. But did the club make the right call?",
-          "url": "https://www.espn.com/soccer/story/_/id/50664323/liverpool-manager-chelsea-andoni-iraola-xabi-alonso",
-          "imageUrl": "https://a.espncdn.com/photo/2026/0909/r1713656_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T08:52:36Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50673117/unai-emery-brian-madjo-aston-villa",
-          "title": "Aston Villa's Unai Emery hails Brian Madjo after record-breaking Everton winner",
-          "description": "Aston Villa boss Unai Emery believes Brian Madjo has taken a step forward after becoming the club's youngest ever Premier League goalscorer to earn a 2-1 win over Everton.",
-          "url": "https://www.espn.com/soccer/story/_/id/50673117/unai-emery-brian-madjo-aston-villa",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1203/r1754939_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T08:03:16Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players",
-          "title": "Luke Shaw: Man United players must 'look at themselves in the mirror'",
-          "description": "Luke Shaw said Manchester United's players must look themselves in the mirror after the club's disastrous start to the season continued with defeat at Newcastle.",
-          "url": "https://www.espn.com/soccer/story/_/id/50669078/luke-shaw-man-united-newcastle-players",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1203/r1754800_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T00:22:21Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league",
-          "title": "Manchester United are in free fall, and Mauricio Pochettino has no answers",
-          "description": "Manchester United's crisis has only deepened under head coach Mauricio Pochettino, whose historically poor start has compounded the club's relegation fears.",
-          "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1202/r1754789_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T00:14:33Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50668764/erling-haaland-enzo-maresca-man-city",
-          "title": "Maresca asks Haaland for leadership after becoming City's second-highest scorer",
-          "description": "Enzo Maresca hailed Erling Haaland for his leadership as much as his goals on another landmark night for the striker.",
-          "url": "https://www.espn.com/soccer/story/_/id/50668764/erling-haaland-enzo-maresca-man-city",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1202/r1754783_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T00:09:22Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50668403/bradley-barcola-andoni-iraola-liverpool-sunderland",
-          "title": "Andoni Iraola hails Bradley Barcola after Liverpool rescue act against Sunderland",
-          "description": "Andoni Iraola has heaped praise on Bradley Barcola after the Liverpool forward netted a 95th-minute winner in the Reds' 2-1 victory over Sunderland.",
-          "url": "https://www.espn.com/soccer/story/_/id/50668403/bradley-barcola-andoni-iraola-liverpool-sunderland",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1202/r1754760_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-02T23:52:10Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50668822/arteta-pissed-brentford-scored-late-equaliser",
-          "title": "Arteta 'pissed off' Brentford scored late equaliser",
-          "description": "Arsenal manager Mikel Arteta was \"pissed off\" to concede a late equaliser against Brentford in the Premier League",
-          "url": "https://www.espn.com/video/clip/_/id/50668822/arteta-pissed-brentford-scored-late-equaliser",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_Arteta_pissed_off_Brentford_scored_late_equaliser/dm_261202_Arteta_pissed_off_Brentford_scored_late_equaliser.jpg",
-          "publishedUtc": "2026-12-02T23:48:25Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50668758/chelsea-crystal-palace-xabi-alonso",
-          "title": "Chelsea, Alonso get needed 'release' after dramatic comeback ends slump",
-          "description": "Xabi Alonso spoke of a necessary \"release\" after Chelsea scored twice in stoppage time to come from behind to beat Crystal Palace 2-1 at Stamford Bridge.",
-          "url": "https://www.espn.com/soccer/story/_/id/50668758/chelsea-crystal-palace-xabi-alonso",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1202/r1754787_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T00:02:16Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -8224,6 +8224,18 @@
             "assists": 0
           },
           {
+            "id": "301525",
+            "name": "Rodrigo Muniz",
+            "team": {
+              "id": "370",
+              "name": "Fulham",
+              "abbreviation": "FUL",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
+            },
+            "goals": 4,
+            "assists": 0
+          },
+          {
             "id": "303748",
             "name": "Florian Wirtz",
             "team": {
@@ -8339,18 +8351,6 @@
               "name": "Ipswich Town",
               "abbreviation": "IPS",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
-            },
-            "goals": 3,
-            "assists": 1
-          },
-          {
-            "id": "288340",
-            "name": "Enzo Le Fée",
-            "team": {
-              "id": "366",
-              "name": "Sunderland",
-              "abbreviation": "SUN",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
             },
             "goals": 3,
             "assists": 1
@@ -8737,32 +8737,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-04T06:49:18.553Z",
+      "updatedUtc": "2026-12-05T10:28:06.691Z",
       "matches": [
-        {
-          "id": "401882817",
-          "utc": "2026-10-30T20:00Z",
-          "phase": "2026 27 Laliga",
-          "home": {
-            "id": "102",
-            "name": "Villarreal",
-            "abbreviation": "VIL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
-          },
-          "away": {
-            "id": "88",
-            "name": "Espanyol",
-            "abbreviation": "ESP",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
-          },
-          "venue": "Estadio de la Cerámica, Villarreal",
-          "status": "finished",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "note": "FT"
-        },
         {
           "id": "401882820",
           "utc": "2026-10-31T13:00Z",
@@ -9764,8 +9740,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
           },
           "venue": "Mendizorrotza, Vitoria-Gasteiz",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "finished",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "note": "FT"
         },
         {
           "id": "401882780",
@@ -10308,6 +10288,26 @@
           "note": "Scheduled"
         },
         {
+          "id": "401882761",
+          "utc": "2026-12-20T17:30Z",
+          "phase": "2026 27 Laliga",
+          "home": {
+            "id": "2922",
+            "name": "Getafe",
+            "abbreviation": "GET",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+          },
+          "away": {
+            "id": "1538",
+            "name": "Levante",
+            "abbreviation": "LEV",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
+          },
+          "venue": "Estadio Coliseum, Getafe",
+          "status": "upcoming",
+          "note": "Scheduled"
+        },
+        {
           "id": "401882763",
           "utc": "2026-12-20T20:00Z",
           "phase": "2026 27 Laliga",
@@ -10326,26 +10326,6 @@
           "venue": "Riazor, La Coruña",
           "status": "upcoming",
           "note": "Scheduled"
-        },
-        {
-          "id": "401882761",
-          "utc": "2026-12-20T20:00Z",
-          "phase": "2026 27 Laliga",
-          "home": {
-            "id": "2922",
-            "name": "Getafe",
-            "abbreviation": "GET",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
-          },
-          "away": {
-            "id": "1538",
-            "name": "Levante",
-            "abbreviation": "LEV",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
-          },
-          "venue": "Estadio Coliseum, Getafe",
-          "status": "upcoming",
-          "note": "TBD"
         },
         {
           "id": "401882765",
@@ -10476,12 +10456,29 @@
             },
             {
               "team": {
+                "id": "96",
+                "name": "Alavés",
+                "abbreviation": "ALA",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
+              },
+              "rank": 7,
+              "played": 15,
+              "won": 5,
+              "drawn": 5,
+              "lost": 5,
+              "gf": 22,
+              "ga": 21,
+              "gd": 1,
+              "points": 20
+            },
+            {
+              "team": {
                 "id": "87",
                 "name": "Racing",
                 "abbreviation": "RAC",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
               },
-              "rank": 7,
+              "rank": 8,
               "played": 14,
               "won": 6,
               "drawn": 2,
@@ -10498,7 +10495,7 @@
                 "abbreviation": "ATH",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
               },
-              "rank": 8,
+              "rank": 9,
               "played": 13,
               "won": 5,
               "drawn": 4,
@@ -10506,23 +10503,6 @@
               "gf": 19,
               "ga": 15,
               "gd": 4,
-              "points": 19
-            },
-            {
-              "team": {
-                "id": "96",
-                "name": "Alavés",
-                "abbreviation": "ALA",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
-              },
-              "rank": 9,
-              "played": 14,
-              "won": 5,
-              "drawn": 4,
-              "lost": 5,
-              "gf": 20,
-              "ga": 19,
-              "gd": 1,
               "points": 19
             },
             {
@@ -10550,14 +10530,14 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
               },
               "rank": 11,
-              "played": 14,
+              "played": 15,
               "won": 4,
-              "drawn": 4,
+              "drawn": 5,
               "lost": 6,
-              "gf": 14,
-              "ga": 14,
+              "gf": 16,
+              "ga": 16,
               "gd": 0,
-              "points": 16
+              "points": 17
             },
             {
               "team": {
@@ -10716,6 +10696,56 @@
         }
       ],
       "news": [
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50687057/alaves-vs-espanyol-game-highlights",
+          "title": "Alavés vs. Espanyol - Game Highlights",
+          "description": "Watch the Game Highlights from Alavés vs. Espanyol, 12/05/2026",
+          "url": "https://www.espn.com/video/clip/_/id/50687057/alaves-vs-espanyol-game-highlights",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/3da93e9b-9d77-4c29-849e-74ddcdcab420/3da93e9b-9d77-4c29-849e-74ddcdcab420.jpg",
+          "publishedUtc": "2026-12-04T22:19:53Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50684096/lamine-yamal-injury-barcelona-hansi-flick-la-liga",
+          "title": "Lamine Yamal injury absence 'not easy' for Barcelona - Hansi Flick",
+          "description": "Barcelona coach Hansi Flick says it will not be easy to manage December without Lamine Yamal after the forward was sidelined with a hamstring injury.",
+          "url": "https://www.espn.com/soccer/story/_/id/50684096/lamine-yamal-injury-barcelona-hansi-flick-la-liga",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755461_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T13:55:35Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50683595/real-madrid-federico-valverde-new-deal-2031",
+          "title": "Real Madrid captain Federico Valverde signs new contract, extends stay to 2031",
+          "description": "Real Madrid captain Federico Valverde has agreed a new contract which will run until 2031, the club confirmed on Friday.",
+          "url": "https://www.espn.com/soccer/story/_/id/50683595/real-madrid-federico-valverde-new-deal-2031",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0723/r1692747_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T11:41:47Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50683385/flick-do-more-protect-lamine-yamal",
+          "title": "Hislop: Flick must do more to protect Lamine Yamal",
+          "description": "Shaka Hislop discusses Lamine Yamal's latest hamstring injury and why Hansi Flick must better manage the youngster's workload after his second hamstring injury of the year.",
+          "url": "https://www.espn.com/video/clip/_/id/50683385/flick-do-more-protect-lamine-yamal",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_ANALYSIS_Hislop_Flick_must_do_more_to_protect_Lamine_Yamal_2026_12_4/dm_261204_COM_SOC_ANALYSIS_Hislop_Flick_must_do_more_to_protect_Lamine_Yamal_2026_12_4.jpg",
+          "publishedUtc": "2026-12-04T10:38:09Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/49637958/arteta-alonso-iraola-tiny-basque-club-shaped-premier-league-top-bosses",
+          "title": "Arteta, Alonso, Iraola: Three Premier League managers all come from one tiny club",
+          "description": "Whether it be the Premier League, Champions League or World Cup, hiring a coach from Spain's northern coast is bringing clubs guaranteed success.",
+          "url": "https://www.espn.com/soccer/story/_/id/49637958/arteta-alonso-iraola-tiny-basque-club-shaped-premier-league-top-bosses",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0817/r1702904_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T08:28:15Z",
+          "source": "ESPN",
+          "transfer": false
+        },
         {
           "id": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
           "title": "Yamal (hamstring) out for LaLiga leaders Barcelona until January",
@@ -10905,56 +10935,6 @@
           "publishedUtc": "2026-12-02T17:46:18Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50653722/frenkie-de-jong-injury-barcelona-team-news-updates",
-          "title": "Frenkie de Jong injury a 'bitter pill to swallow' for Barcelona - Hansi Flick",
-          "description": "Barcelona coach Hansi Flick said it's a \"bitter pill to swallow\" after losing Frenkie de Jong for upcoming games against Atlético Madrid and Manchester City.",
-          "url": "https://www.espn.com/soccer/story/_/id/50653722/frenkie-de-jong-injury-barcelona-team-news-updates",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753968_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-01T14:09:41Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50652416/aubameyang-barcelona-deportivo-goal-celebration-la-liga",
-          "title": "Pierre-Emerick Aubameyang won't apologise for celebrating against Barcelona",
-          "description": "Pierre-Emerick Aubameyang has explained why he celebrated his goal against former club Barcelona in Deportivo's 5-1 defeat to the LaLiga leaders on Sunday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50652416/aubameyang-barcelona-deportivo-goal-celebration-la-liga",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753907_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-01T10:47:20Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50647744/espanyol-vs-getafe-game-highlights",
-          "title": "Espanyol vs. Getafe - Game Highlights",
-          "description": "Watch the Game Highlights from Espanyol vs. Getafe, 12/01/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50647744/espanyol-vs-getafe-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1130/a2d8e485-e1d7-4a25-8ef6-632d2b616daf/a2d8e485-e1d7-4a25-8ef6-632d2b616daf.jpg",
-          "publishedUtc": "2026-11-30T22:06:52Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50637860/real-sociedad-vs-sevilla-game-highlights",
-          "title": "Real Sociedad vs. Sevilla - Game Highlights",
-          "description": "Watch the Game Highlights from Real Sociedad vs. Sevilla, 11/30/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50637860/real-sociedad-vs-sevilla-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/2247eb4b-4f2d-42f0-8f00-780d7d4eaf81/2247eb4b-4f2d-42f0-8f00-780d7d4eaf81.jpg",
-          "publishedUtc": "2026-11-29T22:08:32Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50635888/celta-vigo-vs-villarreal-game-highlights",
-          "title": "Celta Vigo vs. Villarreal - Game Highlights",
-          "description": "Watch the Game Highlights from Celta Vigo vs. Villarreal, 11/29/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50635888/celta-vigo-vs-villarreal-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/a94f2d0a-7fc4-435a-a58e-0bd475bd1512/a94f2d0a-7fc4-435a-a58e-0bd475bd1512.jpg",
-          "publishedUtc": "2026-11-29T19:33:01Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -11032,6 +11012,18 @@
             "assists": 5
           },
           {
+            "id": "318773",
+            "name": "Roberto Fernández",
+            "team": {
+              "id": "88",
+              "name": "Espanyol",
+              "abbreviation": "ESP",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
+            },
+            "goals": 8,
+            "assists": 0
+          },
+          {
             "id": "276652",
             "name": "Sergio Camello",
             "team": {
@@ -11056,16 +11048,16 @@
             "assists": 1
           },
           {
-            "id": "318773",
-            "name": "Roberto Fernández",
+            "id": "207236",
+            "name": "Lucas Boyé",
             "team": {
-              "id": "88",
-              "name": "Espanyol",
-              "abbreviation": "ESP",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
+              "id": "96",
+              "name": "Alavés",
+              "abbreviation": "ALA",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
             },
             "goals": 7,
-            "assists": 0
+            "assists": 1
           },
           {
             "id": "297373",
@@ -11102,18 +11094,6 @@
             },
             "goals": 6,
             "assists": 2
-          },
-          {
-            "id": "207236",
-            "name": "Lucas Boyé",
-            "team": {
-              "id": "96",
-              "name": "Alavés",
-              "abbreviation": "ALA",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
-            },
-            "goals": 6,
-            "assists": 1
           },
           {
             "id": "301684",
@@ -11334,18 +11314,6 @@
             "assists": 11
           },
           {
-            "id": "310452",
-            "name": "Arda Güler",
-            "team": {
-              "id": "86",
-              "name": "Real Madrid",
-              "abbreviation": "RMA",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-            },
-            "goals": 4,
-            "assists": 6
-          },
-          {
             "id": "367946",
             "name": "Javi Hernandez",
             "team": {
@@ -11355,6 +11323,18 @@
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
             },
             "goals": 0,
+            "assists": 7
+          },
+          {
+            "id": "310452",
+            "name": "Arda Güler",
+            "team": {
+              "id": "86",
+              "name": "Real Madrid",
+              "abbreviation": "RMA",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+            },
+            "goals": 4,
             "assists": 6
           },
           {
@@ -11699,7 +11679,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-04T06:49:18.383Z",
+      "updatedUtc": "2026-12-05T10:28:06.587Z",
       "matches": [
         {
           "id": "401874798",
@@ -12678,8 +12658,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
           },
           "venue": "Renato Dall'Ara, Bologna",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "finished",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "note": "FT"
         },
         {
           "id": "401874975",
@@ -13291,13 +13275,13 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
               },
               "rank": 2,
-              "played": 13,
+              "played": 14,
               "won": 10,
               "drawn": 3,
-              "lost": 0,
+              "lost": 1,
               "gf": 40,
-              "ga": 11,
-              "gd": 29,
+              "ga": 12,
+              "gd": 28,
               "points": 33
             },
             {
@@ -13370,12 +13354,29 @@
             },
             {
               "team": {
+                "id": "107",
+                "name": "Bologna",
+                "abbreviation": "BOL",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
+              },
+              "rank": 7,
+              "played": 14,
+              "won": 6,
+              "drawn": 4,
+              "lost": 4,
+              "gf": 18,
+              "ga": 15,
+              "gd": 3,
+              "points": 22
+            },
+            {
+              "team": {
                 "id": "111",
                 "name": "Juventus",
                 "abbreviation": "JUV",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
               },
-              "rank": 7,
+              "rank": 8,
               "played": 13,
               "won": 6,
               "drawn": 3,
@@ -13392,7 +13393,7 @@
                 "abbreviation": "NAP",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
               },
-              "rank": 8,
+              "rank": 9,
               "played": 13,
               "won": 5,
               "drawn": 4,
@@ -13400,23 +13401,6 @@
               "gf": 19,
               "ga": 14,
               "gd": 5,
-              "points": 19
-            },
-            {
-              "team": {
-                "id": "107",
-                "name": "Bologna",
-                "abbreviation": "BOL",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
-              },
-              "rank": 9,
-              "played": 13,
-              "won": 5,
-              "drawn": 4,
-              "lost": 4,
-              "gf": 17,
-              "ga": 15,
-              "gd": 2,
               "points": 19
             },
             {
@@ -13661,6 +13645,16 @@
           "transfer": false
         },
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50683044/january-transfer-window-close-premier-league-serie-laliga-bundesliga-ligue-1",
+          "title": "When does the 2027 January transfer window open and close for Premier League, more?",
+          "description": "Find out when the 2027 winter transfer window will close in the Premier League, LaLiga, Serie A, Bundesliga and Ligue 1.",
+          "url": "https://www.espn.com/soccer/story/_/id/50683044/january-transfer-window-close-premier-league-serie-laliga-bundesliga-ligue-1",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0904/r1711182_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T09:58:08Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "http://www.espn.com/soccer/report/_/gameId/401875019",
           "title": "Pulisic kept in check over 90 minutes as GK gaffe gifts Milan win",
           "description": "AC Milan are back up to fourth in Serie A as a glaring mistake from Cagliari goalkeeper Elia Caprile allowed the Ruben Amorim's side to claim a 1-0 win at the Unipol Domus on Monday.",
@@ -13837,16 +13831,6 @@
           "url": "http://www.espn.com/soccer/report/_/gameId/401875018",
           "imageUrl": "https://a.espncdn.com/photo/2026/1108/r1743002_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-08T17:59:07Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50393432/ruben-amorim-ac-milan-ferencvaros-uefa-europa-league",
-          "title": "'No excuses': Ruben Amorim slams team, questions himself after shock Milan loss",
-          "description": "AC Milan coach Ruben Amorim questioned himself and hit out at his team after a shock 2-0 home loss to Hungarian side Ferencvaros on Thursday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50393432/ruben-amorim-ac-milan-ferencvaros-uefa-europa-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1105/r1741805_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-05T23:46:09Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -14598,32 +14582,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-04T06:49:18.464Z",
+      "updatedUtc": "2026-12-05T10:28:06.495Z",
       "matches": [
-        {
-          "id": "401884746",
-          "utc": "2026-10-30T19:30Z",
-          "phase": "2026 27 German Bundesliga",
-          "home": {
-            "id": "10388",
-            "name": "Elversberg",
-            "abbreviation": "ELV",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png"
-          },
-          "away": {
-            "id": "2950",
-            "name": "Mainz",
-            "abbreviation": "M05",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png"
-          },
-          "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg",
-          "status": "finished",
-          "score": {
-            "home": 4,
-            "away": 1
-          },
-          "note": "FT"
-        },
         {
           "id": "401884753",
           "utc": "2026-10-31T14:30Z",
@@ -15481,8 +15441,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png"
           },
           "venue": "Allianz Arena, München",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "finished",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "note": "FT"
         },
         {
           "id": "401884712",
@@ -16011,12 +15975,29 @@
           "rows": [
             {
               "team": {
+                "id": "132",
+                "name": "Bayern",
+                "abbreviation": "MUN",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+              },
+              "rank": 1,
+              "played": 12,
+              "won": 7,
+              "drawn": 5,
+              "lost": 0,
+              "gf": 31,
+              "ga": 10,
+              "gd": 21,
+              "points": 26
+            },
+            {
+              "team": {
                 "id": "124",
                 "name": "Dortmund",
                 "abbreviation": "DOR",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
               },
-              "rank": 1,
+              "rank": 2,
               "played": 11,
               "won": 7,
               "drawn": 3,
@@ -16025,23 +16006,6 @@
               "ga": 9,
               "gd": 9,
               "points": 24
-            },
-            {
-              "team": {
-                "id": "132",
-                "name": "Bayern",
-                "abbreviation": "MUN",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
-              },
-              "rank": 2,
-              "played": 11,
-              "won": 6,
-              "drawn": 5,
-              "lost": 0,
-              "gf": 30,
-              "ga": 10,
-              "gd": 20,
-              "points": 23
             },
             {
               "team": {
@@ -16187,13 +16151,13 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png"
               },
               "rank": 11,
-              "played": 11,
+              "played": 12,
               "won": 3,
               "drawn": 4,
-              "lost": 4,
+              "lost": 5,
               "gf": 16,
-              "ga": 16,
-              "gd": 0,
+              "ga": 17,
+              "gd": -1,
               "points": 13
             },
             {
@@ -16320,6 +16284,36 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga",
+          "title": "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
+          "description": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 victory against promoted Paderborn on Friday.",
+          "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755681_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T23:31:35Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50687290/do-bayern-need-enter-transfer-market-victory-vs-paderborn",
+          "title": "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
+          "description": "Dan Thomas is joined by Steve Nicol, Shaka Hislop, Nedum Onuoha and Archie Rhind-Tutt to react to Bayern Munich 1-0 victory over Paderborn in the Bundesliga.",
+          "url": "https://www.espn.com/video/clip/_/id/50687290/do-bayern-need-enter-transfer-market-victory-vs-paderborn",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL.jpg",
+          "publishedUtc": "2026-12-04T22:56:01Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
+          "title": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
+          "description": "Several clubs in the Premier League are reportedly looking to sign USMNT and Bayer Leverkusen's Malik Tillman. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755657_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T21:50:33Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50664905/jobe-bellingham-borussia-dortmund-patrick-owomoyela",
           "title": "Dortmund legend Owomoyela: Matter of time before Bellingham's first Bundesliga goal",
           "description": "Borussia Dortmund legend Patrick Owomoyela has been impressed by Jobe Bellingham's development at the club and says it's only a matter of time before the fine margins go in his favour and he scores his first Bundesliga goal.",
@@ -16368,6 +16362,16 @@
           "publishedUtc": "2026-12-01T13:18:59Z",
           "source": "ESPN",
           "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50683044/january-transfer-window-close-premier-league-serie-laliga-bundesliga-ligue-1",
+          "title": "When does the 2027 January transfer window open and close for Premier League, more?",
+          "description": "Find out when the 2027 winter transfer window will close in the Premier League, LaLiga, Serie A, Bundesliga and Ligue 1.",
+          "url": "https://www.espn.com/soccer/story/_/id/50683044/january-transfer-window-close-premier-league-serie-laliga-bundesliga-ligue-1",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0904/r1711182_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T09:58:08Z",
+          "source": "ESPN",
+          "transfer": true
         },
         {
           "id": "https://www.espn.com/soccer/story/_/id/50644406/bayern-munich-michael-olise-luis-diaz-vincent-kompany",
@@ -16518,46 +16522,6 @@
           "publishedUtc": "2026-11-21T11:14:51Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50543079/harry-kane-injury-bayern-munich",
-          "title": "Ballon d'Or winner Harry Kane out a 'few months' after ankle injury",
-          "description": "Ballon d'Or winner Harry Kane is set to be out for several months after suffering a ligament tear in his left ankle during Bayern Munich's draw with Cologne.",
-          "url": "https://www.espn.com/soccer/story/_/id/50543079/harry-kane-injury-bayern-munich",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1120/r1748653_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-21T00:18:19Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50469742/transfer-rumors-news-man-united-balogun-freeman-pochettino",
-          "title": "Transfer rumors, news: Real Madrid tracking Bayern Munich star Michael Olise",
-          "description": "Real Madrid remain keen on Bayern Munich star Michael Olise. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50469742/transfer-rumors-news-man-united-balogun-freeman-pochettino",
-          "imageUrl": "https://a.espncdn.com/photo/2026/0822/r1705443_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-20T15:52:40Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50473322/borussia-dortmund-rheinmetall-sponsorship-arms-manufacturer",
-          "title": "Borussia Dortmund to end controversial sponsorship with arms manufacturer",
-          "description": "Borussia Dortmund says it won't renew a sponsorship deal with Germany's largest arms manufacturer Rheinmetall, which drew criticism from fans.",
-          "url": "https://www.espn.com/soccer/story/_/id/50473322/borussia-dortmund-rheinmetall-sponsorship-arms-manufacturer",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1113/r1745373_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-13T19:00:26Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50454088/10-best-ranking-top-soccer-players-november",
-          "title": "10 Best: Ranking the world's top men's soccer players ... again!",
-          "description": "Who is the best soccer player in the world at the November international break? ESPN's latest rankings are here.",
-          "url": "https://www.espn.com/soccer/story/_/id/50454088/10-best-ranking-top-soccer-players-november",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1112/r1744932_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-13T16:22:58Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -16585,6 +16549,18 @@
             },
             "goals": 10,
             "assists": 2
+          },
+          {
+            "id": "286831",
+            "name": "Michael Olise",
+            "team": {
+              "id": "132",
+              "name": "Bayern Munich",
+              "abbreviation": "MUN",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+            },
+            "goals": 7,
+            "assists": 3
           },
           {
             "id": "359793",
@@ -16630,18 +16606,6 @@
               "name": "RB Leipzig",
               "abbreviation": "RBL",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
-            },
-            "goals": 6,
-            "assists": 3
-          },
-          {
-            "id": "286831",
-            "name": "Michael Olise",
-            "team": {
-              "id": "132",
-              "name": "Bayern Munich",
-              "abbreviation": "MUN",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
             },
             "goals": 6,
             "assists": 3
@@ -17046,18 +17010,6 @@
             "assists": 4
           },
           {
-            "id": "222176",
-            "name": "Christopher Nkunku",
-            "team": {
-              "id": "11420",
-              "name": "RB Leipzig",
-              "abbreviation": "RBL",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
-            },
-            "goals": 6,
-            "assists": 3
-          },
-          {
             "id": "286831",
             "name": "Michael Olise",
             "team": {
@@ -17065,6 +17017,18 @@
               "name": "Bayern Munich",
               "abbreviation": "MUN",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+            },
+            "goals": 7,
+            "assists": 3
+          },
+          {
+            "id": "222176",
+            "name": "Christopher Nkunku",
+            "team": {
+              "id": "11420",
+              "name": "RB Leipzig",
+              "abbreviation": "RBL",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
             },
             "goals": 6,
             "assists": 3
@@ -17304,80 +17268,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-04T06:49:18.455Z",
+      "updatedUtc": "2026-12-05T10:28:06.542Z",
       "matches": [
-        {
-          "id": "401876421",
-          "utc": "2026-10-30T18:00Z",
-          "phase": "2026 27 Ligue 1",
-          "home": {
-            "id": "3236",
-            "name": "Le Havre AC",
-            "abbreviation": "HAC",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png"
-          },
-          "away": {
-            "id": "160",
-            "name": "PSG",
-            "abbreviation": "PSG",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
-          },
-          "venue": "Stade Océane, Le Havre",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 5
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401876416",
-          "utc": "2026-10-30T18:00Z",
-          "phase": "2026 27 Ligue 1",
-          "home": {
-            "id": "2502",
-            "name": "Nice",
-            "abbreviation": "NICE",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png"
-          },
-          "away": {
-            "id": "169",
-            "name": "Rennes",
-            "abbreviation": "REN",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png"
-          },
-          "venue": "Allianz Riviera, Nice",
-          "status": "finished",
-          "score": {
-            "home": 5,
-            "away": 2
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401876420",
-          "utc": "2026-10-30T20:05Z",
-          "phase": "2026 27 Ligue 1",
-          "home": {
-            "id": "166",
-            "name": "Lille",
-            "abbreviation": "LILL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png"
-          },
-          "away": {
-            "id": "175",
-            "name": "Lens",
-            "abbreviation": "RCL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
-          },
-          "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "note": "FT"
-        },
         {
           "id": "401876413",
           "utc": "2026-10-31T19:45Z",
@@ -18187,8 +18079,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
           },
           "venue": "Stadium Municipal de Toulouse, Toulouse",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "finished",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "note": "FT"
         },
         {
           "id": "401876384",
@@ -18543,14 +18439,14 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
               },
               "rank": 1,
-              "played": 12,
-              "won": 9,
+              "played": 13,
+              "won": 10,
               "drawn": 2,
               "lost": 1,
-              "gf": 27,
+              "gf": 29,
               "ga": 12,
-              "gd": 15,
-              "points": 29
+              "gd": 17,
+              "points": 32
             },
             {
               "team": {
@@ -18696,13 +18592,13 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
               },
               "rank": 10,
-              "played": 12,
+              "played": 13,
               "won": 4,
               "drawn": 5,
-              "lost": 3,
+              "lost": 4,
               "gf": 19,
-              "ga": 17,
-              "gd": 2,
+              "ga": 19,
+              "gd": 0,
               "points": 17
             },
             {
@@ -18846,6 +18742,16 @@
       ],
       "news": [
         {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401876378",
+          "title": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
+          "description": "Paris Saint-Germain extended their Ligue 1 winning streak to 10 games with a 2-0 victory at Toulouse on Friday, opening up a nine-point lead at the top.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401876378",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755707_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-05T00:38:51Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
           "title": "Luis Enrique reveals he has 'already finished' GTA VI",
           "description": "Luis Enrique reveals he has 'already finished' GTA VI when asked if its release could distract players",
@@ -18872,6 +18778,16 @@
           "url": "https://www.espn.com/soccer/story/_/id/50651521/transfer-rumors-news-liverpool-man-united-milan-fernandes-van-dijk",
           "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1754183_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-01T23:58:21Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50683044/january-transfer-window-close-premier-league-serie-laliga-bundesliga-ligue-1",
+          "title": "When does the 2027 January transfer window open and close for Premier League, more?",
+          "description": "Find out when the 2027 winter transfer window will close in the Premier League, LaLiga, Serie A, Bundesliga and Ligue 1.",
+          "url": "https://www.espn.com/soccer/story/_/id/50683044/january-transfer-window-close-premier-league-serie-laliga-bundesliga-ligue-1",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0904/r1711182_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T09:58:08Z",
           "source": "ESPN",
           "transfer": true
         },
@@ -19054,26 +18970,6 @@
           "publishedUtc": "2026-10-29T20:20:34Z",
           "source": "ESPN",
           "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50320065/psg-luis-enrique-vitinha-ballon-dor",
-          "title": "PSG's Luis Enrique: Vitinha deserved higher Ballon d'Or ranking",
-          "description": "Paris Saint-Germain boss Luis Enrique does not believe star midfielder Vitinha got the recognition he deserved in the Ballon d'Or rankings.",
-          "url": "https://www.espn.com/soccer/story/_/id/50320065/psg-luis-enrique-vitinha-ballon-dor",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1029/r1738175_1296x729_16-9.jpg",
-          "publishedUtc": "2026-10-29T18:19:07Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50309811/man-city-bayern-munich-como-sunderland-good-bad-lucky-european-soccer",
-          "title": "Man City, Bayern among the good, bad and lucky in Europe's top leagues",
-          "description": "We're a quarter of the way through the 2026-27 European season -- long enough to separate fact from fiction when it comes to from. Who's been lucky? Who's been good? Who's been both, or neither?",
-          "url": "https://www.espn.com/soccer/story/_/id/50309811/man-city-bayern-munich-como-sunderland-good-bad-lucky-european-soccer",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1029/r1738028_1296x729_16-9.jpg",
-          "publishedUtc": "2026-10-29T16:26:42Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -19151,6 +19047,18 @@
             "assists": 1
           },
           {
+            "id": "265869",
+            "name": "Ferran Torres",
+            "team": {
+              "id": "160",
+              "name": "Paris Saint-Germain",
+              "abbreviation": "PSG",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+            },
+            "goals": 6,
+            "assists": 1
+          },
+          {
             "id": "268720",
             "name": "Louis Mafouta",
             "team": {
@@ -19197,18 +19105,6 @@
             },
             "goals": 5,
             "assists": 8
-          },
-          {
-            "id": "265869",
-            "name": "Ferran Torres",
-            "team": {
-              "id": "160",
-              "name": "Paris Saint-Germain",
-              "abbreviation": "PSG",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
-            },
-            "goals": 5,
-            "assists": 1
           },
           {
             "id": "192015",
@@ -19820,7 +19716,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-04T06:49:18.524Z",
+      "updatedUtc": "2026-12-05T10:28:06.426Z",
       "matches": [
         {
           "id": "401861146",
@@ -23049,7 +22945,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-04T06:49:18.508Z",
+      "updatedUtc": "2026-12-05T10:28:06.763Z",
       "matches": [
         {
           "id": "761922",
@@ -24880,6 +24776,46 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50684937/los-angeles-fc-names-wilfried-nancy-manager",
+          "title": "Los Angeles FC names Wilfried Nancy manager after MLS playoffs exit",
+          "description": "Los Angeles FC has named Wilfried Nancy as its new manager the club announced on Friday.",
+          "url": "https://www.espn.com/soccer/story/_/id/50684937/los-angeles-fc-names-wilfried-nancy-manager",
+          "imageUrl": "https://a.espncdn.com/photo/2025/1221/r1592378_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T17:05:57Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50683842/what-went-wrong-lafc-season",
+          "title": "What went wrong for LAFC this season?",
+          "description": "Herc Gomez and Shaka Hislop discuss where LAFC fell short and what led to their early exit from the MLS playoffs.",
+          "url": "https://www.espn.com/video/clip/_/id/50683842/what-went-wrong-lafc-season",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_ANALYSIS_What_went_wrong_for_LAFC_this_season_2026_12_4/dm_261204_COM_SOC_ANALYSIS_What_went_wrong_for_LAFC_this_season_2026_12_4.jpg",
+          "publishedUtc": "2026-12-04T12:34:40Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50683824/how-much-does-mls-miss-star-foreign-players-playoffs",
+          "title": "How much does MLS miss its star foreign players in the playoffs?",
+          "description": "Herc Gomez and Shaka Hislop discuss the state of MLS as several of the league's biggest names are no longer involved in the playoffs.",
+          "url": "https://www.espn.com/video/clip/_/id/50683824/how-much-does-mls-miss-star-foreign-players-playoffs",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_ANALYSIS_How_much_does_MLS_miss_its_star_foreign_players_in_the_playoffs_2026_12_4/dm_261204_COM_SOC_ANALYSIS_How_much_does_MLS_miss_its_star_foreign_players_in_the_playoffs_2026_12_4.jpg",
+          "publishedUtc": "2026-12-04T12:33:57Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50676731/mls-playoff-conference-semifinals-predictions",
+          "title": "MLS conference semifinals predictions: Who will make the playoffs' final four?",
+          "description": "With the conference semifinals upon us, MLS will soon be down to its final four. ESPN analysts predict who's moving on to the conference finals.",
+          "url": "https://www.espn.com/soccer/story/_/id/50676731/mls-playoff-conference-semifinals-predictions",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1203/r1755263_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-04T08:32:56Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50677120/mls-new-format-lineup-five-divisions-2027-28-season",
           "title": "MLS reveals new format, five-division lineup for 2027-28 season",
           "description": "Major League Soccer announced its competition format for the 2027-28 season on Thursday, the first campaign under the new fall-spring calendar.",
@@ -25076,46 +25012,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50619114/real-salt-lake-vs-vancouver-whitecaps-game-highlights",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/5afc8e0b-51fb-4cb8-886e-e7c7d7943132/5afc8e0b-51fb-4cb8-886e-e7c7d7943132.jpg",
           "publishedUtc": "2026-11-28T13:12:12Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/47978642/lionel-messi-2026-tracker-inter-miami-argentina-games-goals-assists-stats",
-          "title": "Messi tracker: Goals, assists, key moments in 2026",
-          "description": "ESPN provides game-by-game analysis of Lionel Messi's performances for Inter Miami and Argentina.",
-          "url": "https://www.espn.com/soccer/story/_/id/47978642/lionel-messi-2026-tracker-inter-miami-argentina-games-goals-assists-stats",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1011/r1729118_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-28T04:17:12Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401933727",
-          "title": "Crew eliminate defending champion Inter Miami, Messi from playoffs",
-          "description": "Santiago Rodríguez scored two minutes into stoppage time and Patrick Schulte finished off a clean sheet as the Columbus Crew knocked defending champions Inter Miami out of the MLS Cup playoffs with a 1-0 victory Friday night.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401933727",
-          "imageUrl": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401933727.png?templateId=espn.applewatch.awayhome.1",
-          "publishedUtc": "2026-11-28T04:03:00Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50617937/columbus-crew-sc-vs-inter-miami-cf-game-highlights",
-          "title": "Columbus Crew SC vs. Inter Miami CF - Game Highlights",
-          "description": "Watch the Game Highlights from Columbus Crew SC vs. Inter Miami CF, 11/27/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50617937/columbus-crew-sc-vs-inter-miami-cf-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/3f6bc2f9-5063-481f-a9cd-b42446a3f9fd/3f6bc2f9-5063-481f-a9cd-b42446a3f9fd.jpg",
-          "publishedUtc": "2026-11-28T03:21:09Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50617897/columbus-eliminates-inter-miami-messi-mls-playoffs",
-          "title": "Columbus eliminates Miami, Messi from MLS playoffs with stoppage-time winner",
-          "description": "Defending champions Inter Miami and Lionel Messi were eliminated from the 2026 MLS playoffs after a 1-0 loss against the Columbus Crew in the second game of the Round 1, best-of-three series Friday night.",
-          "url": "https://www.espn.com/soccer/story/_/id/50617897/columbus-eliminates-inter-miami-messi-mls-playoffs",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1128/r1752326_1024x576_16-9.jpg",
-          "publishedUtc": "2026-11-28T12:17:50Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -25882,7 +25778,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-04T06:49:18.521Z",
+      "updatedUtc": "2026-12-05T10:28:06.447Z",
       "matches": [
         {
           "id": "760415",
