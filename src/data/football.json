@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-06T21:44:01.959Z",
+  "updatedUtc": "2026-12-07T03:13:42.321Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-06T21:44:01.763Z",
+      "updatedUtc": "2026-12-07T03:13:41.752Z",
       "matches": [
         {
           "id": "401915311",
@@ -2841,7 +2841,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-06T21:44:01.658Z",
+      "updatedUtc": "2026-12-07T03:13:42.035Z",
       "matches": [
         {
           "id": "401915551",
@@ -5681,7 +5681,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-06T21:44:01.849Z",
+      "updatedUtc": "2026-12-07T03:13:41.878Z",
       "matches": [
         {
           "id": "401879233",
@@ -7793,6 +7793,76 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50709881/arsenal-tottenham-draw-epl-recap",
+          "title": "Arsenal, Tottenham draw in EPL recap",
+          "description": "Check out the action from the EPL on Sunday.",
+          "url": "https://www.espn.com/video/clip/_/id/50709881/arsenal-tottenham-draw-epl-recap",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_SC4U_16x9_EPL_Recap_12-6/dm_261206_SC4U_16x9_EPL_Recap_12-6.jpg",
+          "publishedUtc": "2026-12-07T01:41:23Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50708850/sunderland-punish-10-man-newcastle-1-0",
+          "title": "Sunderland punish 10-man Newcastle 1-0",
+          "description": "Sunderland emerge victorious from the Tyne-Wear derby after Amar Dedic's poor challenges leaves the Magpies reduced to 10 men.",
+          "url": "https://www.espn.com/video/clip/_/id/50708850/sunderland-punish-10-man-newcastle-1-0",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_EPL_Highlight_Sunderland_punish_10man_Newcastle_10_2026127_AUS_ONLY/dm_261206_EPL_Highlight_Sunderland_punish_10man_Newcastle_10_2026127_AUS_ONLY.jpg",
+          "publishedUtc": "2026-12-06T23:56:52Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50708062/arsenal-held-1-1-draw-tottenham-london-derby",
+          "title": "Arsenal held to 1-1 draw by Tottenham in London derby",
+          "description": "Gabriel Magalhães' 74th-minute header rescues a late point for the Gunners against a spirited Tottenham side in the north London derby.",
+          "url": "https://www.espn.com/video/clip/_/id/50708062/arsenal-held-1-1-draw-tottenham-london-derby",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_EPL_Highlight_Arsenal_held_to_11_draw_by_Tottenham_in_London_derby_2026712_AUS_ONLY/dm_261206_EPL_Highlight_Arsenal_held_to_11_draw_by_Tottenham_in_London_derby_2026712_AUS_ONLY.jpg",
+          "publishedUtc": "2026-12-06T22:57:33Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50707263/matthias-jaissle-newcastle-sunderland-fumes-refereeing",
+          "title": "Matthias Jaissle fumes at refereeing inconsistencies as Newcastle lose to Sunderland",
+          "description": "Matthias Jaissle fumed that refereeing inconsistencies decided Newcastle's latest Tyne-Wear derby defeat as he revealed Amar Dedic instantly apologised for his horror-show against Sunderland.",
+          "url": "https://www.espn.com/soccer/story/_/id/50707263/matthias-jaissle-newcastle-sunderland-fumes-refereeing",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1206/r1756538_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-06T22:04:40Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50705880/roberto-de-zerbi-tottenham-arsenal-premier-league",
+          "title": "Tottenham are 'building the soul' of the club - Roberto De Zerbi",
+          "description": "Roberto De Zerbi has said Tottenham are \"building the soul\" of the club after a spirited 1-1 draw against Arsenal on Sunday.",
+          "url": "https://www.espn.com/soccer/story/_/id/50705880/roberto-de-zerbi-tottenham-arsenal-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1206/r1756461_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-06T21:58:19Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50705610/arteta-real-madrid-arsenal-break-cycle",
+          "title": "Arteta: Madrid tie 'best way' for Arsenal to break cycle of poor results",
+          "description": "Mikel Arteta defended Arsenal's form after their fifth successive draw at Tottenham Hotspur on Sunday, but urged his players to \"break the cycle\" by beating Real Madrid next up.",
+          "url": "https://www.espn.com/soccer/story/_/id/50705610/arteta-real-madrid-arsenal-break-cycle",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1206/r1756475_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-06T20:29:57Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50705818/arsenal-tottenham-north-london-derby-draw",
+          "title": "Derby draw would dent Arsenal's title hopes -- if they had any title challengers",
+          "description": "Arsenal's North London derby draw was another moment for a title rival to capitalize on, except no one in the Premier League looks capable of doing so.",
+          "url": "https://www.espn.com/soccer/story/_/id/50705818/arsenal-tottenham-north-london-derby-draw",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1206/r1756472_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-06T21:06:37Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50704964/did-tottenham-deserve-win-north-london-derby",
           "title": "Did Tottenham deserve to win the North London derby?",
           "description": "The ESPN FC crew debate whether they think Tottenham deserved to win the North London derby after drawing 1-1 vs. Arsenal in the Premier League.",
@@ -7918,7 +7988,7 @@
           "description": "Manchester City CEO Ferran Soriano sought to \"mislead\" the independent commission which heard the Premier League's case against the club, according to the unredacted findings.",
           "url": "https://www.espn.com/soccer/story/_/id/50701853/premier-league-man-city-guilty-verdict-breaches",
           "imageUrl": "https://a.espncdn.com/photo/2023/0210/r1129437_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-06T16:28:54Z",
+          "publishedUtc": "2026-12-06T20:14:24Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7949,86 +8019,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50697421/manchester-city-brentford-marc-guehi-premier-league",
           "imageUrl": "https://a.espncdn.com/photo/2026/1206/r1756110_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-06T01:06:19Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50697379/man-united-claim-much-needed-win-fan-protests",
-          "title": "Man United claim much-needed win after fan protests",
-          "description": "After furious Manchester United fan protests delayed kick-off, three goals within the space of 30 minutes lift the Red Devils to victory over Coventry.",
-          "url": "https://www.espn.com/video/clip/_/id/50697379/man-united-claim-much-needed-win-fan-protests",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_EPL_Highlight_Man_United_claim_muchneeded_win_after_fan_protests___20261226_AUS_ONLY/dm_261205_EPL_Highlight_Man_United_claim_muchneeded_win_after_fan_protests___20261226_AUS_ONLY.jpg",
-          "publishedUtc": "2026-12-06T00:43:27Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50696658/are-man-city-premier-league-title-race-draw-vs-brentford",
-          "title": "Are Man City out of the Premier League title race after draw vs. Brentford?",
-          "description": "ESPN's Craig Burley and Steve Nicol join Dan Thomas to react to Manchester City drawing 1-1 with Brentford in the Premier League.",
-          "url": "https://www.espn.com/video/clip/_/id/50696658/are-man-city-premier-league-title-race-draw-vs-brentford",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Are_Man_City_out_of_the_Premier_League_title_race_after_draw_vs_Brentford3F_GLOBA/dm_261205_COM_SOC_Analysis_Are_Man_City_out_of_the_Premier_League_title_race_after_draw_vs_Brentford3F_GLOBA.jpg",
-          "publishedUtc": "2026-12-05T23:17:05Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal",
-          "title": "Tottenham's Antonín Kinsky on Arsenal: 'I don't care if they are champions'",
-          "description": "Tottenham goalkeeper Antonín Kinsky has insisted Arsenal's status as Premier League champions and last season's one-sided encounters will count for nothing on Sunday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1205/r1756085_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-05T23:15:17Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50696623/will-man-united-face-punishment-premier-league-fan-protest",
-          "title": "Will Man United face punishment from the Premier League after fan protest?",
-          "description": "ESPN's Rob Dawson, Craig Burley and Steve Nicol join Dan Thomas to react to Manchester United beating Coventry City 3-1 in the Premier League.",
-          "url": "https://www.espn.com/video/clip/_/id/50696623/will-man-united-face-punishment-premier-league-fan-protest",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Will_Man_United_face_punishment_from_the_Premier_League_after_fan_protest3F_GLOBAL/dm_261205_COM_SOC_Analysis_Will_Man_United_face_punishment_from_the_Premier_League_after_fan_protest3F_GLOBAL.jpg",
-          "publishedUtc": "2026-12-05T23:11:59Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50696088/want-bridge-man-united-fans",
-          "title": "Pochettino: I want to be the bridge between Man United and the fans",
-          "description": "Mauricio Pochettino reacts to Manchester United beating Coventry City 3-1 in the Premier League.",
-          "url": "https://www.espn.com/video/clip/_/id/50696088/want-bridge-man-united-fans",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Press_Conference_Pochettino3A_I_want_to_be_the_bridge_between_Man_United_and_the_fans_GLOBA/dm_261205_COM_SOC_Press_Conference_Pochettino3A_I_want_to_be_the_bridge_between_Man_United_and_the_fans_GLOBA.jpg",
-          "publishedUtc": "2026-12-05T22:23:05Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401879214",
-          "title": "Man City's late defensive blunder hands Brentford draw ",
-          "description": "A calamitous clearance by Marc Guéhi gifted Brentford a late leveller and denied Manchester City the chance to move within a point of Arsenal after a 1-1 draw.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401879214",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1205/r1756058_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-05T22:37:08Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50694959/man-united-fan-protests-mauricio-pochettino-coventry",
-          "title": "Pochettino seeks 'bridge' with Man United fans after day of protests, 1st win",
-          "description": "Mauricio Pochettino said he wants to \"build a bridge\" with Man United fans after protests forced a delay to their Premier League fixture against Coventry.",
-          "url": "https://www.espn.com/soccer/story/_/id/50694959/man-united-fan-protests-mauricio-pochettino-coventry",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1205/r1756040_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-05T22:15:19Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50693899/man-united-coventry-premier-league-fan-protests-carrington",
-          "title": "Man United stormed past Coventry, but one win won't stop fan protests",
-          "description": "Mauricio Pochettino's Manchester United reign can finally begin after his first win in charge, but it's unlikely to be the end of the fan protests that threatened to postpone the game.",
-          "url": "https://www.espn.com/soccer/story/_/id/50693899/man-united-coventry-premier-league-fan-protests-carrington",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-05T20:22:57Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -8778,7 +8768,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-06T21:44:01.895Z",
+      "updatedUtc": "2026-12-07T03:13:42.247Z",
       "matches": [
         {
           "id": "401882824",
@@ -9781,12 +9771,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
           },
           "venue": "Riyadh Air Metropolitano, Madrid",
-          "status": "live",
+          "status": "finished",
           "score": {
-            "home": 4,
-            "away": 4
+            "home": 5,
+            "away": 6
           },
-          "note": "81'"
+          "note": "FT"
         },
         {
           "id": "401882778",
@@ -10275,13 +10265,13 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
               },
               "rank": 3,
-              "played": 15,
+              "played": 16,
               "won": 11,
               "drawn": 1,
-              "lost": 3,
-              "gf": 30,
-              "ga": 14,
-              "gd": 16,
+              "lost": 4,
+              "gf": 35,
+              "ga": 20,
+              "gd": 15,
               "points": 34
             },
             {
@@ -10292,14 +10282,14 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
               },
               "rank": 4,
-              "played": 14,
-              "won": 8,
+              "played": 15,
+              "won": 9,
               "drawn": 3,
               "lost": 3,
-              "gf": 21,
-              "ga": 17,
-              "gd": 4,
-              "points": 27
+              "gf": 27,
+              "ga": 22,
+              "gd": 5,
+              "points": 30
             },
             {
               "team": {
@@ -10578,6 +10568,26 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50707481/real-betis-wins-6-5-thriller-atletico-madrid",
+          "title": "Real Betis wins 6-5 thriller over Atlético Madrid",
+          "description": "Real Betis wins 6-5 thriller over Atlético Madrid",
+          "url": "https://www.espn.com/video/clip/_/id/50707481/real-betis-wins-6-5-thriller-atletico-madrid",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/130e5f8f01a84ee89b6bc937681407ff1044/130e5f8f01a84ee89b6bc937681407ff1044.jpg",
+          "publishedUtc": "2026-12-06T22:26:44Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401882784",
+          "title": "Real Betis snatch last-gasp winner at Atlético in 11-goal epic\n\n\n",
+          "description": "Abde Ezzalzouli struck in the ninth minute of stoppage time to earn Real Betis a quite remarkable 6-5 victory over Atletico Madrid.\n\n",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401882784",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1206/r1756541_3_594x334_16-9.jpg",
+          "publishedUtc": "2026-12-06T22:34:06Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50706120/there-lot-people-prefer-live-rotten-peace",
           "title": "Mourinho after 1-1 draw in LaLiga: There are a lot of people who prefer to live in this rotten peace",
           "description": "Real Madrid coach Jose Mourinho discusses their 1-1 draw with Athletic Club, including Aurélien Tchouaméni's red card.",
@@ -10794,26 +10804,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50683385/flick-do-more-protect-lamine-yamal",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_ANALYSIS_Hislop_Flick_must_do_more_to_protect_Lamine_Yamal_2026_12_4/dm_261204_COM_SOC_ANALYSIS_Hislop_Flick_must_do_more_to_protect_Lamine_Yamal_2026_12_4.jpg",
           "publishedUtc": "2026-12-04T10:38:09Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/49637958/arteta-alonso-iraola-tiny-basque-club-shaped-premier-league-top-bosses",
-          "title": "Arteta, Alonso, Iraola: Three Premier League managers all come from one tiny club",
-          "description": "Whether it be the Premier League, Champions League or World Cup, hiring a coach from Spain's northern coast is bringing clubs guaranteed success.",
-          "url": "https://www.espn.com/soccer/story/_/id/49637958/arteta-alonso-iraola-tiny-basque-club-shaped-premier-league-top-bosses",
-          "imageUrl": "https://a.espncdn.com/photo/2026/0817/r1702904_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-04T08:28:15Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
-          "title": "Yamal (hamstring) out for LaLiga leaders Barcelona until January",
-          "description": "Lamine Yamal will be out until January after injuring his hamstring in Barcelona's 2-1 win over Atlético Madrid on Wednesday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1202/r1754727_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-03T14:35:38Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -11560,7 +11550,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-06T21:44:01.807Z",
+      "updatedUtc": "2026-12-07T03:13:42.198Z",
       "matches": [
         {
           "id": "401874963",
@@ -13312,6 +13302,16 @@
       ],
       "news": [
         {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401874995",
+          "title": "Jashari's overhead strike seals 5th straight Serie A win for AC Milan",
+          "description": "AC Milan moved level on points with rivals Inter after substitute Ardon Jashari's late overhead kick saw them beat strugglers Parma 1-0 at San Siro on Sunday for a fifth straight Serie A win.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401874995",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1206/r1756537_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-06T21:57:21Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50696311/scott-mctominay-napoli-lecce",
           "title": "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
           "description": "Scott McTominay missed a penalty as Napoli suffered a 1-0 defeat at home to Lecce in Serie A on Saturday.",
@@ -13540,16 +13540,6 @@
           "publishedUtc": "2026-11-16T09:02:57Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50489043/ronaldinho-ravenna-brazil-barcelona-serie-c",
-          "title": "Reaction as Brazil legend Ronaldinho comes out of retirement at Ravenna",
-          "description": "Ronaldinho came out of retirement to play for Italian Serie C side Ravenna at age 46 in a bid to score his 300th career goal, but couldn't manage it. Here's what happened.",
-          "url": "https://www.espn.com/soccer/story/_/id/50489043/ronaldinho-ravenna-brazil-barcelona-serie-c",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1115/r1746103_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-15T17:44:11Z",
-          "source": "ESPN",
-          "transfer": true
         }
       ],
       "leaders": {
@@ -14299,7 +14289,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-06T21:44:01.860Z",
+      "updatedUtc": "2026-12-07T03:13:42.150Z",
       "matches": [
         {
           "id": "401884739",
@@ -16825,7 +16815,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-06T21:44:01.959Z",
+      "updatedUtc": "2026-12-07T03:13:42.119Z",
       "matches": [
         {
           "id": "401876419",
@@ -17919,12 +17909,29 @@
             },
             {
               "team": {
+                "id": "176",
+                "name": "Marseille",
+                "abbreviation": "OLM",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
+              },
+              "rank": 2,
+              "played": 13,
+              "won": 8,
+              "drawn": 0,
+              "lost": 5,
+              "gf": 27,
+              "ga": 17,
+              "gd": 10,
+              "points": 24
+            },
+            {
+              "team": {
                 "id": "6851",
                 "name": "Paris FC",
                 "abbreviation": "PAR",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png"
               },
-              "rank": 2,
+              "rank": 3,
               "played": 13,
               "won": 7,
               "drawn": 3,
@@ -17941,7 +17948,7 @@
                 "abbreviation": "LYON",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
               },
-              "rank": 3,
+              "rank": 4,
               "played": 13,
               "won": 7,
               "drawn": 2,
@@ -17958,7 +17965,7 @@
                 "abbreviation": "MON",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
               },
-              "rank": 4,
+              "rank": 5,
               "played": 13,
               "won": 6,
               "drawn": 5,
@@ -17975,7 +17982,7 @@
                 "abbreviation": "LILL",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png"
               },
-              "rank": 5,
+              "rank": 6,
               "played": 13,
               "won": 6,
               "drawn": 4,
@@ -17984,23 +17991,6 @@
               "ga": 11,
               "gd": 5,
               "points": 22
-            },
-            {
-              "team": {
-                "id": "176",
-                "name": "Marseille",
-                "abbreviation": "OLM",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
-              },
-              "rank": 6,
-              "played": 12,
-              "won": 7,
-              "drawn": 0,
-              "lost": 5,
-              "gf": 26,
-              "ga": 17,
-              "gd": 9,
-              "points": 21
             },
             {
               "team": {
@@ -18027,13 +18017,13 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png"
               },
               "rank": 8,
-              "played": 12,
+              "played": 13,
               "won": 6,
               "drawn": 2,
-              "lost": 4,
+              "lost": 5,
               "gf": 21,
-              "ga": 16,
-              "gd": 5,
+              "ga": 17,
+              "gd": 4,
               "points": 20
             },
             {
@@ -19186,7 +19176,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-06T21:44:01.695Z",
+      "updatedUtc": "2026-12-07T03:13:42.069Z",
       "matches": [
         {
           "id": "401861146",
@@ -22415,80 +22405,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-06T21:44:01.956Z",
+      "updatedUtc": "2026-12-07T03:13:42.321Z",
       "matches": [
-        {
-          "id": "761932",
-          "utc": "2026-11-02T00:00Z",
-          "phase": "Regular Season",
-          "home": {
-            "id": "189",
-            "name": "New England",
-            "abbreviation": "NE",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png"
-          },
-          "away": {
-            "id": "20232",
-            "name": "Miami",
-            "abbreviation": "MIA",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20232.png"
-          },
-          "venue": "Gillette Stadium, Foxborough, Massachusetts",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "note": "FT"
-        },
-        {
-          "id": "761921",
-          "utc": "2026-11-02T01:30Z",
-          "phase": "Regular Season",
-          "home": {
-            "id": "18966",
-            "name": "LAFC",
-            "abbreviation": "LAFC",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png"
-          },
-          "away": {
-            "id": "17362",
-            "name": "Minnesota",
-            "abbreviation": "MIN",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17362.png"
-          },
-          "venue": "BMO Stadium, Los Angeles, California",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 3
-          },
-          "note": "FT"
-        },
-        {
-          "id": "761933",
-          "utc": "2026-11-02T02:45Z",
-          "phase": "Regular Season",
-          "home": {
-            "id": "9723",
-            "name": "Portland",
-            "abbreviation": "POR",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9723.png"
-          },
-          "away": {
-            "id": "6077",
-            "name": "Houston",
-            "abbreviation": "HOU",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6077.png"
-          },
-          "venue": "Providence Park, Portland, Oregon",
-          "status": "finished",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "note": "FT"
-        },
         {
           "id": "761934",
           "utc": "2026-11-07T21:00Z",
@@ -23418,12 +23336,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png"
           },
           "venue": "Toyota Stadium, Toyota Stadium",
-          "status": "live",
+          "status": "finished",
           "score": {
             "home": 0,
-            "away": 0
+            "away": 2
           },
-          "note": "45'+4'"
+          "note": "FT"
         },
         {
           "id": "401937447",
@@ -23442,8 +23360,70 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/191.png"
           },
           "venue": "BC Place, Vancouver",
+          "status": "finished",
+          "score": {
+            "home": 4,
+            "away": 2
+          },
+          "note": "FT"
+        },
+        {
+          "id": "401938766",
+          "utc": "2026-12-12T23:30Z",
+          "phase": "Eastern Conference Playoffs   Final",
+          "home": {
+            "id": "189",
+            "name": "New England",
+            "abbreviation": "NE",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png"
+          },
+          "away": {
+            "id": "21300",
+            "name": "Charlotte",
+            "abbreviation": "CLT",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png"
+          },
+          "venue": "Gillette Stadium, Foxborough, Massachusetts",
           "status": "upcoming",
           "note": "Scheduled"
+        },
+        {
+          "id": "401938810",
+          "utc": "2026-12-13T02:00Z",
+          "phase": "Western Conference Playoffs   Final",
+          "home": {
+            "id": "9727",
+            "name": "Vancouver",
+            "abbreviation": "VAN",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png"
+          },
+          "away": {
+            "id": "21812",
+            "name": "St. Louis",
+            "abbreviation": "STL",
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png"
+          },
+          "venue": "BC Place, Vancouver",
+          "status": "upcoming",
+          "note": "Scheduled"
+        },
+        {
+          "id": "401938809",
+          "utc": "2026-12-18T20:00Z",
+          "phase": "Mls Cup",
+          "home": {
+            "id": "131556",
+            "name": "TBD Home",
+            "abbreviation": "TBD Home"
+          },
+          "away": {
+            "id": "131554",
+            "name": "TBD Away",
+            "abbreviation": "TBD Away"
+          },
+          "venue": "",
+          "status": "upcoming",
+          "note": "TBD"
         }
       ],
       "tables": [
@@ -23970,6 +23950,46 @@
       ],
       "news": [
         {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401937447",
+          "title": "Müller double inspires Vancouver comeback to oust Arena's Quakes",
+          "description": "Thomas Müller scored two goals, Ryan Gauld added a goal and three assists and the Vancouver Whitecaps beat San Jose 4-2 on Sunday to eliminate the Earthquakes from the MLS playoffs.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401937447",
+          "imageUrl": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401937447.png?templateId=espn.applewatch.awayhome.1",
+          "publishedUtc": "2026-12-07T02:05:03Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401937600",
+          "title": "St. Louis continues dream run, beats Dallas to reach conference final",
+          "description": "Dante Polvara and Simon Becher scored shortly after a red card for Osaze Urhoghide as St. Louis City SC beat FC Dallas 2-0 on Sunday in the MLS playoffs to advance to its first Western Conference final.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401937600",
+          "imageUrl": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401937600.png?templateId=espn.applewatch.awayhome.1",
+          "publishedUtc": "2026-12-07T01:40:09Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50708131/fc-dallas-vs-st-louis-city-sc-game-highlights",
+          "title": "FC Dallas vs. St. Louis CITY SC - Game Highlights",
+          "description": "Watch the Game Highlights from FC Dallas vs. St. Louis CITY SC, 12/06/2026",
+          "url": "https://www.espn.com/video/clip/_/id/50708131/fc-dallas-vs-st-louis-city-sc-game-highlights",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/04e61bcf-ac76-4ef5-9742-b0a7b76aefe1/04e61bcf-ac76-4ef5-9742-b0a7b76aefe1.jpg",
+          "publishedUtc": "2026-12-06T23:03:04Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401937455",
+          "title": "Charlotte rolls past Cincinnati into club's first conference final",
+          "description": "Allan Saint-Maximin, Rodolfo Aloko and Pep Biel scored goals in the second half as Charlotte FC beat FC Cincinnati 3-1 on Sunday in the Eastern Conference semifinals of the MLS Cup playoffs.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401937455",
+          "imageUrl": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401937455.png?templateId=espn.applewatch.awayhome.1",
+          "publishedUtc": "2026-12-06T19:52:57Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50704925/charlotte-fc-vs-fc-cincinnati-game-highlights",
           "title": "Charlotte FC vs. FC Cincinnati - Game Highlights",
           "description": "Watch the Game Highlights from Charlotte FC vs. FC Cincinnati, 12/06/2026",
@@ -24166,46 +24186,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50630197/portland-timbers-vs-fc-dallas-game-highlights",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/9b3f7a5c-6b8d-46ce-a3d3-c46447e18826/9b3f7a5c-6b8d-46ce-a3d3-c46447e18826.jpg",
           "publishedUtc": "2026-11-29T06:33:11Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50629108/lafc-vs-st-louis-city-sc-game-highlights",
-          "title": "LAFC vs. St. Louis CITY SC - Game Highlights",
-          "description": "Watch the Game Highlights from LAFC vs. St. Louis CITY SC, 11/28/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50629108/lafc-vs-st-louis-city-sc-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/128058b6-ac26-4ddf-b3a4-91ca1e7aacce/128058b6-ac26-4ddf-b3a4-91ca1e7aacce.jpg",
-          "publishedUtc": "2026-11-29T03:43:26Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50628015/fc-cincinnati-vs-nashville-sc-game-highlights",
-          "title": "FC Cincinnati vs. Nashville SC - Game Highlights",
-          "description": "Watch the Game Highlights from FC Cincinnati vs. Nashville SC, 11/28/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50628015/fc-cincinnati-vs-nashville-sc-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/87faeca0-67bf-4c6d-ba5b-952ef16b6ff1/87faeca0-67bf-4c6d-ba5b-952ef16b6ff1.jpg",
-          "publishedUtc": "2026-11-29T01:50:05Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50626629/philadelphia-union-vs-new-england-revolution-game-highlights",
-          "title": "Philadelphia Union vs. New England Revolution - Game Highlights",
-          "description": "Watch the Game Highlights from Philadelphia Union vs. New England Revolution, 11/28/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50626629/philadelphia-union-vs-new-england-revolution-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/44fd8ebf-91fc-4078-b53e-0146f1c93b49/44fd8ebf-91fc-4078-b53e-0146f1c93b49.jpg",
-          "publishedUtc": "2026-11-29T00:20:19Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50625251/houston-dynamo-vs-san-jose-earthquakes-game-highlights",
-          "title": "Houston Dynamo vs. San Jose Earthquakes - Game Highlights",
-          "description": "Watch the Game Highlights from Houston Dynamo vs. San Jose Earthquakes, 11/28/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50625251/houston-dynamo-vs-san-jose-earthquakes-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/e177e5b4-25d7-4b98-be85-2a9e79fc3d32/e177e5b4-25d7-4b98-be85-2a9e79fc3d32.jpg",
-          "publishedUtc": "2026-11-28T21:43:21Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -24972,7 +24952,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-06T21:44:01.804Z",
+      "updatedUtc": "2026-12-07T03:13:42.006Z",
       "matches": [
         {
           "id": "760415",
