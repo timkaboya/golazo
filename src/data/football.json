@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-13T23:39:42.661Z",
+  "updatedUtc": "2026-12-14T13:39:44.003Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-13T23:39:42.182Z",
+      "updatedUtc": "2026-12-14T13:39:43.320Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-13T23:39:42.292Z",
+      "updatedUtc": "2026-12-14T13:39:43.610Z",
       "matches": [
         {
           "id": "401915506",
@@ -4970,7 +4970,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-13T23:39:42.409Z",
+      "updatedUtc": "2026-12-14T13:39:43.657Z",
       "matches": [
         {
           "id": "401879233",
@@ -7118,6 +7118,66 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united",
+          "title": "Mauricio Pochettino considering double training sessions for Man United",
+          "description": "Manchester United head coach Mauricio Pochettino is considering implementing double training sessions this week as he tries to plot a way out of deepening relegation trouble.",
+          "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1208/r1757438_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-14T13:23:35Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united",
+          "title": "Thomas Frank warns Man United's Mauricio Pochettino 'it can take time' for things to improve",
+          "description": "Crystal Palace manager Thomas Frank has warned Manchester United boss Mauricio Pochettino that it will take time for things to turn around at Old Trafford.",
+          "url": "https://www.espn.com/soccer/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759861_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-14T13:22:25Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
+          "title": "January transfers to watch: Foden, Cherki due Man City exit? Balogun to Man United?",
+          "description": "The winter window opens on Jan. 1 and there are plenty of players who will see it as a chance to land a big move or kick-start their career elsewhere.",
+          "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759848_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-14T11:17:38Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50778722/man-city-appeal-guilty-verdict-premier-league-breaches",
+          "title": "Enzo Maresca: Thinking about Man City appeal is a 'waste of energy'",
+          "description": "Manchester City manager Enzo Maresca says thinking about the club's appeal against the verdict that they breached financial regulations is a \"waste of energy.\"",
+          "url": "https://www.espn.com/soccer/story/_/id/50778722/man-city-appeal-guilty-verdict-premier-league-breaches",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759837_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-14T10:51:42Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50778535/man-city-lawyer-confident-appeal-guilty-verdict",
+          "title": "Man City lawyer 'confident' as appeal against guilty verdict begins in London",
+          "description": "Manchester City lawyer Lord Pannick KC said he was \"confident\" as he headed into court on Monday for the start of the club's appeal against a ruling finding them guilty of serious financial misconduct.",
+          "url": "https://www.espn.com/soccer/story/_/id/50778535/man-city-lawyer-confident-appeal-guilty-verdict",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759834_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-14T10:30:06Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50774709/ogden-rips-joshua-zirkzee-another-blank-man-united",
+          "title": "Ogden rips into Joshua Zirkzee after another blank for Man United",
+          "description": "On The Group Chat, Mark Ogden and Liban of the SDS podcast agree that Joshua Zirkzee's time at Manchester United has to come to an end.",
+          "url": "https://www.espn.com/video/clip/_/id/50774709/ogden-rips-joshua-zirkzee-another-blank-man-united",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_Ogden_rips_into_Joshua_Zirkzee_after_another_blank_for_Man_United/dm_261213_Ogden_rips_into_Joshua_Zirkzee_after_another_blank_for_Man_United.jpg",
+          "publishedUtc": "2026-12-14T09:11:40Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50774461/man-united-crisis-deepens-2-1-loss-crystal-palace",
           "title": "Man United's crisis deepens in 2-1 loss to Crystal Palace",
           "description": "Manchester United's relegation fears intensify after a catastrophic 2-1 defeat to bottom club Crystal Palace.",
@@ -7296,66 +7356,6 @@
           "publishedUtc": "2026-12-13T16:31:30Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401878746",
-          "title": "Arsenal end winless run with Bournemouth thumping, go six points clear",
-          "description": "Arsenal's run of four consecutive Premier League draws came emphatically to an end as Bournemouth were hammered 4-1 at the Emirates Stadium to send Mikel Arteta's side six points clear.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401878746",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1213/r1759439_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-13T16:41:41Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50764264/man-city-snatch-late-point-contentious-draw-chelsea",
-          "title": "Man City snatch late point in contentious draw with Chelsea",
-          "description": "Headlined by VAR controversy and a bizarre Levi Colwill own goal, Manchester City salvage a point in a chaotic 3-3 draw with Chelsea.",
-          "url": "https://www.espn.com/video/clip/_/id/50764264/man-city-snatch-late-point-contentious-draw-chelsea",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/dm_261212_EPL_Highlight_Man_City_snatch_late_point_in_contentious_draw_with_Chelsea_20261213_AUS_ONLY/dm_261212_EPL_Highlight_Man_City_snatch_late_point_in_contentious_draw_with_Chelsea_20261213_AUS_ONLY.jpg",
-          "publishedUtc": "2026-12-12T22:42:08Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50763442/man-city-chelsea-var-premier-league-maresca-alonso-anderson",
-          "title": "Man City and Chelsea refuse to 'cry' about VAR after dramatic draw",
-          "description": "Elliot Anderson has said he will not \"sit here and cry\" about VAR decisions, while Xabi Alonso also played down any controversy after Manchester City's 3-3 draw with Chelsea.",
-          "url": "https://www.espn.com/soccer/story/_/id/50763442/man-city-chelsea-var-premier-league-maresca-alonso-anderson",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1212/r1759168_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-12T21:37:51Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
-          "title": "Transfer rumors, news: Erling Haaland wants Barcelona if Man City exit happens",
-          "description": "Erling Haaland would be interested in a move to Barcelona if he was to leave Manchester City. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1206/r1756321_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-12T21:09:08Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction",
-          "title": "Late drama, VAR controversy and goals aplenty: Man City-Chelsea had it all",
-          "description": "Man City and Chelsea can each take positives from their frenetic draw, which saw five second-half goals and VAR fall under the microscope once more.",
-          "url": "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1212/r1759147_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-12T21:31:02Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50762950/cole-palmer-morgan-rogers-chelsea",
-          "title": "Morgan Rogers explains handcuffs celebration with Cole Palmer after hotel incident",
-          "description": "Chelsea duo Cole Palmer and Morgan Rogers mimed being handcuffed during a celebration in Saturday's 3-3 draw with Manchester City.",
-          "url": "https://www.espn.com/soccer/story/_/id/50762950/cole-palmer-morgan-rogers-chelsea",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1212/r1759152_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-12T21:01:26Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -7371,6 +7371,18 @@
             },
             "goals": 13,
             "assists": 0
+          },
+          {
+            "id": "308524",
+            "name": "Nicolas Jackson",
+            "team": {
+              "id": "362",
+              "name": "Aston Villa",
+              "abbreviation": "AVL",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+            },
+            "goals": 9,
+            "assists": 1
           },
           {
             "id": "197717",
@@ -7469,8 +7481,8 @@
             "assists": 1
           },
           {
-            "id": "308524",
-            "name": "Nicolas Jackson",
+            "id": "382839",
+            "name": "Alysson",
             "team": {
               "id": "362",
               "name": "Aston Villa",
@@ -7478,7 +7490,7 @@
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
             },
             "goals": 6,
-            "assists": 1
+            "assists": 0
           },
           {
             "id": "124091",
@@ -7488,6 +7500,18 @@
               "name": "Manchester United",
               "abbreviation": "MAN",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+            },
+            "goals": 5,
+            "assists": 4
+          },
+          {
+            "id": "132659",
+            "name": "Pascal Gross",
+            "team": {
+              "id": "331",
+              "name": "Brighton & Hove Albion",
+              "abbreviation": "BHA",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
             },
             "goals": 5,
             "assists": 4
@@ -7517,6 +7541,30 @@
             "assists": 2
           },
           {
+            "id": "271170",
+            "name": "Bryan Mbeumo",
+            "team": {
+              "id": "360",
+              "name": "Manchester United",
+              "abbreviation": "MAN",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+            },
+            "goals": 5,
+            "assists": 1
+          },
+          {
+            "id": "231182",
+            "name": "Kai Havertz",
+            "team": {
+              "id": "359",
+              "name": "Arsenal",
+              "abbreviation": "ARS",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+            },
+            "goals": 5,
+            "assists": 1
+          },
+          {
             "id": "284490",
             "name": "Keane Lewis-Potter",
             "team": {
@@ -7529,16 +7577,28 @@
             "assists": 1
           },
           {
-            "id": "132659",
-            "name": "Pascal Gross",
+            "id": "203669",
+            "name": "Martin Ødegaard",
             "team": {
-              "id": "331",
-              "name": "Brighton & Hove Albion",
-              "abbreviation": "BHA",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+              "id": "359",
+              "name": "Arsenal",
+              "abbreviation": "ARS",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
             },
-            "goals": 4,
-            "assists": 4
+            "goals": 5,
+            "assists": 1
+          },
+          {
+            "id": "241187",
+            "name": "Jean-Philippe Mateta",
+            "team": {
+              "id": "384",
+              "name": "Crystal Palace",
+              "abbreviation": "CRY",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+            },
+            "goals": 5,
+            "assists": 0
           },
           {
             "id": "296395",
@@ -7577,28 +7637,16 @@
             "assists": 3
           },
           {
-            "id": "271170",
-            "name": "Bryan Mbeumo",
+            "id": "387655",
+            "name": "Charalambos Kostoulas",
             "team": {
-              "id": "360",
-              "name": "Manchester United",
-              "abbreviation": "MAN",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+              "id": "331",
+              "name": "Brighton & Hove Albion",
+              "abbreviation": "BHA",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
             },
             "goals": 4,
-            "assists": 1
-          },
-          {
-            "id": "231182",
-            "name": "Kai Havertz",
-            "team": {
-              "id": "359",
-              "name": "Arsenal",
-              "abbreviation": "ARS",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
-            },
-            "goals": 4,
-            "assists": 1
+            "assists": 2
           },
           {
             "id": "252389",
@@ -7623,18 +7671,6 @@
             },
             "goals": 4,
             "assists": 1
-          },
-          {
-            "id": "382839",
-            "name": "Alysson",
-            "team": {
-              "id": "362",
-              "name": "Aston Villa",
-              "abbreviation": "AVL",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-            },
-            "goals": 4,
-            "assists": 0
           },
           {
             "id": "304871",
@@ -7662,6 +7698,18 @@
             "assists": 0
           },
           {
+            "id": "307114",
+            "name": "Liam Delap",
+            "team": {
+              "id": "393",
+              "name": "Nottingham Forest",
+              "abbreviation": "NFO",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+            },
+            "goals": 4,
+            "assists": 0
+          },
+          {
             "id": "270641",
             "name": "Noah Okafor",
             "team": {
@@ -7672,54 +7720,6 @@
             },
             "goals": 4,
             "assists": 0
-          },
-          {
-            "id": "303748",
-            "name": "Florian Wirtz",
-            "team": {
-              "id": "364",
-              "name": "Liverpool",
-              "abbreviation": "LIV",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
-            },
-            "goals": 3,
-            "assists": 5
-          },
-          {
-            "id": "256115",
-            "name": "Pedro Neto",
-            "team": {
-              "id": "363",
-              "name": "Chelsea",
-              "abbreviation": "CHE",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
-            },
-            "goals": 3,
-            "assists": 5
-          },
-          {
-            "id": "243396",
-            "name": "Morgan Gibbs-White",
-            "team": {
-              "id": "393",
-              "name": "Nottingham Forest",
-              "abbreviation": "NFO",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
-            },
-            "goals": 3,
-            "assists": 4
-          },
-          {
-            "id": "387655",
-            "name": "Charalambos Kostoulas",
-            "team": {
-              "id": "331",
-              "name": "Brighton & Hove Albion",
-              "abbreviation": "BHA",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
-            },
-            "goals": 3,
-            "assists": 2
           }
         ],
         "assists": [
@@ -7760,6 +7760,18 @@
             "assists": 5
           },
           {
+            "id": "386992",
+            "name": "Johan Manzambi",
+            "team": {
+              "id": "362",
+              "name": "Aston Villa",
+              "abbreviation": "AVL",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+            },
+            "goals": 3,
+            "assists": 5
+          },
+          {
             "id": "256115",
             "name": "Pedro Neto",
             "team": {
@@ -7769,6 +7781,18 @@
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
             },
             "goals": 3,
+            "assists": 5
+          },
+          {
+            "id": "162843",
+            "name": "John McGinn",
+            "team": {
+              "id": "362",
+              "name": "Aston Villa",
+              "abbreviation": "AVL",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+            },
+            "goals": 2,
             "assists": 5
           },
           {
@@ -7792,7 +7816,7 @@
               "abbreviation": "BHA",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
             },
-            "goals": 4,
+            "goals": 5,
             "assists": 4
           },
           {
@@ -7808,6 +7832,18 @@
             "assists": 4
           },
           {
+            "id": "192278",
+            "name": "Diego Gómez",
+            "team": {
+              "id": "331",
+              "name": "Brighton & Hove Albion",
+              "abbreviation": "BHA",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+            },
+            "goals": 2,
+            "assists": 4
+          },
+          {
             "id": "307657",
             "name": "Jaidon Anthony",
             "team": {
@@ -7815,30 +7851,6 @@
               "name": "Brentford",
               "abbreviation": "BRE",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
-            },
-            "goals": 2,
-            "assists": 4
-          },
-          {
-            "id": "386992",
-            "name": "Johan Manzambi",
-            "team": {
-              "id": "362",
-              "name": "Aston Villa",
-              "abbreviation": "AVL",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-            },
-            "goals": 2,
-            "assists": 4
-          },
-          {
-            "id": "162843",
-            "name": "John McGinn",
-            "team": {
-              "id": "362",
-              "name": "Aston Villa",
-              "abbreviation": "AVL",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
             },
             "goals": 2,
             "assists": 4
@@ -7937,6 +7949,18 @@
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
             },
             "goals": 4,
+            "assists": 3
+          },
+          {
+            "id": "245916",
+            "name": "Justin Kluivert",
+            "team": {
+              "id": "349",
+              "name": "AFC Bournemouth",
+              "abbreviation": "BOU",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+            },
+            "goals": 3,
             "assists": 3
           },
           {
@@ -8060,30 +8084,6 @@
             "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/266599.png",
             "goals": 1,
             "assists": 3
-          },
-          {
-            "id": "241077",
-            "name": "Ben White",
-            "team": {
-              "id": "359",
-              "name": "Arsenal",
-              "abbreviation": "ARS",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
-            },
-            "goals": 0,
-            "assists": 3
-          },
-          {
-            "id": "197717",
-            "name": "Dominic Calvert-Lewin",
-            "team": {
-              "id": "357",
-              "name": "Leeds United",
-              "abbreviation": "LEE",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
-            },
-            "goals": 7,
-            "assists": 2
           }
         ]
       }
@@ -8103,7 +8103,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-13T23:39:42.507Z",
+      "updatedUtc": "2026-12-14T13:39:43.572Z",
       "matches": [
         {
           "id": "401882805",
@@ -9683,6 +9683,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50774596/mourinho-vincius-junior-real-madrid",
+          "title": "Mourinho asks fans to leave Vini 'in peace' after stunning Madrid goal",
+          "description": "José Mourinho said it's \"time to leave Vinicius Junior in peace\" after the struggling star scored a stunning goal in Real Madrid's 5-0 LaLiga win over Osasuna on Sunday.",
+          "url": "https://www.espn.com/soccer/story/_/id/50774596/mourinho-vincius-junior-real-madrid",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1213/r1759658_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-14T00:11:33Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50773957/vinicius-junior-stunner-real-madrid-big-win-osasuna",
           "title": "Vinícius Júnior stunner in Real Madrid's big win over Osasuna",
           "description": "Vinícius Júnior's stunning strike caps a five-goal win for Real Madrid over Osasuna in LaLiga.",
@@ -9911,16 +9921,6 @@
           "publishedUtc": "2026-12-10T22:50:25Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50731453/dani-alves-acquittal-upheld-barcelona",
-          "title": "Dani Alves acquittal upheld by Supreme Court after sexual assault conviction",
-          "description": "Spain's Supreme Court has unanimously upheld the acquittal of former Brazil player Dani Alves after a sexual assault conviction.",
-          "url": "https://www.espn.com/soccer/story/_/id/50731453/dani-alves-acquittal-upheld-barcelona",
-          "imageUrl": "https://a.espncdn.com/photo/2024/0325/r1309852_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-09T17:44:39Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -9946,7 +9946,7 @@
               "abbreviation": "RMA",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
             },
-            "goals": 14,
+            "goals": 15,
             "assists": 3
           },
           {
@@ -9998,6 +9998,18 @@
             "assists": 0
           },
           {
+            "id": "166396",
+            "name": "Alejandro Grimaldo",
+            "team": {
+              "id": "1068",
+              "name": "Atlético Madrid",
+              "abbreviation": "ATM",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+            },
+            "goals": 8,
+            "assists": 2
+          },
+          {
             "id": "318773",
             "name": "Roberto Fernández",
             "team": {
@@ -10020,18 +10032,6 @@
             },
             "goals": 7,
             "assists": 4
-          },
-          {
-            "id": "166396",
-            "name": "Alejandro Grimaldo",
-            "team": {
-              "id": "1068",
-              "name": "Atlético Madrid",
-              "abbreviation": "ATM",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
-            },
-            "goals": 7,
-            "assists": 2
           },
           {
             "id": "122260",
@@ -10130,6 +10130,18 @@
             "assists": 0
           },
           {
+            "id": "310452",
+            "name": "Arda Güler",
+            "team": {
+              "id": "86",
+              "name": "Real Madrid",
+              "abbreviation": "RMA",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+            },
+            "goals": 5,
+            "assists": 7
+          },
+          {
             "id": "291281",
             "name": "Jude Bellingham",
             "team": {
@@ -10139,7 +10151,7 @@
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
             },
             "goals": 5,
-            "assists": 4
+            "assists": 6
           },
           {
             "id": "323838",
@@ -10226,18 +10238,6 @@
             "assists": 0
           },
           {
-            "id": "310452",
-            "name": "Arda Güler",
-            "team": {
-              "id": "86",
-              "name": "Real Madrid",
-              "abbreviation": "RMA",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-            },
-            "goals": 4,
-            "assists": 6
-          },
-          {
             "id": "198832",
             "name": "Mariano Díaz",
             "team": {
@@ -10245,6 +10245,18 @@
               "name": "Alavés",
               "abbreviation": "ALA",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
+            },
+            "goals": 4,
+            "assists": 5
+          },
+          {
+            "id": "229018",
+            "name": "Mikel Oyarzabal",
+            "team": {
+              "id": "89",
+              "name": "Real Sociedad",
+              "abbreviation": "RSO",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
             },
             "goals": 4,
             "assists": 5
@@ -10272,18 +10284,6 @@
             },
             "goals": 4,
             "assists": 2
-          },
-          {
-            "id": "260740",
-            "name": "Jorge de Frutos",
-            "team": {
-              "id": "101",
-              "name": "Rayo Vallecano",
-              "abbreviation": "RAY",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
-            },
-            "goals": 4,
-            "assists": 2
           }
         ],
         "assists": [
@@ -10298,6 +10298,18 @@
             },
             "goals": 12,
             "assists": 11
+          },
+          {
+            "id": "310452",
+            "name": "Arda Güler",
+            "team": {
+              "id": "86",
+              "name": "Real Madrid",
+              "abbreviation": "RMA",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+            },
+            "goals": 5,
+            "assists": 7
           },
           {
             "id": "307390",
@@ -10348,15 +10360,15 @@
             "assists": 6
           },
           {
-            "id": "310452",
-            "name": "Arda Güler",
+            "id": "291281",
+            "name": "Jude Bellingham",
             "team": {
               "id": "86",
               "name": "Real Madrid",
               "abbreviation": "RMA",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
             },
-            "goals": 4,
+            "goals": 5,
             "assists": 6
           },
           {
@@ -10384,18 +10396,6 @@
             "assists": 5
           },
           {
-            "id": "268782",
-            "name": "Anthony Gordon",
-            "team": {
-              "id": "83",
-              "name": "Barcelona",
-              "abbreviation": "BAR",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
-            },
-            "goals": 3,
-            "assists": 5
-          },
-          {
             "id": "229018",
             "name": "Mikel Oyarzabal",
             "team": {
@@ -10403,6 +10403,18 @@
               "name": "Real Sociedad",
               "abbreviation": "RSO",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+            },
+            "goals": 4,
+            "assists": 5
+          },
+          {
+            "id": "268782",
+            "name": "Anthony Gordon",
+            "team": {
+              "id": "83",
+              "name": "Barcelona",
+              "abbreviation": "BAR",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
             },
             "goals": 3,
             "assists": 5
@@ -10468,18 +10480,6 @@
             "assists": 4
           },
           {
-            "id": "291281",
-            "name": "Jude Bellingham",
-            "team": {
-              "id": "86",
-              "name": "Real Madrid",
-              "abbreviation": "RMA",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-            },
-            "goals": 5,
-            "assists": 4
-          },
-          {
             "id": "214412",
             "name": "Iñaki Williams",
             "team": {
@@ -10536,7 +10536,7 @@
               "abbreviation": "RMA",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
             },
-            "goals": 14,
+            "goals": 15,
             "assists": 3
           },
           {
@@ -10571,6 +10571,18 @@
               "name": "Sevilla",
               "abbreviation": "SEV",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+            },
+            "goals": 3,
+            "assists": 3
+          },
+          {
+            "id": "252107",
+            "name": "Vinícius Júnior",
+            "team": {
+              "id": "86",
+              "name": "Real Madrid",
+              "abbreviation": "RMA",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
             },
             "goals": 3,
             "assists": 3
@@ -10612,18 +10624,6 @@
             "assists": 3
           },
           {
-            "id": "252107",
-            "name": "Vinícius Júnior",
-            "team": {
-              "id": "86",
-              "name": "Real Madrid",
-              "abbreviation": "RMA",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-            },
-            "goals": 2,
-            "assists": 3
-          },
-          {
             "id": "235072",
             "name": "Carlos Soler",
             "team": {
@@ -10632,7 +10632,7 @@
               "abbreviation": "RSO",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
             },
-            "goals": 1,
+            "goals": 2,
             "assists": 3
           },
           {
@@ -10665,7 +10665,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-13T23:39:42.591Z",
+      "updatedUtc": "2026-12-14T13:39:43.530Z",
       "matches": [
         {
           "id": "401875056",
@@ -12169,6 +12169,36 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50778538/massimiliano-allegri-napoli-ruben-amorim-interview-finish",
+          "title": "Massimiliano Allegri fumes after waiting for Ruben Amorim interview to finish",
+          "description": "Napoli boss Massimiliano Allegri was left furious after being made to wait 16 minutes for AC Milan counterpart Ruben Amorim's interview to conclude.",
+          "url": "https://www.espn.com/soccer/story/_/id/50778538/massimiliano-allegri-napoli-ruben-amorim-interview-finish",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0904/r1711401_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-14T10:30:14Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50778113/transfer-rumors-news-juventus-usmnt-folarin-balogun",
+          "title": "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan",
+          "description": "Folarin Balogun has recently been linked with a move to Manchester United, but Juventus are now working on a loan deal. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50778113/transfer-rumors-news-juventus-usmnt-folarin-balogun",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759821_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-14T08:33:49Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50778102/ruben-amorim-ac-milan-serie-ssc-napoli",
+          "title": "Ruben Amorim: AC Milan must win games like Napoli to be 'real' Serie A contender",
+          "description": "Ruben Amorim has said he believes AC Milan \"should have won\" against SSC Napoli if the team want to be a \"real contender.\"",
+          "url": "https://www.espn.com/soccer/story/_/id/50778102/ruben-amorim-ac-milan-serie-ssc-napoli",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759822_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-14T08:47:08Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "http://www.espn.com/soccer/report/_/gameId/401875028",
           "title": "Pulisic, McTominay trade goals in AC Milan draw with Napoli",
           "description": "AC Milan's five-match winning run in Serie A came to an end as a 1-1 draw against Napoli saw them miss the chance to move second in the table on Sunday.",
@@ -12377,36 +12407,6 @@
           "publishedUtc": "2026-11-24T22:38:39Z",
           "source": "ESPN",
           "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50575536/lazio-serie-fan-protests-claudio-lotito",
-          "title": "Lazio are top of Serie A despite playing without their fans",
-          "description": "Lazio's success this season has been one of the big stories in Serie A, made more remarkable by the fact that their fans won't attend home games until the club is sold.",
-          "url": "https://www.espn.com/soccer/story/_/id/50575536/lazio-serie-fan-protests-claudio-lotito",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1124/r1750526_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-24T14:18:42Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401874989",
-          "title": "Milan into top four as classy Pulisic solo goal caps Serie A rout",
-          "description": "AC Milan racked up their biggest win of the season under Ruben Amorim as Frosinone were beaten 5-1 at San Siro on Sunday.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401874989",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1122/r1749701_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-22T20:27:47Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50554626/scott-mctominay-napoli-torino",
-          "title": "Scott McTominay sinks Torino to end Napoli's three-game winless streak",
-          "description": "Scott McTominay's second-half strike earned Napoli a hard-fought 1-0 win over Torino to ease the pressure on manager Massimiliano Allegri.",
-          "url": "https://www.espn.com/soccer/story/_/id/50554626/scott-mctominay-napoli-torino",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1121/r1749217_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-21T22:31:02Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -12421,7 +12421,7 @@
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
             },
             "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/259481.png",
-            "goals": 13,
+            "goals": 14,
             "assists": 3
           },
           {
@@ -12485,6 +12485,31 @@
             "assists": 0
           },
           {
+            "id": "323113",
+            "name": "Tijjani Noslin",
+            "team": {
+              "id": "112",
+              "name": "Lazio",
+              "abbreviation": "LAZ",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+            },
+            "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/323113.png",
+            "goals": 7,
+            "assists": 5
+          },
+          {
+            "id": "219713",
+            "name": "Lautaro Martínez",
+            "team": {
+              "id": "110",
+              "name": "Internazionale",
+              "abbreviation": "INT",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+            },
+            "goals": 7,
+            "assists": 3
+          },
+          {
             "id": "262071",
             "name": "Tasos Douvikas",
             "team": {
@@ -12510,17 +12535,16 @@
             "assists": 6
           },
           {
-            "id": "323113",
-            "name": "Tijjani Noslin",
+            "id": "225607",
+            "name": "Christian Pulisic",
             "team": {
-              "id": "112",
-              "name": "Lazio",
-              "abbreviation": "LAZ",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+              "id": "103",
+              "name": "AC Milan",
+              "abbreviation": "MIL",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
             },
-            "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/323113.png",
             "goals": 6,
-            "assists": 5
+            "assists": 1
           },
           {
             "id": "275444",
@@ -12547,6 +12571,18 @@
             "assists": 0
           },
           {
+            "id": "213725",
+            "name": "Ché Adams",
+            "team": {
+              "id": "239",
+              "name": "Torino",
+              "abbreviation": "TOR",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
+            },
+            "goals": 6,
+            "assists": 0
+          },
+          {
             "id": "312757",
             "name": "Mateo Pellegrino",
             "team": {
@@ -12557,6 +12593,18 @@
             },
             "goals": 6,
             "assists": 0
+          },
+          {
+            "id": "291550",
+            "name": "Gustav Isaksen",
+            "team": {
+              "id": "112",
+              "name": "Lazio",
+              "abbreviation": "LAZ",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+            },
+            "goals": 5,
+            "assists": 3
           },
           {
             "id": "323974",
@@ -12583,42 +12631,6 @@
             "assists": 2
           },
           {
-            "id": "291550",
-            "name": "Gustav Isaksen",
-            "team": {
-              "id": "112",
-              "name": "Lazio",
-              "abbreviation": "LAZ",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
-            },
-            "goals": 5,
-            "assists": 2
-          },
-          {
-            "id": "219713",
-            "name": "Lautaro Martínez",
-            "team": {
-              "id": "110",
-              "name": "Internazionale",
-              "abbreviation": "INT",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
-            },
-            "goals": 5,
-            "assists": 2
-          },
-          {
-            "id": "225607",
-            "name": "Christian Pulisic",
-            "team": {
-              "id": "103",
-              "name": "AC Milan",
-              "abbreviation": "MIL",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
-            },
-            "goals": 5,
-            "assists": 1
-          },
-          {
             "id": "290545",
             "name": "Daniel Maldini",
             "team": {
@@ -12643,18 +12655,6 @@
             "assists": 1
           },
           {
-            "id": "213725",
-            "name": "Ché Adams",
-            "team": {
-              "id": "239",
-              "name": "Torino",
-              "abbreviation": "TOR",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
-            },
-            "goals": 5,
-            "assists": 0
-          },
-          {
             "id": "250850",
             "name": "Davide Frattesi",
             "team": {
@@ -12665,6 +12665,18 @@
             },
             "goals": 5,
             "assists": 0
+          },
+          {
+            "id": "204669",
+            "name": "Mattia Zaccagni",
+            "team": {
+              "id": "112",
+              "name": "Lazio",
+              "abbreviation": "LAZ",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+            },
+            "goals": 4,
+            "assists": 7
           },
           {
             "id": "337970",
@@ -12700,7 +12712,7 @@
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
             },
             "goals": 4,
-            "assists": 1
+            "assists": 2
           },
           {
             "id": "306390",
@@ -12739,16 +12751,16 @@
             "assists": 0
           },
           {
-            "id": "204669",
-            "name": "Mattia Zaccagni",
+            "id": "255850",
+            "name": "Scott McTominay",
             "team": {
-              "id": "112",
-              "name": "Lazio",
-              "abbreviation": "LAZ",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+              "id": "114",
+              "name": "Napoli",
+              "abbreviation": "NAP",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
             },
-            "goals": 3,
-            "assists": 7
+            "goals": 4,
+            "assists": 0
           },
           {
             "id": "356536",
@@ -12761,18 +12773,6 @@
             },
             "goals": 3,
             "assists": 5
-          },
-          {
-            "id": "360714",
-            "name": "Giorgi Kvernadze",
-            "team": {
-              "id": "4057",
-              "name": "Frosinone",
-              "abbreviation": "FRO",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
-            },
-            "goals": 3,
-            "assists": 4
           }
         ],
         "assists": [
@@ -12785,7 +12785,7 @@
               "abbreviation": "LAZ",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
             },
-            "goals": 3,
+            "goals": 4,
             "assists": 7
           },
           {
@@ -12834,7 +12834,7 @@
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
             },
             "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/323113.png",
-            "goals": 6,
+            "goals": 7,
             "assists": 5
           },
           {
@@ -12869,6 +12869,18 @@
               "name": "Internazionale",
               "abbreviation": "INT",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+            },
+            "goals": 0,
+            "assists": 5
+          },
+          {
+            "id": "338266",
+            "name": "Gvidas Gineitis",
+            "team": {
+              "id": "239",
+              "name": "Torino",
+              "abbreviation": "TOR",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
             },
             "goals": 0,
             "assists": 5
@@ -12967,7 +12979,7 @@
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
             },
             "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/259481.png",
-            "goals": 13,
+            "goals": 14,
             "assists": 3
           },
           {
@@ -12980,6 +12992,30 @@
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
             },
             "goals": 9,
+            "assists": 3
+          },
+          {
+            "id": "219713",
+            "name": "Lautaro Martínez",
+            "team": {
+              "id": "110",
+              "name": "Internazionale",
+              "abbreviation": "INT",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+            },
+            "goals": 7,
+            "assists": 3
+          },
+          {
+            "id": "291550",
+            "name": "Gustav Isaksen",
+            "team": {
+              "id": "112",
+              "name": "Lazio",
+              "abbreviation": "LAZ",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+            },
+            "goals": 5,
             "assists": 3
           },
           {
@@ -13055,6 +13091,18 @@
             "assists": 3
           },
           {
+            "id": "204441",
+            "name": "Nicolò Barella",
+            "team": {
+              "id": "110",
+              "name": "Internazionale",
+              "abbreviation": "INT",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+            },
+            "goals": 2,
+            "assists": 3
+          },
+          {
             "id": "259871",
             "name": "Ricardo Mangas",
             "team": {
@@ -13089,54 +13137,6 @@
             },
             "goals": 1,
             "assists": 3
-          },
-          {
-            "id": "235453",
-            "name": "Dany Mota",
-            "team": {
-              "id": "4007",
-              "name": "Monza",
-              "abbreviation": "MON",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
-            },
-            "goals": 0,
-            "assists": 3
-          },
-          {
-            "id": "194748",
-            "name": "Federico Dimarco",
-            "team": {
-              "id": "110",
-              "name": "Internazionale",
-              "abbreviation": "INT",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
-            },
-            "goals": 0,
-            "assists": 3
-          },
-          {
-            "id": "338266",
-            "name": "Gvidas Gineitis",
-            "team": {
-              "id": "239",
-              "name": "Torino",
-              "abbreviation": "TOR",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
-            },
-            "goals": 0,
-            "assists": 3
-          },
-          {
-            "id": "287790",
-            "name": "Nicolò Cambiaghi",
-            "team": {
-              "id": "107",
-              "name": "Bologna",
-              "abbreviation": "BOL",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
-            },
-            "goals": 0,
-            "assists": 3
           }
         ]
       }
@@ -13156,7 +13156,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-13T23:39:42.544Z",
+      "updatedUtc": "2026-12-14T13:39:43.681Z",
       "matches": [
         {
           "id": "401884736",
@@ -14797,6 +14797,18 @@
             "assists": 2
           },
           {
+            "id": "310883",
+            "name": "Igor Matanovic",
+            "team": {
+              "id": "126",
+              "name": "SC Freiburg",
+              "abbreviation": "SCF",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
+            },
+            "goals": 8,
+            "assists": 1
+          },
+          {
             "id": "234376",
             "name": "Phillip Tietz",
             "team": {
@@ -14881,18 +14893,6 @@
             "assists": 2
           },
           {
-            "id": "310883",
-            "name": "Igor Matanovic",
-            "team": {
-              "id": "126",
-              "name": "SC Freiburg",
-              "abbreviation": "SCF",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
-            },
-            "goals": 6,
-            "assists": 1
-          },
-          {
             "id": "324766",
             "name": "Rômulo",
             "team": {
@@ -14900,6 +14900,18 @@
               "name": "RB Leipzig",
               "abbreviation": "RBL",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
+            },
+            "goals": 6,
+            "assists": 0
+          },
+          {
+            "id": "303031",
+            "name": "Yuito Suzuki",
+            "team": {
+              "id": "126",
+              "name": "SC Freiburg",
+              "abbreviation": "SCF",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
             },
             "goals": 6,
             "assists": 0
@@ -14960,18 +14972,6 @@
               "name": "SC Paderborn 07",
               "abbreviation": "SCP",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png"
-            },
-            "goals": 5,
-            "assists": 0
-          },
-          {
-            "id": "303031",
-            "name": "Yuito Suzuki",
-            "team": {
-              "id": "126",
-              "name": "SC Freiburg",
-              "abbreviation": "SCF",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
             },
             "goals": 5,
             "assists": 0
@@ -15049,6 +15049,18 @@
             "assists": 2
           },
           {
+            "id": "292169",
+            "name": "Adam Hlozek",
+            "team": {
+              "id": "7911",
+              "name": "TSG Hoffenheim",
+              "abbreviation": "TSG",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
+            },
+            "goals": 4,
+            "assists": 1
+          },
+          {
             "id": "312112",
             "name": "Eren Dinkci",
             "team": {
@@ -15104,18 +15116,6 @@
               "name": "FC Cologne",
               "abbreviation": "KOE",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png"
-            },
-            "goals": 4,
-            "assists": 0
-          },
-          {
-            "id": "214203",
-            "name": "Maximilian Eggestein",
-            "team": {
-              "id": "126",
-              "name": "SC Freiburg",
-              "abbreviation": "SCF",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
             },
             "goals": 4,
             "assists": 0
@@ -15195,6 +15195,18 @@
             "assists": 5
           },
           {
+            "id": "361212",
+            "name": "Ibrahim Maza",
+            "team": {
+              "id": "131",
+              "name": "Bayer Leverkusen",
+              "abbreviation": "B04",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
+            },
+            "goals": 3,
+            "assists": 4
+          },
+          {
             "id": "310692",
             "name": "Lukas Petkov",
             "team": {
@@ -15240,6 +15252,18 @@
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png"
             },
             "goals": 2,
+            "assists": 4
+          },
+          {
+            "id": "219294",
+            "name": "Aleix García",
+            "team": {
+              "id": "131",
+              "name": "Bayer Leverkusen",
+              "abbreviation": "B04",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
+            },
+            "goals": 1,
             "assists": 4
           },
           {
@@ -15315,15 +15339,15 @@
             "assists": 3
           },
           {
-            "id": "361212",
-            "name": "Ibrahim Maza",
+            "id": "331057",
+            "name": "Fisnik Asllani",
             "team": {
-              "id": "131",
-              "name": "Bayer Leverkusen",
-              "abbreviation": "B04",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
+              "id": "7911",
+              "name": "TSG Hoffenheim",
+              "abbreviation": "TSG",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
             },
-            "goals": 3,
+            "goals": 2,
             "assists": 3
           },
           {
@@ -15339,30 +15363,6 @@
             "assists": 3
           },
           {
-            "id": "219294",
-            "name": "Aleix García",
-            "team": {
-              "id": "131",
-              "name": "Bayer Leverkusen",
-              "abbreviation": "B04",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
-            },
-            "goals": 1,
-            "assists": 3
-          },
-          {
-            "id": "331057",
-            "name": "Fisnik Asllani",
-            "team": {
-              "id": "7911",
-              "name": "TSG Hoffenheim",
-              "abbreviation": "TSG",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
-            },
-            "goals": 1,
-            "assists": 3
-          },
-          {
             "id": "190161",
             "name": "Joshua Kimmich",
             "team": {
@@ -15370,6 +15370,30 @@
               "name": "Bayern Munich",
               "abbreviation": "MUN",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+            },
+            "goals": 1,
+            "assists": 3
+          },
+          {
+            "id": "231190",
+            "name": "Niklas Beste",
+            "team": {
+              "id": "126",
+              "name": "SC Freiburg",
+              "abbreviation": "SCF",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
+            },
+            "goals": 1,
+            "assists": 3
+          },
+          {
+            "id": "179571",
+            "name": "Vincenzo Grifo",
+            "team": {
+              "id": "126",
+              "name": "SC Freiburg",
+              "abbreviation": "SCF",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
             },
             "goals": 1,
             "assists": 3
@@ -15458,30 +15482,6 @@
             },
             "goals": 0,
             "assists": 3
-          },
-          {
-            "id": "212330",
-            "name": "Patrik Schick",
-            "team": {
-              "id": "131",
-              "name": "Bayer Leverkusen",
-              "abbreviation": "B04",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
-            },
-            "goals": 13,
-            "assists": 2
-          },
-          {
-            "id": "359793",
-            "name": "Younes Ebnoutalib",
-            "team": {
-              "id": "125",
-              "name": "Eintracht Frankfurt",
-              "abbreviation": "SGE",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png"
-            },
-            "goals": 8,
-            "assists": 2
           }
         ]
       }
@@ -15501,7 +15501,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-13T23:39:42.453Z",
+      "updatedUtc": "2026-12-14T13:39:43.699Z",
       "matches": [
         {
           "id": "401876395",
@@ -16924,8 +16924,20 @@
               "abbreviation": "REN",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png"
             },
+            "goals": 12,
+            "assists": 2
+          },
+          {
+            "id": "259743",
+            "name": "Amine Gouiri",
+            "team": {
+              "id": "176",
+              "name": "Marseille",
+              "abbreviation": "OLM",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
+            },
             "goals": 11,
-            "assists": 1
+            "assists": 4
           },
           {
             "id": "271137",
@@ -16940,18 +16952,6 @@
             "assists": 5
           },
           {
-            "id": "259743",
-            "name": "Amine Gouiri",
-            "team": {
-              "id": "176",
-              "name": "Marseille",
-              "abbreviation": "OLM",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
-            },
-            "goals": 9,
-            "assists": 4
-          },
-          {
             "id": "311118",
             "name": "Elye Wahi",
             "team": {
@@ -16962,6 +16962,18 @@
             },
             "goals": 9,
             "assists": 2
+          },
+          {
+            "id": "282381",
+            "name": "Boulaye Dia",
+            "team": {
+              "id": "169",
+              "name": "Stade Rennais",
+              "abbreviation": "REN",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png"
+            },
+            "goals": 7,
+            "assists": 0
           },
           {
             "id": "293347",
@@ -17048,18 +17060,6 @@
             "assists": 1
           },
           {
-            "id": "282381",
-            "name": "Boulaye Dia",
-            "team": {
-              "id": "169",
-              "name": "Stade Rennais",
-              "abbreviation": "REN",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png"
-            },
-            "goals": 6,
-            "assists": 0
-          },
-          {
             "id": "243514",
             "name": "Josh Maja",
             "team": {
@@ -17120,6 +17120,18 @@
             "assists": 3
           },
           {
+            "id": "318389",
+            "name": "Matthis Abline",
+            "team": {
+              "id": "174",
+              "name": "AS Monaco",
+              "abbreviation": "MON",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
+            },
+            "goals": 4,
+            "assists": 2
+          },
+          {
             "id": "243844",
             "name": "Sebastian Szymanski",
             "team": {
@@ -17169,18 +17181,6 @@
             "assists": 1
           },
           {
-            "id": "318389",
-            "name": "Matthis Abline",
-            "team": {
-              "id": "174",
-              "name": "AS Monaco",
-              "abbreviation": "MON",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
-            },
-            "goals": 4,
-            "assists": 1
-          },
-          {
             "id": "362777",
             "name": "Thomas Jørgensen",
             "team": {
@@ -17200,6 +17200,18 @@
               "name": "Lille",
               "abbreviation": "LILL",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png"
+            },
+            "goals": 4,
+            "assists": 0
+          },
+          {
+            "id": "282643",
+            "name": "Folarin Balogun",
+            "team": {
+              "id": "174",
+              "name": "AS Monaco",
+              "abbreviation": "MON",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
             },
             "goals": 4,
             "assists": 0
@@ -17241,6 +17253,18 @@
             "assists": 3
           },
           {
+            "id": "370758",
+            "name": "Zachary Athekame",
+            "team": {
+              "id": "167",
+              "name": "Lyon",
+              "abbreviation": "LYON",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
+            },
+            "goals": 3,
+            "assists": 3
+          },
+          {
             "id": "418536",
             "name": "Adil Bourabaa",
             "team": {
@@ -17248,30 +17272,6 @@
               "name": "Le Mans",
               "abbreviation": "MNS",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png"
-            },
-            "goals": 3,
-            "assists": 2
-          },
-          {
-            "id": "238917",
-            "name": "Amine Harit",
-            "team": {
-              "id": "176",
-              "name": "Marseille",
-              "abbreviation": "OLM",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
-            },
-            "goals": 3,
-            "assists": 2
-          },
-          {
-            "id": "243748",
-            "name": "Danny Namaso",
-            "team": {
-              "id": "172",
-              "name": "AJ Auxerre",
-              "abbreviation": "AUX",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png"
             },
             "goals": 3,
             "assists": 2
@@ -17316,6 +17316,18 @@
             "assists": 5
           },
           {
+            "id": "372260",
+            "name": "Mahamadou Nagida",
+            "team": {
+              "id": "169",
+              "name": "Stade Rennais",
+              "abbreviation": "REN",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png"
+            },
+            "goals": 0,
+            "assists": 5
+          },
+          {
             "id": "259743",
             "name": "Amine Gouiri",
             "team": {
@@ -17324,7 +17336,7 @@
               "abbreviation": "OLM",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
             },
-            "goals": 9,
+            "goals": 11,
             "assists": 4
           },
           {
@@ -17400,6 +17412,18 @@
             "assists": 3
           },
           {
+            "id": "370758",
+            "name": "Zachary Athekame",
+            "team": {
+              "id": "167",
+              "name": "Lyon",
+              "abbreviation": "LYON",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
+            },
+            "goals": 3,
+            "assists": 3
+          },
+          {
             "id": "173266",
             "name": "Adrien Thomasson",
             "team": {
@@ -17467,18 +17491,6 @@
               "name": "Nice",
               "abbreviation": "NICE",
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png"
-            },
-            "goals": 2,
-            "assists": 3
-          },
-          {
-            "id": "370758",
-            "name": "Zachary Athekame",
-            "team": {
-              "id": "167",
-              "name": "Lyon",
-              "abbreviation": "LYON",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
             },
             "goals": 2,
             "assists": 3
@@ -17617,27 +17629,15 @@
             "assists": 3
           },
           {
-            "id": "311118",
-            "name": "Elye Wahi",
+            "id": "323850",
+            "name": "Esteban Lepaul",
             "team": {
-              "id": "2502",
-              "name": "Nice",
-              "abbreviation": "NICE",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png"
+              "id": "169",
+              "name": "Stade Rennais",
+              "abbreviation": "REN",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png"
             },
-            "goals": 9,
-            "assists": 2
-          },
-          {
-            "id": "301262",
-            "name": "Amine El Ouazzani",
-            "team": {
-              "id": "7868",
-              "name": "Angers",
-              "abbreviation": "ANG",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png"
-            },
-            "goals": 6,
+            "goals": 12,
             "assists": 2
           }
         ]
@@ -17658,7 +17658,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-13T23:39:42.354Z",
+      "updatedUtc": "2026-12-14T13:39:43.834Z",
       "matches": [
         {
           "id": "401861146",
@@ -20887,7 +20887,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-13T23:39:42.661Z",
+      "updatedUtc": "2026-12-14T13:39:43.847Z",
       "matches": [
         {
           "id": "401933535",
@@ -22082,6 +22082,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50776080/united-states-legend-tim-ream-retires",
+          "title": "U.S. legend Ream retires from game as 'dream comes to an end'",
+          "description": "Tim Ream announced his retirement from professional soccer on Sunday, posting on social media that today \"is the day the dream comes to an end.\"",
+          "url": "https://www.espn.com/soccer/story/_/id/50776080/united-states-legend-tim-ream-retires",
+          "imageUrl": "https://a.espncdn.com/photo/2024/0903/r1381576_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-14T02:06:19Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50771931/burki-whitecaps-turf-field-loss-st-louis",
           "title": "Bürki slams Whitecaps turf field after loss: 'Not worth playing a final on'",
           "description": "St. Louis City goalkeeper Roman Bürki said the artificial turf at BC Place isn't worth playing on following a 2-0 loss to the Vancouver Whitecaps in the Western Conference final on Saturday night.",
@@ -22308,16 +22318,6 @@
           "url": "http://www.espn.com/soccer/report/_/gameId/401937447",
           "imageUrl": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401937447.png?templateId=espn.applewatch.awayhome.1",
           "publishedUtc": "2026-12-07T02:05:03Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401937600",
-          "title": "St. Louis continues dream run, beats Dallas to reach conference final",
-          "description": "Dante Polvara and Simon Becher scored shortly after a red card for Osaze Urhoghide as St. Louis City SC beat FC Dallas 2-0 on Sunday in the MLS playoffs to advance to its first Western Conference final.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401937600",
-          "imageUrl": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401937600.png?templateId=espn.applewatch.awayhome.1",
-          "publishedUtc": "2026-12-07T01:40:09Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -23084,7 +23084,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-13T23:39:42.427Z",
+      "updatedUtc": "2026-12-14T13:39:44.002Z",
       "matches": [
         {
           "id": "760415",
@@ -26463,6 +26463,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/espn/story/_/id/50778264/former-fifa-nba-execs-real-madrid-external-advisor-unite-fight-stadium-decay-africa",
+          "title": "Former FIFA, NBA execs, Real Madrid external advisor unite to fight stadium decay in Africa",
+          "description": "A new 29-member African Collaborations Group (ACG) advisory board is engaging African governments to ensure sporting facilities do not go to waste.",
+          "url": "https://www.espn.com/espn/story/_/id/50778264/former-fifa-nba-execs-real-madrid-external-advisor-unite-fight-stadium-decay-africa",
+          "imageUrl": "https://a.espncdn.com/photo/2017/0729/r237513_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-14T10:27:58Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50756241/uswnt-clash-headlines-massive-wwc-tests-philippines",
           "title": "USWNT clash headlines massive WWC tests for Philippines",
           "description": "The Filipinas will face the United States, Sweden and Republic of Ireland in Group H of the FIFA Women's World Cup.",
@@ -26678,16 +26688,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50460862/nico-paz-como-argentina-lionel-messi",
           "imageUrl": "https://a.espncdn.com/photo/2026/1112/r1744745_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-16T09:02:57Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50479233/japan-revenge-brazil-dramatic-late-win",
-          "title": "Stars set Singapore alight as Japan exact revenge on Brazil with dramatic late win",
-          "description": "Japan have exacted revenge over Brazil for their World Cup elimination with a dramatic 3-2 win in Singapore on Saturday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50479233/japan-revenge-brazil-dramatic-late-win",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1114/r1745640_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-14T15:24:28Z",
           "source": "ESPN",
           "transfer": false
         }
