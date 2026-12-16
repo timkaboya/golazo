@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-15T11:18:04.111Z",
+  "updatedUtc": "2026-12-16T05:49:45.663Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-15T11:18:03.708Z",
+      "updatedUtc": "2026-12-16T05:49:45.444Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-15T11:18:03.847Z",
+      "updatedUtc": "2026-12-16T05:49:45.458Z",
       "matches": [
         {
           "id": "401915506",
@@ -4970,7 +4970,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-15T11:18:03.994Z",
+      "updatedUtc": "2026-12-16T05:49:45.529Z",
       "matches": [
         {
           "id": "401879233",
@@ -7122,14 +7122,94 @@
       ],
       "news": [
         {
-          "id": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
-          "title": "Transfer rumors, news: Bayern Munich eye Arsenal's Kai Havertz as Harry Kane backup",
-          "description": "Bayern Munich are lining up a move for Arsenal striker Kai Havertz. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753035_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-15T10:51:53Z",
+          "id": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league",
+          "title": "Refs' chief: Officials who denied City penalty at Arsenal 'know they were wrong'",
+          "description": "The Premier League's referees' chief Howard Webb said the officials who failed to award Manchester City a penalty against Arsenal \"know they were wrong.\"",
+          "url": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760369_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-15T23:20:54Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment",
+          "title": "Man City reach Carabao Cup semifinals, which might mean more than any Premier League result",
+          "description": "Lifting the Carabao Cup might mean more for Man City than winning the Premier League in a sign of these bizarre times.",
+          "url": "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760482_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-16T00:13:58Z",
           "source": "ESPN",
           "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
+          "title": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
+          "description": "Arsenal are keeping close tabs on U.S. international Alex Freeman. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760474_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-15T21:45:22Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50791302/prince-william-premier-league-financial-rules-aston-villa",
+          "title": "Prince William says Premier League financial rules 'not fit for purpose'",
+          "description": "The Prince of Wales says Premier League financial rules are \"not fit for purpose\" after growing \"frustrated\" by Aston Villa's restrictions in the transfer market.",
+          "url": "https://www.espn.com/soccer/story/_/id/50791302/prince-william-premier-league-financial-rules-aston-villa",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760423_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-15T19:52:07Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
+          "title": "What next for the Glazers at Man United? Will they sell amid relegation battle or wait until February?",
+          "description": "Would the Glazer family sell Manchester United amid their battle against Premier League relegation? And why is Feb. 20 such an important date?",
+          "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760301_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-15T15:44:02Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50788782/mateus-fernandes-tottenham-de-zerbi-premier-league",
+          "title": "De Zerbi challenges Fernandes to produce 'more' and regain Tottenham place",
+          "description": "Roberto De Zerbi has demanded more from marquee signing Mateus Fernandes, as the Portuguese midfielder was left on the bench for the defeat to Hull City.",
+          "url": "https://www.espn.com/soccer/story/_/id/50788782/mateus-fernandes-tottenham-de-zerbi-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760264_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-15T13:29:25Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50788015/wayne-rooney-man-united-bruno-fernandes",
+          "title": "'An embarrassment': Wayne Rooney rips into Man United, Bruno Fernandes a 'liability'",
+          "description": "Wayne Rooney has ripped into Manchester United's squad after their latest disastrous defeat, calling them \"big babies,\" an \"absolute embarrassment\" and singling out Bruno Fernandes as a \"liability.\"",
+          "url": "https://www.espn.com/soccer/story/_/id/50788015/wayne-rooney-man-united-bruno-fernandes",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760251_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-15T11:28:31Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50787786/steven-gerrard-arne-slot-liverpool-premier-league",
+          "title": "Gerrard on Slot's comments about Liverpool departure: 'Respectfully, don't speak'",
+          "description": "Steven Gerrard has blasted Arne Slot for the former Liverpool boss' recent comments about his departure from the club this summer.",
+          "url": "https://www.espn.com/soccer/story/_/id/50787786/steven-gerrard-arne-slot-liverpool-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760234_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-15T11:02:28Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50787864/hull-city-premier-league-oli-mcburnie",
+          "title": "Hull in the Champions League? No possession, no problem -- how they're defying odds",
+          "description": "Hull City are the story of the Premier League season so far but what have been the keys to their impressive first half of the campaign?",
+          "url": "https://www.espn.com/soccer/story/_/id/50787864/hull-city-premier-league-oli-mcburnie",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760246_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-15T11:57:24Z",
+          "source": "ESPN",
+          "transfer": false
         },
         {
           "id": "https://www.espn.com/video/clip/_/id/50787634/usmnt-adams-needs-forget-performance-vs-arsenal",
@@ -7147,7 +7227,7 @@
           "description": "Hull's impressive return to the Premier League took a bizarre twist on Monday night as two of their players celebrated goals against Tottenham by wearing a mask of former Spurs midfielder Jamie O'Hara.",
           "url": "https://www.espn.com/soccer/story/_/id/50787185/hull-tottenham-jamie-ohara-jason-cundy-masks",
           "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760220_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-15T08:15:12Z",
+          "publishedUtc": "2026-12-15T12:01:46Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7278,86 +7358,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united",
           "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759861_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-14T13:22:25Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
-          "title": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
-          "description": "The winter window opens on Jan. 1, and there are plenty of players who will see it as a chance to land a big move or kick-start their career elsewhere.",
-          "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759848_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T13:55:36Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50778722/man-city-appeal-guilty-verdict-premier-league-breaches",
-          "title": "Enzo Maresca: Thinking about Man City appeal is a 'waste of energy'",
-          "description": "Manchester City manager Enzo Maresca says thinking about the club's appeal against the verdict that they breached financial regulations is a \"waste of energy.\"",
-          "url": "https://www.espn.com/soccer/story/_/id/50778722/man-city-appeal-guilty-verdict-premier-league-breaches",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759837_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T10:51:42Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50778535/man-city-lawyer-confident-appeal-guilty-verdict",
-          "title": "Man City lawyer 'confident' as appeal against guilty verdict begins in London",
-          "description": "Manchester City lawyer Lord Pannick KC said he was \"confident\" as he headed into court on Monday for the start of the club's appeal against a ruling finding them guilty of serious financial misconduct.",
-          "url": "https://www.espn.com/soccer/story/_/id/50778535/man-city-lawyer-confident-appeal-guilty-verdict",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759834_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T10:30:06Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50774709/ogden-rips-joshua-zirkzee-another-blank-man-united",
-          "title": "Ogden rips into Joshua Zirkzee after another blank for Man United",
-          "description": "On The Group Chat, Mark Ogden and Liban of the SDS podcast agree that Joshua Zirkzee's time at Manchester United has to come to an end.",
-          "url": "https://www.espn.com/video/clip/_/id/50774709/ogden-rips-joshua-zirkzee-another-blank-man-united",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_Ogden_rips_into_Joshua_Zirkzee_after_another_blank_for_Man_United/dm_261213_Ogden_rips_into_Joshua_Zirkzee_after_another_blank_for_Man_United.jpg",
-          "publishedUtc": "2026-12-14T09:11:40Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50774461/man-united-crisis-deepens-2-1-loss-crystal-palace",
-          "title": "Man United's crisis deepens in 2-1 loss to Crystal Palace",
-          "description": "Manchester United's relegation fears intensify after a catastrophic 2-1 defeat to bottom club Crystal Palace.",
-          "url": "https://www.espn.com/video/clip/_/id/50774461/man-united-crisis-deepens-2-1-loss-crystal-palace",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_EPL_Highlight_Man_Uniteds_crisis_deepens_in_21_loss_to_Crystal_Palace_20261214_AUS_ONLY/dm_261213_EPL_Highlight_Man_Uniteds_crisis_deepens_in_21_loss_to_Crystal_Palace_20261214_AUS_ONLY.jpg",
-          "publishedUtc": "2026-12-13T23:12:52Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50774352/needs-change-19th-table",
-          "title": "Pochettino: Something needs to change when you are 19th in the table",
-          "description": "Manchester United head coach Mauricio Pochettino insists they need to \"keep believing\" to move out of the Premier League relegation zone.",
-          "url": "https://www.espn.com/video/clip/_/id/50774352/needs-change-19th-table",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_Pochettino_Something_needs_to_change_when_you_are_19th_in_the_table/dm_261213_Pochettino_Something_needs_to_change_when_you_are_19th_in_the_table.jpg",
-          "publishedUtc": "2026-12-13T23:04:39Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50771893/man-united-defense-relegation-premier-league-stats-analysis",
-          "title": "If Man United keep defending this way, relegation from Premier League is certain",
-          "description": "Man United's awful back line has the team right where it belongs: On track to be relegated out of the Premier League.",
-          "url": "https://www.espn.com/soccer/story/_/id/50771893/man-united-defense-relegation-premier-league-stats-analysis",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1213/r1759565_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-13T22:50:38Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50774074/hislop-leboeuf-disagree-light-arsenal-penalty",
-          "title": "Hislop and Leboeuf disagree over 'light' Arsenal penalty",
-          "description": "Shaka Hislop and Frank Lebouef are unable to agree on whether Arsenal's first penalty vs. Bournemouth was the correct decision.",
-          "url": "https://www.espn.com/video/clip/_/id/50774074/hislop-leboeuf-disagree-light-arsenal-penalty",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_Hislop_and_Leboeuf_disagree_over_light_Arsenal_penalty/dm_261213_Hislop_and_Leboeuf_disagree_over_light_Arsenal_penalty.jpg",
-          "publishedUtc": "2026-12-13T22:46:20Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -8107,7 +8107,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-15T11:18:04.052Z",
+      "updatedUtc": "2026-12-16T05:49:45.577Z",
       "matches": [
         {
           "id": "401882805",
@@ -9691,6 +9691,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50789850/celta-vigo-ionut-radu-home-robbery-espanyol-match",
+          "title": "Celta Vigo goalkeeper Radu saves penalty days after robbery at his home",
+          "description": "Ionuț Radu produced an outstanding performance for Celta Vigo against Espanyol on Monday, as he saved a penalty just days after a robbery at his home.",
+          "url": "https://www.espn.com/soccer/story/_/id/50789850/celta-vigo-ionut-radu-home-robbery-espanyol-match",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760336_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-15T16:25:42Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50783407/espanyol-vs-celta-vigo-game-highlights",
           "title": "Espanyol vs. Celta Vigo - Game Highlights",
           "description": "Watch the Game Highlights from Espanyol vs. Celta Vigo, 12/15/2026",
@@ -9919,16 +9929,6 @@
           "publishedUtc": "2026-12-11T22:02:02Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger",
-          "title": "Transfer rumors, news: Arsenal eye Real Betis winger Abde Ezzalzouli",
-          "description": "Arsenal will reportedly look to Spain to try to boost their attack by signing Real Betis winger Abde Ezzalzouli. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1211/r1758783_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-11T20:42:32Z",
-          "source": "ESPN",
-          "transfer": true
         }
       ],
       "leaders": {
@@ -10453,7 +10453,7 @@
           },
           {
             "id": "16340",
-            "name": "Javier Guerra",
+            "name": "Javi Guerra",
             "team": {
               "id": "94",
               "name": "Valencia",
@@ -10673,7 +10673,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-15T11:18:03.957Z",
+      "updatedUtc": "2026-12-16T05:49:45.591Z",
       "matches": [
         {
           "id": "401875056",
@@ -12185,6 +12185,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50790071/as-roma-coach-gasperini-2-match-ban-red-card-lazio-loss",
+          "title": "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
+          "description": "- Roma coach Gian Piero Gasperini was handed a two-match ban Tuesday following his sending-off during the derby loss to Lazio in Serie A.",
+          "url": "https://www.espn.com/soccer/story/_/id/50790071/as-roma-coach-gasperini-2-match-ban-red-card-lazio-loss",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760356_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-15T17:07:04Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50778113/transfer-rumors-news-juventus-usmnt-folarin-balogun",
           "title": "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan",
           "description": "Folarin Balogun has recently been linked with a move to Manchester United, but Juventus are now working on a loan deal. Transfer Talk has the latest.",
@@ -12411,16 +12421,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
           "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753272_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-29T22:42:25Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50603870/cesc-fabregas-barcelona-como-hansi-flick",
-          "title": "Cesc Fàbregas plays down Barcelona links, pledges immediate future to Como",
-          "description": "Cesc Fabregas has pledged his immediate future to Como amid speculation that he could one day succeed Hansi Flick at Barcelona.",
-          "url": "https://www.espn.com/soccer/story/_/id/50603870/cesc-fabregas-barcelona-como-hansi-flick",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1126/r1751604_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-26T13:07:29Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -13172,7 +13172,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-15T11:18:03.899Z",
+      "updatedUtc": "2026-12-16T05:49:45.533Z",
       "matches": [
         {
           "id": "401884736",
@@ -14534,16 +14534,6 @@
       ],
       "news": [
         {
-          "id": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
-          "title": "Transfer rumors, news: Bayern Munich eye Arsenal's Kai Havertz as Harry Kane backup",
-          "description": "Bayern Munich are lining up a move for Arsenal striker Kai Havertz. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753035_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-15T08:40:11Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
           "id": "https://www.espn.com/soccer/story/_/id/50778976/vincent-kompany-bayern-munich-shocking-slump-no-excuse",
           "title": "Vincent Kompany on Bayern Munich's shocking slump: 'No excuse'",
           "description": "Bayern Munich are in crisis and looks a shadow of the team that won a Bundesliga and German Cup double while reaching the Champions League semis last season.",
@@ -14770,6 +14760,16 @@
           "url": "https://www.espn.com/soccer/story/_/id/50611065/borussia-dortmund-vs-bayer-leverkusen-tv-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups",
           "imageUrl": "https://a.espncdn.com/photo/2026/1125/r1750989_608x342_16-9.jpg",
           "publishedUtc": "2026-11-27T16:53:06Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50611723/vincent-kompany-bayern-munich-jamal-musiala",
+          "title": "Vincent Kompany dismisses talk of Bayern unrest amid Jamal Musiala controversy",
+          "description": "Bayern Munich head coach Vincent Kompany and sporting director Christoph Freund have stressed off-field issues are not a distraction and they remain focused on the upcoming match against Hamburg.",
+          "url": "https://www.espn.com/soccer/story/_/id/50611723/vincent-kompany-bayern-munich-jamal-musiala",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1127/r1752044_1296x729_16-9.jpg",
+          "publishedUtc": "2026-11-27T14:45:47Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -15517,7 +15517,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-15T11:18:03.875Z",
+      "updatedUtc": "2026-12-16T05:49:45.588Z",
       "matches": [
         {
           "id": "401876395",
@@ -16704,7 +16704,7 @@
           "description": "Mamelodi Sundowns are only one game away from being crowned FIFA Intercontinental Cup champions, but that game is a mammoth test against back-to-back European champions Paris Saint-Germain in Al Rayyan, West of Doha, on Wednesday.",
           "url": "https://www.espn.com/espn/story/_/id/50787280/paris-saint-germain-vs-mamelodi-sundowns-kick-how-watch-fifa-intercontinental-cup-final",
           "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760230_1296x729_16-9.png",
-          "publishedUtc": "2026-12-15T08:54:07Z",
+          "publishedUtc": "2026-12-15T10:29:21Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -17674,7 +17674,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-15T11:18:03.967Z",
+      "updatedUtc": "2026-12-16T05:49:45.461Z",
       "matches": [
         {
           "id": "401861146",
@@ -20903,7 +20903,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-15T11:18:04.103Z",
+      "updatedUtc": "2026-12-16T05:49:45.650Z",
       "matches": [
         {
           "id": "401933535",
@@ -22098,12 +22098,42 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50791863/whitecaps-players-locked-mls-cup-amid-relocation-rumors-noise",
+          "title": "Whitecaps players locked in for MLS Cup amid relocation 'rumors,' 'noise'",
+          "description": "Vancouver Whitecaps manager Jesper Sorenson said it has \"not been that difficult\" to shield his players from the \"noise\" around reports of the club's possible sale and relocation.",
+          "url": "https://www.espn.com/soccer/story/_/id/50791863/whitecaps-players-locked-mls-cup-amid-relocation-rumors-noise",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760460_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-16T02:04:59Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50789675/lionel-messi-mls-mvp",
+          "title": "Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
+          "description": "After the death of his father, a midseason World Cup and several coaching changes, Lionel Messi's MVP season demonstrates just how special he is.",
+          "url": "https://www.espn.com/soccer/story/_/id/50789675/lionel-messi-mls-mvp",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760331_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-15T16:29:21Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp",
+          "title": "Messi sends 'big hug and thank you' after winning record 3rd straight MVP award",
+          "description": "Inter Miami CF star Lionel Messi was named MLS MVP for 2026 on Tuesday, becoming the first player in league history to win the award in three consecutive seasons.",
+          "url": "https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1019/r1733003_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-15T16:53:18Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50787463/toronto-fc-brian-priske-mls",
-          "title": "Toronto FC set to appoint Brian Priske as next manager - source",
-          "description": "Toronto FC is set to hire Brian Priske as the club's next manager, a source confirmed to ESPN.",
+          "title": "Toronto FC hires Priske after missing MLS playoffs for last six seasons",
+          "description": "Toronto FC has hired Brian Priske as the club's next manager.",
           "url": "https://www.espn.com/soccer/story/_/id/50787463/toronto-fc-brian-priske-mls",
           "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760227_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-15T08:35:43Z",
+          "publishedUtc": "2026-12-15T15:49:46Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -22304,36 +22334,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50716806/messi-joy-struggling-end-miami-season",
           "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757027_1024x576_16-9.jpg",
           "publishedUtc": "2026-12-08T09:13:24Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50708417/galaxy-firm-team-audit-plummet-mls-cup",
-          "title": "Sources: Galaxy hire firm to audit team after plummet from MLS Cup win",
-          "description": "The LA Galaxy has hired sports consulting company Sportsology to conduct a complete audit of the sporting side of the organization, sources told ESPN.",
-          "url": "https://www.espn.com/soccer/story/_/id/50708417/galaxy-firm-team-audit-plummet-mls-cup",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1208/r1757075_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-08T01:30:43Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50717992/lionel-messi-ready-go-mls-sprint-season",
-          "title": "Lionel Messi ready to go for MLS Sprint Season",
-          "description": "Lionel Messi looks forward to challenging for two titles with Inter Miami in the new-look MLS Sprint Season format.",
-          "url": "https://www.espn.com/video/clip/_/id/50717992/lionel-messi-ready-go-mls-sprint-season",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_Lionel_Messi_ready_to_go_for_MLS_Sprint_Season/dm_261207_Lionel_Messi_ready_to_go_for_MLS_Sprint_Season.jpg",
-          "publishedUtc": "2026-12-08T01:33:28Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50717705/lionel-messi-struggling-find-desire-again-tough-2026",
-          "title": "Lionel Messi struggling to find his 'desire' again after tough 2026",
-          "description": "Lionel Messi tells ESPN's Lizzy Becherano how struggles on and off the pitch have left him needing to find his love for the game again.",
-          "url": "https://www.espn.com/video/clip/_/id/50717705/lionel-messi-struggling-find-desire-again-tough-2026",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_Lionel_Messi_struggling_to_find_his_desire_again_after_tough_2026/dm_261207_Lionel_Messi_struggling_to_find_his_desire_again_after_tough_2026.jpg",
-          "publishedUtc": "2026-12-08T00:29:02Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -23100,7 +23100,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-15T11:18:04.111Z",
+      "updatedUtc": "2026-12-16T05:49:45.663Z",
       "matches": [
         {
           "id": "760415",
@@ -26479,6 +26479,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50789092/fifpro-europe-players-rest-welfare-football",
+          "title": "European football chiefs to ask FIFA to introduce minimum rest periods for players",
+          "description": "European football leaders will be asking FIFA to introduce minimum rest periods for players in order to protect their workload after international competitions like the World Cup have grown over the last decade.",
+          "url": "https://www.espn.com/soccer/story/_/id/50789092/fifpro-europe-players-rest-welfare-football",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760291_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-15T14:15:29Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/espn/story/_/id/50778264/former-fifa-nba-execs-real-madrid-external-advisor-unite-fight-stadium-decay-africa",
           "title": "Former FIFA, NBA execs, Real Madrid external advisor unite to fight stadium decay in Africa",
           "description": "A new 29-member African Collaborations Group (ACG) advisory board is engaging African governments to ensure sporting facilities do not go to waste.",
@@ -26694,16 +26704,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50460862/nico-paz-como-argentina-lionel-messi",
           "imageUrl": "https://a.espncdn.com/photo/2026/1112/r1744745_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-16T09:02:57Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50479233/japan-revenge-brazil-dramatic-late-win",
-          "title": "Stars set Singapore alight as Japan exact revenge on Brazil with dramatic late win",
-          "description": "Japan have exacted revenge over Brazil for their World Cup elimination with a dramatic 3-2 win in Singapore on Saturday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50479233/japan-revenge-brazil-dramatic-late-win",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1114/r1745640_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-14T15:24:28Z",
           "source": "ESPN",
           "transfer": false
         }
