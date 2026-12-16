@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-16T05:49:45.663Z",
+  "updatedUtc": "2026-12-16T16:59:06.921Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-16T05:49:45.444Z",
+      "updatedUtc": "2026-12-16T16:59:06.577Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-16T05:49:45.458Z",
+      "updatedUtc": "2026-12-16T16:59:06.548Z",
       "matches": [
         {
           "id": "401915506",
@@ -4970,7 +4970,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-16T05:49:45.529Z",
+      "updatedUtc": "2026-12-16T16:59:06.765Z",
       "matches": [
         {
           "id": "401879233",
@@ -7122,6 +7122,56 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+          "title": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-16T14:42:17Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium",
+          "title": "Newcastle plan to build new stadium and knock down St James' Park",
+          "description": "Newcastle have announced plans to build a new stadium to replace St James' Park.",
+          "url": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1216/r1760636_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-16T13:09:53Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50797212/jurrien-timber-arsenal-new-contract-arteta",
+          "title": "Jurriën Timber signs new Arsenal contract through to 2031",
+          "description": "Arsenal defender Jurriën Timber has signed a new five-year contract with the Premier League champions.",
+          "url": "https://www.espn.com/soccer/story/_/id/50797212/jurrien-timber-arsenal-new-contract-arteta",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1216/r1760619_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-16T10:40:58Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50796799/rayan-ait-nouri-man-city-exit",
+          "title": "Enzo Maresca: Rayan Aït-Nouri may seek January exit but hasn't asked to leave yet",
+          "description": "Enzo Maresca has left the door open for Rayan Aït-Nouri to leave Manchester City in January, but said the full-back has not yet asked for a move away.",
+          "url": "https://www.espn.com/soccer/story/_/id/50796799/rayan-ait-nouri-man-city-exit",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1105/r1741753_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-16T09:22:41Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50788188/transfers-spurs-middlesbrough-lankshear-kane-haaland",
+          "title": "Meet Will Lankshear: Hyped as 'the next Kane,' and with more goals than Haaland",
+          "description": "Middlesbrough striker Will Lankshear is the name on everyone's lips ahead of the January transfer window. But could he step up to the Premier League?",
+          "url": "https://www.espn.com/soccer/story/_/id/50788188/transfers-spurs-middlesbrough-lankshear-kane-haaland",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760248_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-16T08:49:03Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league",
           "title": "Refs' chief: Officials who denied City penalty at Arsenal 'know they were wrong'",
           "description": "The Premier League's referees' chief Howard Webb said the officials who failed to award Manchester City a penalty against Arsenal \"know they were wrong.\"",
@@ -7310,56 +7360,6 @@
           "publishedUtc": "2026-12-14T17:59:48Z",
           "source": "ESPN",
           "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50780463/man-united-fan-group-halt-new-plans",
-          "title": "Man United fan group wants halt on new stadium plans amid 'breakdown in trust'",
-          "description": "The Manchester United Supporters' Trust has criticised the club for the \"complete breakdown in trust\" with fans and called for a \"reset\" on plans for a new stadium.",
-          "url": "https://www.espn.com/soccer/story/_/id/50780463/man-united-fan-group-halt-new-plans",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1209/r1757607_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T19:52:31Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50776692/man-united-relegation-premier-league-chelsea-man-city",
-          "title": "Manchester United's relegation isn't certain ... yet. Plus: Lazio win Rome derby",
-          "description": "It looks really bad for Man United right now, but -- hear me out -- they're not finished yet. Plus: What we learned from Lazio winning the Rome derby, and Chelsea's 3-3 draw with Man City.",
-          "url": "https://www.espn.com/soccer/story/_/id/50776692/man-united-relegation-premier-league-chelsea-man-city",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759784_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T14:20:58Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50779573/arsenal-martin-odegaard-premier-league-title-race",
-          "title": "Martin Ødegaard: Arsenal 'needed' big win after recent disappointing run",
-          "description": "Martin Ødegaard said Arsenal needed their second-half display in Sunday's 4-1 win over Bournemouth to blow away the dust of their recent poor run.",
-          "url": "https://www.espn.com/soccer/story/_/id/50779573/arsenal-martin-odegaard-premier-league-title-race",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759886_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T13:55:54Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united",
-          "title": "Mauricio Pochettino considering double training sessions for Man United",
-          "description": "Manchester United head coach Mauricio Pochettino is considering implementing double training sessions this week as he tries to plot a way out of deepening relegation trouble.",
-          "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1208/r1757438_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T14:30:59Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united",
-          "title": "Thomas Frank warns Man United's Mauricio Pochettino 'it can take time' for things to improve",
-          "description": "Crystal Palace manager Thomas Frank has warned Manchester United boss Mauricio Pochettino that it will take time for things to turn around at Old Trafford.",
-          "url": "https://www.espn.com/soccer/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759861_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T13:22:25Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -8107,7 +8107,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-16T05:49:45.577Z",
+      "updatedUtc": "2026-12-16T16:59:06.829Z",
       "matches": [
         {
           "id": "401882805",
@@ -9691,6 +9691,26 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+          "title": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+          "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-16T14:42:17Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick",
+          "title": "Gabriel Jesus' biggest problem is Raphinha - Barcelona boss Flick",
+          "description": "Hansi Flick said Gabriel Jesus' biggest problem is Raphinha after the former Arsenal striker took his goal tally for the season to nine with a brace in Barcelona's 3-0 Copa del Rey win over third tier Real Zaragoza on Tuesday.",
+          "url": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1216/r1760630_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-16T12:28:17Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50789850/celta-vigo-ionut-radu-home-robbery-espanyol-match",
           "title": "Celta Vigo goalkeeper Radu saves penalty days after robbery at his home",
           "description": "Ionuț Radu produced an outstanding performance for Celta Vigo against Espanyol on Monday, as he saved a penalty just days after a robbery at his home.",
@@ -9907,26 +9927,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50761016/anthony-gordon-barcelona",
           "imageUrl": "https://a.espncdn.com/photo/2026/1212/r1759030_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-12T16:46:25Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50760524/levante-vs-alaves-game-highlights",
-          "title": "Levante vs. Alavés - Game Highlights",
-          "description": "Watch the Game Highlights from Levante vs. Alavés, 12/12/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50760524/levante-vs-alaves-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/2493c58e-e291-4fc1-aaa6-14bd51718c46/2493c58e-e291-4fc1-aaa6-14bd51718c46.jpg",
-          "publishedUtc": "2026-12-12T15:19:00Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50755079/elche-vs-sevilla-game-highlights",
-          "title": "Elche vs. Sevilla - Game Highlights",
-          "description": "Watch the Game Highlights from Elche vs. Sevilla, 12/14/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50755079/elche-vs-sevilla-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/9e2fba1e-7d85-435f-9541-e11a2d45039e/9e2fba1e-7d85-435f-9541-e11a2d45039e.jpg",
-          "publishedUtc": "2026-12-11T22:02:02Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -10673,7 +10673,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-16T05:49:45.591Z",
+      "updatedUtc": "2026-12-16T16:59:06.777Z",
       "matches": [
         {
           "id": "401875056",
@@ -13172,7 +13172,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-16T05:49:45.533Z",
+      "updatedUtc": "2026-12-16T16:59:06.836Z",
       "matches": [
         {
           "id": "401884736",
@@ -15517,7 +15517,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-16T05:49:45.588Z",
+      "updatedUtc": "2026-12-16T16:59:06.921Z",
       "matches": [
         {
           "id": "401876395",
@@ -16704,7 +16704,7 @@
           "description": "Mamelodi Sundowns are only one game away from being crowned FIFA Intercontinental Cup champions, but that game is a mammoth test against back-to-back European champions Paris Saint-Germain in Al Rayyan, West of Doha, on Wednesday.",
           "url": "https://www.espn.com/espn/story/_/id/50787280/paris-saint-germain-vs-mamelodi-sundowns-kick-how-watch-fifa-intercontinental-cup-final",
           "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760230_1296x729_16-9.png",
-          "publishedUtc": "2026-12-15T10:29:21Z",
+          "publishedUtc": "2026-12-16T15:09:50Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -17674,7 +17674,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-16T05:49:45.461Z",
+      "updatedUtc": "2026-12-16T16:59:06.598Z",
       "matches": [
         {
           "id": "401861146",
@@ -20903,7 +20903,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-16T05:49:45.650Z",
+      "updatedUtc": "2026-12-16T16:59:06.912Z",
       "matches": [
         {
           "id": "401933535",
@@ -23100,7 +23100,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-16T05:49:45.663Z",
+      "updatedUtc": "2026-12-16T16:59:06.779Z",
       "matches": [
         {
           "id": "760415",
@@ -26479,6 +26479,26 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50799464/fifa-refocus-peace-prize-football-award-president-trump",
+          "title": "FIFA to refocus Peace Prize after awarding it to President Trump",
+          "description": "FIFA will \"relaunch\" its controversial Peace Prize following widespread criticism over handing the inaugural award to U.S. President Donald Trump.",
+          "url": "https://www.espn.com/soccer/story/_/id/50799464/fifa-refocus-peace-prize-football-award-president-trump",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1216/r1760717_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-16T15:53:22Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50797948/fifa-council-three-direct-qualifying-spots-conmebol-2030",
+          "title": "FIFA Council OKs three direct qualifying spots for CONMEBOL in 2030",
+          "description": "The FIFA Council cleared three direct qualification spots for South America in 2030, with the chance for two more through intercontinental playoffs.",
+          "url": "https://www.espn.com/soccer/story/_/id/50797948/fifa-council-three-direct-qualifying-spots-conmebol-2030",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0831/r1709624_3_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-16T15:19:22Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50789092/fifpro-europe-players-rest-welfare-football",
           "title": "European football chiefs to ask FIFA to introduce minimum rest periods for players",
           "description": "European football leaders will be asking FIFA to introduce minimum rest periods for players in order to protect their workload after international competitions like the World Cup have grown over the last decade.",
@@ -26684,26 +26704,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50507180/hajime-moriyasu-japan-reign-ends-tuesday",
           "imageUrl": "https://a.espncdn.com/photo/2026/1117/r1746964_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-17T07:02:56Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50500125/fifa-worse-infantino-blatter",
-          "title": "Klopp: FIFA worse under Infantino than Blatter",
-          "description": "Klopp: FIFA worse under Infantino than Blatter",
-          "url": "https://www.espn.com/video/clip/_/id/50500125/fifa-worse-infantino-blatter",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1116/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL.jpg",
-          "publishedUtc": "2026-11-16T10:01:50Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50460862/nico-paz-como-argentina-lionel-messi",
-          "title": "Meet Como's Nico Paz, the heir to Lionel Messi's Argentina No. 10 shirt",
-          "description": "Como's Nico Paz has become one of the best young players in Europe, but now he faces the unenviable task of stepping into Lionel Messi's Argentina No. 10 shirt.",
-          "url": "https://www.espn.com/soccer/story/_/id/50460862/nico-paz-como-argentina-lionel-messi",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1112/r1744745_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-16T09:02:57Z",
           "source": "ESPN",
           "transfer": false
         }
