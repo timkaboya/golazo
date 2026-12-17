@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-17T05:37:14.978Z",
+  "updatedUtc": "2026-12-17T12:46:16.390Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T05:37:14.559Z",
+      "updatedUtc": "2026-12-17T12:46:15.718Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T05:37:14.537Z",
+      "updatedUtc": "2026-12-17T12:46:15.903Z",
       "matches": [
         {
           "id": "401915506",
@@ -4970,7 +4970,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T05:37:14.678Z",
+      "updatedUtc": "2026-12-17T12:46:15.811Z",
       "matches": [
         {
           "id": "401879233",
@@ -7122,6 +7122,56 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+          "title": "Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck",
+          "description": "Borussia Dortmund center back Nico Schlotterbeck is on the radar of Manchester United. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0613/r1672541_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T11:06:18Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
+          "title": "ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?",
+          "description": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
+          "url": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1216/r1760654_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T11:04:35Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league",
+          "title": "Matheus Cunha: Man United 'completely capable' of beating Arsenal at Emirates",
+          "description": "Manchester United forward Matheus Cunha has insisted that Mauricio Pochettino's side can beat defending champions and Premier League leaders Arsenal at the Emirates on Sunday.",
+          "url": "https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1217/r1761080_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T12:09:13Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50807896/erling-haaland-man-united-santa-claus-man-city",
+          "title": "Erling Haaland takes dig at Man United struggles -- while dressed as Santa Claus",
+          "description": "Manchester City striker Erling Haaland got into the festive spirit by dressing up as Santa Claus -- and couldn't resist taking a cheeky dig at Manchester United.",
+          "url": "https://www.espn.com/soccer/story/_/id/50807896/erling-haaland-man-united-santa-claus-man-city",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1217/r1761083_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T10:25:34Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T09:19:21Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium",
           "title": "Newcastle plan to build new stadium and knock down St James' Park",
           "description": "Newcastle have announced plans to build a new stadium to replace St James' Park.",
@@ -7308,56 +7358,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50783827/there-dynamic-tottenham-attack",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_COM_SOC_ANALYSIS_Moreno_There_is_nothing_dynamic_about_Tottenhams_attack_2026_12_14/dm_261214_COM_SOC_ANALYSIS_Moreno_There_is_nothing_dynamic_about_Tottenhams_attack_2026_12_14.jpg",
           "publishedUtc": "2026-12-14T23:26:20Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50783667/jamie-ohara-matt-crooks-oli-mcburnie-hull-tottenham",
-          "title": "Matt Crooks, Oli McBurnie celebrate Hull goals with Jamie O'Hara masks",
-          "description": "Hull duo Matt Crooks and Oliver McBurnie each celebrated goals in the 2-0 win over Tottenham by wearing a mask of former Spurs player Jamie O'Hara.",
-          "url": "https://www.espn.com/soccer/story/_/id/50783667/jamie-ohara-matt-crooks-oli-mcburnie-hull-tottenham",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1760089_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T23:40:11Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401879205",
-          "title": "Hull stun Tottenham to go sixth in Premier League",
-          "description": "Hull moved up to sixth in the Premier League as they claimed another scalp and continued their unbeaten home run with a 2-0 win against Tottenham.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401879205",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1760066_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T22:20:33Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50782610/chelsea-man-city-free-kick-premier-league",
-          "title": "Chelsea should have had free kick against Man City - former referee Dermot Gallagher",
-          "description": "Former Premier League referee Dermot Gallagher said Chelsea should have been awarded a free kick during the finale of Saturday's 3-3 draw with Manchester City.",
-          "url": "https://www.espn.com/soccer/story/_/id/50782610/chelsea-man-city-free-kick-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1760026_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T20:29:01Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50781837/liverpool-premier-league-steven-gerrard",
-          "title": "Liverpool lack firepower in attack for Premier League title bid - Steven Gerrard",
-          "description": "Liverpool lack enough \"killers in the front line to mount a title charge,\" according to former captain Steven Gerrard.",
-          "url": "https://www.espn.com/soccer/story/_/id/50781837/liverpool-premier-league-steven-gerrard",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1108/r1742957_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T17:59:48Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50780463/man-united-fan-group-halt-new-plans",
-          "title": "Man United fan group wants halt on new stadium plans amid 'breakdown in trust'",
-          "description": "The Manchester United Supporters' Trust has criticised the club for the \"complete breakdown in trust\" with fans and called for a \"reset\" on plans for a new stadium.",
-          "url": "https://www.espn.com/soccer/story/_/id/50780463/man-united-fan-group-halt-new-plans",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1209/r1757607_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T19:52:31Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -8107,7 +8107,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T05:37:14.894Z",
+      "updatedUtc": "2026-12-17T12:46:15.900Z",
       "matches": [
         {
           "id": "401882805",
@@ -9691,6 +9691,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T09:19:21Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
           "title": "Transfer rumors, news: Real Madrid plan new contract for Kylian Mbappé",
           "description": "Kylian Mbappé could soon be extending his stay in Madrid. Transfer Talk has the latest.",
@@ -9917,16 +9927,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50761401/villarreal-vs-rayo-vallecano-game-highlights",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/05d65099-5db7-47d1-8289-fc388bf33e90/05d65099-5db7-47d1-8289-fc388bf33e90.jpg",
           "publishedUtc": "2026-12-12T17:23:47Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50761016/anthony-gordon-barcelona",
-          "title": "Anthony Gordon reveals struggles with 'challenging' late kickoffs at Barcelona",
-          "description": "Anthony Gordon has revealed his struggles with late kickoff times since joining Barcelona, saying that he takes naps and meditates to help with his preparation.",
-          "url": "https://www.espn.com/soccer/story/_/id/50761016/anthony-gordon-barcelona",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1212/r1759030_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-12T16:46:25Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -10673,7 +10673,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T05:37:14.827Z",
+      "updatedUtc": "2026-12-17T12:46:15.865Z",
       "matches": [
         {
           "id": "401875056",
@@ -12185,6 +12185,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T09:19:21Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50790071/as-roma-coach-gasperini-2-match-ban-red-card-lazio-loss",
           "title": "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
           "description": "- Roma coach Gian Piero Gasperini was handed a two-match ban Tuesday following his sending-off during the derby loss to Lazio in Serie A.",
@@ -12411,16 +12421,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50645165/randal-kolo-muani-striking-alex-valle-juventus-serie-a",
           "imageUrl": "https://a.espncdn.com/photo/2026/1130/r1753594_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-30T16:28:37Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
-          "title": "Randal Kolo Muani sent off for striking player as Juventus lose 3-0 at Como",
-          "description": "Juventus forward Randal Kolo Muani was sent off in the fifth minute for slapping Como defender Álex Valle in the face in a Serie A match on Sunday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1753272_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-29T22:42:25Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -13172,7 +13172,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T05:37:14.797Z",
+      "updatedUtc": "2026-12-17T12:46:15.983Z",
       "matches": [
         {
           "id": "401884736",
@@ -14534,6 +14534,26 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+          "title": "Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck",
+          "description": "Borussia Dortmund center back Nico Schlotterbeck is on the radar of Manchester United. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0613/r1672541_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T08:34:32Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T09:19:21Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50778976/vincent-kompany-bayern-munich-shocking-slump-no-excuse",
           "title": "Vincent Kompany on Bayern Munich's shocking slump: 'No excuse'",
           "description": "Bayern Munich are in crisis and looks a shadow of the team that won a Bundesliga and German Cup double while reaching the Champions League semis last season.",
@@ -14750,26 +14770,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50621629/bayern-munich-joshua-kimmich-sent-hair-pull",
           "imageUrl": "https://a.espncdn.com/photo/2026/1128/r1752453_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-28T16:36:41Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50611065/borussia-dortmund-vs-bayer-leverkusen-tv-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups",
-          "title": "Borussia Dortmund vs. Bayer Leverkusen: TV channel, kick-off time (Sun Nov. 29)",
-          "description": "Where to watch Borussia Dortmund vs. Bayer Leverkusen on TV and live stream in the UK, plus kick-off time, latest team news, injury updates and line-ups.",
-          "url": "https://www.espn.com/soccer/story/_/id/50611065/borussia-dortmund-vs-bayer-leverkusen-tv-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1125/r1750989_608x342_16-9.jpg",
-          "publishedUtc": "2026-11-27T16:53:06Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50611723/vincent-kompany-bayern-munich-jamal-musiala",
-          "title": "Vincent Kompany dismisses talk of Bayern unrest amid Jamal Musiala controversy",
-          "description": "Bayern Munich head coach Vincent Kompany and sporting director Christoph Freund have stressed off-field issues are not a distraction and they remain focused on the upcoming match against Hamburg.",
-          "url": "https://www.espn.com/soccer/story/_/id/50611723/vincent-kompany-bayern-munich-jamal-musiala",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1127/r1752044_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-27T14:45:47Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -15517,7 +15517,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T05:37:14.725Z",
+      "updatedUtc": "2026-12-17T12:46:16.390Z",
       "matches": [
         {
           "id": "401876395",
@@ -16699,6 +16699,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T09:19:21Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns",
           "title": "World Cup hero Torres leads PSG past Sundowns to win Intercontinental Cup",
           "description": "Ferran Torres led Paris Saint-Germain past South Africa's Mamelodi Sundowns to retain the Intercontinental Cup crown in Doha, Qatar, on Wednesday.",
@@ -16915,16 +16925,6 @@
           "url": "http://www.espn.com/soccer/report/_/gameId/401876407",
           "imageUrl": "https://a.espncdn.com/photo/2026/1107/r1742625_594x334_16-9.jpg",
           "publishedUtc": "2026-11-07T22:29:05Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50403196/gio-reyna-usa-strasbourg-injury-goal-concacaf-nations-league",
-          "title": "Gio Reyna scores, exits with apparent injury ahead of USMNT camp",
-          "description": "Gio Reyna 's participation for the USMNT in the Concacaf Nations League quarterfinals could be in jeopardy after he exited Strasbourg's loss with an apparent injury.",
-          "url": "https://www.espn.com/soccer/story/_/id/50403196/gio-reyna-usa-strasbourg-injury-goal-concacaf-nations-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1107/r1742242_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-07T01:06:27Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -17674,7 +17674,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-17T05:37:14.750Z",
+      "updatedUtc": "2026-12-17T12:46:16.000Z",
       "matches": [
         {
           "id": "401861146",
@@ -20903,7 +20903,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T05:37:14.977Z",
+      "updatedUtc": "2026-12-17T12:46:15.947Z",
       "matches": [
         {
           "id": "401933535",
@@ -23100,7 +23100,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-17T05:37:14.845Z",
+      "updatedUtc": "2026-12-17T12:46:15.728Z",
       "matches": [
         {
           "id": "760415",
