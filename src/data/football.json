@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-17T12:46:16.390Z",
+  "updatedUtc": "2026-12-17T18:54:36.516Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T12:46:15.718Z",
+      "updatedUtc": "2026-12-17T18:54:36.188Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T12:46:15.903Z",
+      "updatedUtc": "2026-12-17T18:54:36.151Z",
       "matches": [
         {
           "id": "401915506",
@@ -4970,7 +4970,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T12:46:15.811Z",
+      "updatedUtc": "2026-12-17T18:54:36.386Z",
       "matches": [
         {
           "id": "401879233",
@@ -7122,6 +7122,26 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50810749/chelsea-joao-pedro-injury-return-aston-villa",
+          "title": "João Pedro in line for Chelsea return vs. Aston Villa after 2 months out",
+          "description": "João Pedro is in contention to return for Chelsea when they face Aston Villa on Monday, manager Xabi Alonso confirmed on Thursday.",
+          "url": "https://www.espn.com/soccer/story/_/id/50810749/chelsea-joao-pedro-injury-return-aston-villa",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0916/r1717671_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T18:25:33Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50810334/alonso-confident-chelsea-attacking-options-ahead-january-transfer-window",
+          "title": "Alonso confident in Chelsea's attacking options ahead of January transfer window",
+          "description": "Xabi Alonso says he is happy with Chelsea's attacking options and believes the squad is capable of competing across all competitions.",
+          "url": "https://www.espn.com/video/clip/_/id/50810334/alonso-confident-chelsea-attacking-options-ahead-january-transfer-window",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dm_261217_Alonso_confident_in_Chelseas_attacking_options_ahead_of_January_transfer_window/dm_261217_Alonso_confident_in_Chelseas_attacking_options_ahead_of_January_transfer_window.jpg",
+          "publishedUtc": "2026-12-17T17:04:40Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
           "title": "Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck",
           "description": "Borussia Dortmund center back Nico Schlotterbeck is on the radar of Manchester United. Transfer Talk has the latest.",
@@ -7167,7 +7187,7 @@
           "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
           "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
           "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-17T09:19:21Z",
+          "publishedUtc": "2026-12-17T13:19:44Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7338,26 +7358,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50783884/are-man-united-players-mentally-prepared-relegation-battle",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_COM_SOC_ANALYSIS_Are_Man_Uniteds_players_mentally_prepared_for_a_relegation_battle_2026_12_14/dm_261214_COM_SOC_ANALYSIS_Are_Man_Uniteds_players_mentally_prepared_for_a_relegation_battle_2026_12_14.jpg",
           "publishedUtc": "2026-12-14T23:29:28Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50783860/man-united-risk-relegation-january-signings",
-          "title": "Ogden: Man United risk relegation without January signings",
-          "description": "Mark Ogden assesses the quality of Manchester United's squad, arguing that Pochettino needs reinforcements in the January transfer window.",
-          "url": "https://www.espn.com/video/clip/_/id/50783860/man-united-risk-relegation-january-signings",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_COM_SOC_ANALYSIS_Ogden_Man_United_risk_relegation_without_January_signings_2026_12_14/dm_261214_COM_SOC_ANALYSIS_Ogden_Man_United_risk_relegation_without_January_signings_2026_12_14.jpg",
-          "publishedUtc": "2026-12-14T23:28:32Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50783827/there-dynamic-tottenham-attack",
-          "title": "Moreno: There is nothing dynamic about Tottenham's attack",
-          "description": "Alejandro Moreno criticises Tottenham's attack after they fail to score against Hull, questioning what makes their forward line special.",
-          "url": "https://www.espn.com/video/clip/_/id/50783827/there-dynamic-tottenham-attack",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_COM_SOC_ANALYSIS_Moreno_There_is_nothing_dynamic_about_Tottenhams_attack_2026_12_14/dm_261214_COM_SOC_ANALYSIS_Moreno_There_is_nothing_dynamic_about_Tottenhams_attack_2026_12_14.jpg",
-          "publishedUtc": "2026-12-14T23:26:20Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -8107,7 +8107,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T12:46:15.900Z",
+      "updatedUtc": "2026-12-17T18:54:36.441Z",
       "matches": [
         {
           "id": "401882805",
@@ -9696,7 +9696,7 @@
           "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
           "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
           "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-17T09:19:21Z",
+          "publishedUtc": "2026-12-17T13:19:44Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -10673,7 +10673,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T12:46:15.865Z",
+      "updatedUtc": "2026-12-17T18:54:36.333Z",
       "matches": [
         {
           "id": "401875056",
@@ -12190,7 +12190,7 @@
           "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
           "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
           "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-17T09:19:21Z",
+          "publishedUtc": "2026-12-17T13:19:44Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -13172,7 +13172,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T12:46:15.983Z",
+      "updatedUtc": "2026-12-17T18:54:36.290Z",
       "matches": [
         {
           "id": "401884736",
@@ -14534,12 +14534,32 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50810299/bayern-munich-police-training-masked-man",
+          "title": "Police rush to Bayern Munich's training ground after masked man climbs floodlight",
+          "description": "Police and fire services were at Bayern Munich's training ground on Thursday after a masked man climbed a floodlight and reportedly demanded to speak to Joshua Kimmich.",
+          "url": "https://www.espn.com/soccer/story/_/id/50810299/bayern-munich-police-training-masked-man",
+          "imageUrl": "https://a.espncdn.com/photo/2018/1019/r449201_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T17:57:06Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
           "title": "Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck",
           "description": "Borussia Dortmund center back Nico Schlotterbeck is on the radar of Manchester United. Transfer Talk has the latest.",
           "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
           "imageUrl": "https://a.espncdn.com/photo/2026/0613/r1672541_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-17T08:34:32Z",
+          "publishedUtc": "2026-12-17T11:06:18Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
+          "title": "ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?",
+          "description": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
+          "url": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1216/r1760654_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T11:04:35Z",
           "source": "ESPN",
           "transfer": true
         },
@@ -14549,7 +14569,7 @@
           "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
           "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
           "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-17T09:19:21Z",
+          "publishedUtc": "2026-12-17T13:19:44Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -14750,26 +14770,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50632536/bayern-munich-konrad-laimer-injury-bundesliga",
           "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1752933_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-29T14:58:27Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401884722",
-          "title": "Joshua Kimmich sent off as Bayern Munich held to goalless draw by Hamburg",
-          "description": "Joshua Kimmich was sent off for a hair-pull as Bayern Munich were held to a 0-0 draw by Hamburg SV on Saturday.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401884722",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1128/r1752462_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-28T17:13:10Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50621629/bayern-munich-joshua-kimmich-sent-hair-pull",
-          "title": "Bayern Munich's Joshua Kimmich sent off for hair-pull",
-          "description": "Bayern Munich captain Joshua Kimmich was sent off for pulling an opponent's hair during the Bundesliga goalless draw at Hamburg SV on Saturday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50621629/bayern-munich-joshua-kimmich-sent-hair-pull",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1128/r1752453_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-28T16:36:41Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -15517,7 +15517,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T12:46:16.390Z",
+      "updatedUtc": "2026-12-17T18:54:36.243Z",
       "matches": [
         {
           "id": "401876395",
@@ -16704,7 +16704,7 @@
           "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
           "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
           "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-17T09:19:21Z",
+          "publishedUtc": "2026-12-17T13:19:44Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -17674,56 +17674,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-17T12:46:16.000Z",
+      "updatedUtc": "2026-12-17T18:54:36.208Z",
       "matches": [
-        {
-          "id": "401861146",
-          "utc": "2026-11-12T17:00Z",
-          "phase": "League Phase",
-          "home": {
-            "id": "579",
-            "name": "Armenia",
-            "abbreviation": "ARM",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fifa.armenia.png"
-          },
-          "away": {
-            "id": "445",
-            "name": "Cyprus",
-            "abbreviation": "CYP",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png"
-          },
-          "venue": "Vazgen Sargsyan Republican Stadium, Yerevan",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401861145",
-          "utc": "2026-11-12T17:00Z",
-          "phase": "League Phase",
-          "home": {
-            "id": "465",
-            "name": "Türkiye",
-            "abbreviation": "TUR",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png"
-          },
-          "away": {
-            "id": "459",
-            "name": "Belgium",
-            "abbreviation": "BEL",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png"
-          },
-          "venue": "Göztepe Gürsel Aksel Stadi, Izmir",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 2
-          },
-          "note": "FT"
-        },
         {
           "id": "401861147",
           "utc": "2026-11-12T19:45Z",
@@ -20903,7 +20855,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-17T12:46:15.947Z",
+      "updatedUtc": "2026-12-17T18:54:36.516Z",
       "matches": [
         {
           "id": "401933535",
@@ -22098,6 +22050,26 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50809781/mls-orlando-city-andre-jardin-coach-2030",
+          "title": "Orlando City hires Club América icon André Jardine to coach through 2030",
+          "description": "Three-time Liga MX champion manager André Jardine was hired to coach MLS club Orlando City through 2030 on Thursday.",
+          "url": "https://www.espn.com/soccer/story/_/id/50809781/mls-orlando-city-andre-jardin-coach-2030",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0604/r1667880_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T16:40:53Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50789828/mls-cup-predictions-vancouver-new-england",
+          "title": "MLS Cup predictions: Will Vancouver's revenge tour extend Revs' winless run?",
+          "description": "Vancouver is on a mission after losing last year's MLS Cup, but New England has lost five straight finals. Who will win? We make our predictions.",
+          "url": "https://www.espn.com/soccer/story/_/id/50789828/mls-cup-predictions-vancouver-new-england",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760358_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-17T15:11:04Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50804427/usmnt-snubs-revolution-matt-turner",
           "title": "USMNT snubs left Revs keeper Turner '100%' with chip on shoulder",
           "description": "New England Revolution goalkeeper Matt Turner said he's going into MLS Cup against the Vancouver Whitecaps on Dec. 18 with a chip on his shoulder following the disappointment of not playing for the United States at the World Cup.",
@@ -22314,26 +22286,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50733724/wilfried-nancy-new-challenge-lafc-celtic",
           "imageUrl": "https://a.espncdn.com/photo/2025/1212/r1588335_2_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-09T19:58:29Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50733550/philadelphia-union-head-coach-ryan-richter",
-          "title": "Philadelphia makes Ryan Richter permanent coach after historic late-season surge",
-          "description": "Ryan Richter has been named the head coach of the Philadelphia Union, the club announced Wednesday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50733550/philadelphia-union-head-coach-ryan-richter",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1209/r1757788_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-09T19:09:27Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50724347/lionel-messi-barbie-kenbassador",
-          "title": "Lionel Messi has his own Barbie: Inter Miami star joins Kenbassador Collection",
-          "description": "You've watched Lionel Messi for years, but now you can bring him home with you in a brand-new way: as a Barbie doll.",
-          "url": "https://www.espn.com/soccer/story/_/id/50724347/lionel-messi-barbie-kenbassador",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1208/r1757367_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-09T08:34:57Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -23100,7 +23052,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-17T12:46:15.728Z",
+      "updatedUtc": "2026-12-17T18:54:36.293Z",
       "matches": [
         {
           "id": "760415",
