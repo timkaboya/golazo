@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-18T04:56:33.292Z",
+  "updatedUtc": "2026-12-18T12:25:19.233Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-18T04:56:33.096Z",
+      "updatedUtc": "2026-12-18T12:25:18.836Z",
       "matches": [
         {
           "id": "401915380",
@@ -1505,6 +1505,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
+          "title": "Maresca confident Man City's appeal won't affect January signings",
+          "description": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
+          "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Presser_Maresca_confident_Man_Citys_appeal_wont_affect_January_signings_20261218_GLOBA/dm_261218_COM_SOC_Presser_Maresca_confident_Man_Citys_appeal_wont_affect_January_signings_20261218_GLOBA.jpg",
+          "publishedUtc": "2026-12-18T11:07:23Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50779589/harry-kane-champions-league-nations-league-glory",
           "title": "Harry Kane targets Champions League, Nations League glory after incredible 12 months",
           "description": "Harry Kane has targeted Champions League and Nations League glory as the freshly-crowned BBC Sports Personality of the Year seeks to surpass the best 12 months of his career.",
@@ -1731,16 +1741,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50735630/usa-ricardo-pepi-psv-eindhoven-atletico-madrid-champions-league",
           "imageUrl": "https://a.espncdn.com/photo/2026/1210/r1757949_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-10T00:18:57Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid",
-          "title": "Champions League recap: Mbappé brace in beating Arsenal, Porto stun Liverpool",
-          "description": "Real Madrid's Kylian Mbappé stole the show at the Emirates against Arsenal as the second day of Champions League Matchday 6 kicked into full swing.",
-          "url": "https://www.espn.com/soccer/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1209/r1757822_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-09T22:38:33Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-18T04:56:33.075Z",
+      "updatedUtc": "2026-12-18T12:25:18.734Z",
       "matches": [
         {
           "id": "401915506",
@@ -4970,7 +4970,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-18T04:56:33.211Z",
+      "updatedUtc": "2026-12-18T12:25:18.908Z",
       "matches": [
         {
           "id": "401879233",
@@ -7122,6 +7122,56 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50817425/enzo-maresca-man-city-january-transfers",
+          "title": "Enzo Maresca: Man City uncertainty won't impact January transfers",
+          "description": "Enzo Maresca is confident players will still want to join Manchester City in January despite uncertainty over the club's status.",
+          "url": "https://www.espn.com/soccer/story/_/id/50817425/enzo-maresca-man-city-january-transfers",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1202/r1754783_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-18T11:58:44Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
+          "title": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
+          "description": "Arsenal have turned to other targets as RB Leipzig aren't willing to let winger Antonio Nusa leave in January. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1210/r1758087_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-18T12:18:12Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50817132/man-united-marcus-rashford-premier-league",
+          "title": "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out",
+          "description": "Maurico Pochettino has held talks with Marcus Rashford after the Manchester United forward was spotted on a night out.",
+          "url": "https://www.espn.com/soccer/story/_/id/50817132/man-united-marcus-rashford-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0816/r1702464_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-18T12:03:23Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
+          "title": "Maresca confident Man City's appeal won't affect January signings",
+          "description": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
+          "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Presser_Maresca_confident_Man_Citys_appeal_wont_affect_January_signings_20261218_GLOBA/dm_261218_COM_SOC_Presser_Maresca_confident_Man_Citys_appeal_wont_affect_January_signings_20261218_GLOBA.jpg",
+          "publishedUtc": "2026-12-18T11:07:23Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
+          "title": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
+          "description": "Mauricio Pochettino has insisted that spending heavily in January is not the only way to save Manchester United from relegation.",
+          "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-18T12:18:51Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50813097/is-maresca-wrong-criticise-cherki-work-ethic",
           "title": "Is Maresca wrong to criticise Cherki's work ethic?",
           "description": "The FC TV crew react to Manchester City manager Enzo Maresca's public criticism of Rayan Cherki.",
@@ -7308,56 +7358,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
           "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760301_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-15T15:44:02Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50788782/mateus-fernandes-tottenham-de-zerbi-premier-league",
-          "title": "De Zerbi challenges Fernandes to produce 'more' and regain Tottenham place",
-          "description": "Roberto De Zerbi has demanded more from marquee signing Mateus Fernandes, as the Portuguese midfielder was left on the bench for the defeat to Hull City.",
-          "url": "https://www.espn.com/soccer/story/_/id/50788782/mateus-fernandes-tottenham-de-zerbi-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760264_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-15T13:29:25Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50788015/wayne-rooney-man-united-bruno-fernandes",
-          "title": "'An embarrassment': Wayne Rooney rips into Man United, Bruno Fernandes a 'liability'",
-          "description": "Wayne Rooney has ripped into Manchester United's squad after their latest disastrous defeat, calling them \"big babies,\" an \"absolute embarrassment\" and singling out Bruno Fernandes as a \"liability.\"",
-          "url": "https://www.espn.com/soccer/story/_/id/50788015/wayne-rooney-man-united-bruno-fernandes",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760251_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-15T11:28:31Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50787786/steven-gerrard-arne-slot-liverpool-premier-league",
-          "title": "Gerrard on Slot's comments about Liverpool departure: 'Respectfully, don't speak'",
-          "description": "Steven Gerrard has blasted Arne Slot for the former Liverpool boss' recent comments about his departure from the club this summer.",
-          "url": "https://www.espn.com/soccer/story/_/id/50787786/steven-gerrard-arne-slot-liverpool-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760234_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-15T11:02:28Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50787864/hull-city-premier-league-oli-mcburnie",
-          "title": "Hull in the Champions League? No possession, no problem -- how they're defying odds",
-          "description": "Hull City are the story of the Premier League season so far but what have been the keys to their impressive first half of the campaign?",
-          "url": "https://www.espn.com/soccer/story/_/id/50787864/hull-city-premier-league-oli-mcburnie",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1215/r1760246_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-15T11:57:24Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50787634/usmnt-adams-needs-forget-performance-vs-arsenal",
-          "title": "Keller: USMNT's Adams needs to forget about his performance vs. Arsenal",
-          "description": "ESPN's Kasey Keller reacts to Tyler Adams' performance for Bournemouth against Arsenal in the Premier League",
-          "url": "https://www.espn.com/video/clip/_/id/50787634/usmnt-adams-needs-forget-performance-vs-arsenal",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1215/dm_261215_COM_SOC_Analysis_Keller3A_USMNTE28099s_Adams_needs_to_forget_about_his_performance_vs_Arsenal_GLOBAL_20/dm_261215_COM_SOC_Analysis_Keller3A_USMNTE28099s_Adams_needs_to_forget_about_his_performance_vs_Arsenal_GLOBAL_20.jpg",
-          "publishedUtc": "2026-12-15T09:21:31Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -8107,7 +8107,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-18T04:56:33.245Z",
+      "updatedUtc": "2026-12-18T12:25:18.950Z",
       "matches": [
         {
           "id": "401882805",
@@ -9691,6 +9691,26 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
+          "title": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
+          "description": "Arsenal have turned to other targets as RB Leipzig aren't willing to let winger Antonio Nusa leave in January. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1210/r1758087_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-18T12:18:12Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50817093/beer-barcelona-real-madrid-laliga",
+          "title": "Beer at Real Madrid and Barcelona? LaLiga chief wants ban ended",
+          "description": "LaLiga president Javier Tebas wants beer to be put on the menu at Spanish football grounds.",
+          "url": "https://www.espn.com/soccer/story/_/id/50817093/beer-barcelona-real-madrid-laliga",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1218/r1761512_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-18T10:44:00Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
           "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
           "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
@@ -9907,26 +9927,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50762618/6-0-win-training-session-scary-barcelona",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/dm_261212_Moreno_6_0_win_a_training_session_for_scary_Barcelona/dm_261212_Moreno_6_0_win_a_training_session_for_scary_Barcelona.jpg",
           "publishedUtc": "2026-12-12T19:51:28Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50762478/malaga-vs-barcelona-game-highlights",
-          "title": "Málaga vs. Barcelona - Game Highlights",
-          "description": "Watch the Game Highlights from Málaga vs. Barcelona, 12/12/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50762478/malaga-vs-barcelona-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/2466090d-c240-4755-81c8-6480fdb03f62/2466090d-c240-4755-81c8-6480fdb03f62.jpg",
-          "publishedUtc": "2026-12-12T19:34:10Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50761401/villarreal-vs-rayo-vallecano-game-highlights",
-          "title": "Villarreal vs. Rayo Vallecano - Game Highlights",
-          "description": "Watch the Game Highlights from Villarreal vs. Rayo Vallecano, 12/12/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50761401/villarreal-vs-rayo-vallecano-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/05d65099-5db7-47d1-8289-fc388bf33e90/05d65099-5db7-47d1-8289-fc388bf33e90.jpg",
-          "publishedUtc": "2026-12-12T17:23:47Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -10673,7 +10673,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-18T04:56:33.184Z",
+      "updatedUtc": "2026-12-18T12:25:19.233Z",
       "matches": [
         {
           "id": "401875056",
@@ -13172,7 +13172,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-18T04:56:33.152Z",
+      "updatedUtc": "2026-12-18T12:25:18.954Z",
       "matches": [
         {
           "id": "401884736",
@@ -15517,7 +15517,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-18T04:56:33.116Z",
+      "updatedUtc": "2026-12-18T12:25:19.022Z",
       "matches": [
         {
           "id": "401876395",
@@ -17674,7 +17674,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-18T04:56:33.054Z",
+      "updatedUtc": "2026-12-18T12:25:18.763Z",
       "matches": [
         {
           "id": "401861162",
@@ -20711,7 +20711,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-18T04:56:33.292Z",
+      "updatedUtc": "2026-12-18T12:25:19.015Z",
       "matches": [
         {
           "id": "401933535",
@@ -21906,6 +21906,26 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50817354/tevez-reveals-how-special-messi-told-play-farewell-match",
+          "title": "Tevez reveals how 'special' Messi told him he would play at farewell match",
+          "description": "Carlos Tevez thanks Lionel Messi for agreeing to play in his final match in front of fans in Buenos Aires.",
+          "url": "https://www.espn.com/video/clip/_/id/50817354/tevez-reveals-how-special-messi-told-play-farewell-match",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026.jpg",
+          "publishedUtc": "2026-12-18T11:42:49Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50813380/mls-cup-vancouver-whitecaps-relocation-savethecaps",
+          "title": "For Vancouver, more than just MLS Cup is at stake -- so is the Whitecaps' future",
+          "description": "Vancouver is buzzing with the prospect of the Whitecaps lifting MLS Cup, but more than that, the city is desperate to keep its team from moving.",
+          "url": "https://www.espn.com/soccer/story/_/id/50813380/mls-cup-vancouver-whitecaps-relocation-savethecaps",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1218/r1761408_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-18T08:52:31Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50812977/mitrovic-downplays-new-england-revolution-finals-heartbreak-mls-cup",
           "title": "Mitrovic downplays Revs' past finals heartbreak ahead of MLS Cup",
           "description": "New England Revolution coach Marko Mitrovic said every club exists to win MLS Cup as his team looks to claim the trophy for the first time Friday against the Vancouver Whitecaps after falling short in its five previous finals appearances.",
@@ -22122,26 +22142,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50753414/world-cup-winner-hugo-lloris-retires-3-seasons-lafc",
           "imageUrl": "https://a.espncdn.com/photo/2025/1204/r1584904_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-11T20:48:48Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50746442/inter-miami-negotiations-luis-suarez-new-contract",
-          "title": "Inter Miami still in negotiations with Luis Suárez over new deal for 2027",
-          "description": "Inter Miami CF remains in negotiations with Luis Suarez over a contract extension after his current deal expired following the end of the 2026 MLS playoffs.",
-          "url": "https://www.espn.com/soccer/story/_/id/50746442/inter-miami-negotiations-luis-suarez-new-contract",
-          "imageUrl": "https://a.espncdn.com/photo/2025/0624/r1510550_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-11T01:03:50Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-          "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
-          "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
-          "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
-          "publishedUtc": "2026-12-10T21:08:20Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -22908,7 +22908,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-18T04:56:33.039Z",
+      "updatedUtc": "2026-12-18T12:25:18.912Z",
       "matches": [
         {
           "id": "760415",
@@ -26287,6 +26287,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50817354/tevez-reveals-how-special-messi-told-play-farewell-match",
+          "title": "Tevez reveals how 'special' Messi told him he would play at farewell match",
+          "description": "Carlos Tevez thanks Lionel Messi for agreeing to play in his final match in front of fans in Buenos Aires.",
+          "url": "https://www.espn.com/video/clip/_/id/50817354/tevez-reveals-how-special-messi-told-play-farewell-match",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026.jpg",
+          "publishedUtc": "2026-12-18T11:42:49Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
           "title": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
           "description": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case.",
@@ -26504,16 +26514,6 @@
           "publishedUtc": "2026-11-18T14:02:00Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50509967/france-fa-diallo-confirms-challenge-infantino-fifa",
-          "title": "France FA boss Diallo confirms bid to challenge Infantino for FIFA presidency",
-          "description": "French Football Federation leader Philippe Diallo confirmed his intention on Tuesday to challenge Gianni Infantino for the FIFA presidency.",
-          "url": "https://www.espn.com/soccer/story/_/id/50509967/france-fa-diallo-confirms-challenge-infantino-fifa",
-          "imageUrl": "https://a.espncdn.com/photo/2026/0728/r1694552_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-17T13:44:49Z",
-          "source": "ESPN",
-          "transfer": true
         }
       ],
       "leaders": {
