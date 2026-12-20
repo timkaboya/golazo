@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-20T19:53:52.491Z",
+  "updatedUtc": "2026-12-20T23:18:22.958Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-20T19:53:52.170Z",
+      "updatedUtc": "2026-12-20T23:18:22.637Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-20T19:53:52.150Z",
+      "updatedUtc": "2026-12-20T23:18:22.611Z",
       "matches": [
         {
           "id": "401915506",
@@ -4969,7 +4969,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-20T19:53:52.318Z",
+      "updatedUtc": "2026-12-20T23:18:22.815Z",
       "matches": [
         {
           "id": "401879233",
@@ -7157,12 +7157,82 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
+          "title": "Arsenal keep Man United bottom of the table at Christmas",
+          "description": "Manchester United fall short in a 3-2 loss at Arsenal to leave Mauricio Pochettino's side rooted to the bottom of the Premier League table.",
+          "url": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_EPL_Highlight_Arsenal_keep_Man_United_bottom_of_the_table_at_Christmas_20261221_AUS_ONLY/dm_261220_EPL_Highlight_Arsenal_keep_Man_United_bottom_of_the_table_at_Christmas_20261221_AUS_ONLY.jpg",
+          "publishedUtc": "2026-12-20T22:08:46Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united",
+          "title": "Pochettino: Bottom at Christmas a 'disaster' for Man United",
+          "description": "Mauricio Pochettino insists Manchester United will escape the relegation zone after defeat to Arsenal confirmed his side will be bottom of the Premier League table at Christmas.",
+          "url": "https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Presser_Pochettino_Bottom_at_Christmas_a_disaster_for_Man_United_20261220_GLOBAL/dm_261220_COM_SOC_Presser_Pochettino_Bottom_at_Christmas_a_disaster_for_Man_United_20261220_GLOBAL.jpg",
+          "publishedUtc": "2026-12-20T21:22:24Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
+          "title": "Ipswich sack Gary O'Neil as Premier League relegation fears increase",
+          "description": "Gary O'Neil has been sacked by Ipswich Town after a 4-0 defeat to Brighton & Hove Albion.",
+          "url": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1218/r1761507_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-20T20:16:51Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
+          "title": "Mauricio Pochettino: Bottom three a 'disaster' but Man United will survive",
+          "description": "Mauricio Pochettino said it is a \"disaster\" for Manchester United to be in the Premier League relegation zone.",
+          "url": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762442_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-20T22:02:48Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
+          "title": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
+          "description": "Man United will spend Christmas bottom of the table for the first time since 1936, but Sunday's loss at Arsenal suggests relegation is no certainty.",
+          "url": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762433_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-20T20:01:58Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50839275/bruno-fernandes-man-united-relegation",
+          "title": "Bruno Fernandes: Relegation 'won't happen' to Man United",
+          "description": "Bruno Fernandes said relegation \"won't happen to Manchester United\" despite the 20-time English champions dropping to the bottom of the Premier League.",
+          "url": "https://www.espn.com/soccer/story/_/id/50839275/bruno-fernandes-man-united-relegation",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762429_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-20T21:27:04Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50839234/man-united-feel-hard-done-arsenal-defeat",
+          "title": "Hislop: Man United will feel 'hard done by' in Arsenal defeat",
+          "description": "Shaka Hislop reacts to Manchester United's comeback efforts after falling to a 3-2 defeat against Premier League leaders Arsenal.",
+          "url": "https://www.espn.com/video/clip/_/id/50839234/man-united-feel-hard-done-arsenal-defeat",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Analysis_Hislop_Man_United_will_feel_hard_done_by_in_Arsenal_defeat_20261220_GLOBAL/dm_261220_COM_SOC_Analysis_Hislop_Man_United_will_feel_hard_done_by_in_Arsenal_defeat_20261220_GLOBAL.jpg",
+          "publishedUtc": "2026-12-20T19:17:26Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "http://www.espn.com/soccer/report/_/gameId/401879204",
           "title": "Arsenal hold on to leave Man United bottom at Christmas",
           "description": "Manchester United will spend Christmas rooted to the foot of the Premier League after a 3-2 defeat to Arsenal at the Emirates Stadium.",
           "url": "http://www.espn.com/soccer/report/_/gameId/401879204",
           "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762416_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T18:40:25Z",
+          "publishedUtc": "2026-12-20T20:51:24Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7172,7 +7242,7 @@
           "description": "Manchester United will suffer the ignominy of being at the bottom of the Premier League table on Christmas Day after losing at Arsenal on Sunday.",
           "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
           "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762414_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T19:06:24Z",
+          "publishedUtc": "2026-12-20T20:18:38Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7192,7 +7262,7 @@
           "description": "Arsenal hung on for a 3-2 win over Manchester United on Sunday, but only a poor penalty decision kept the Red Devils that close to the league leaders.",
           "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
           "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762412_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T18:26:16Z",
+          "publishedUtc": "2026-12-20T19:42:46Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7202,7 +7272,7 @@
           "description": "Ipswich made history for the wrong reasons as a 4-0 hammering at Brighton ensured they will spend Christmas in the relegation zone.",
           "url": "https://www.espn.com/soccer/story/_/id/50838835/ipswich-premier-league-record-clean-sheet",
           "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762408_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T18:17:29Z",
+          "publishedUtc": "2026-12-20T20:18:16Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7323,76 +7393,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50830866/cody-gakpo-silky-double-lifts-liverpool-spurs",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/dm_261219_EPL_Highlight_Cody_Gakpos_silky_double_lifts_Liverpool_over_Spurs__20261220_AUS_ONLY/dm_261219_EPL_Highlight_Cody_Gakpos_silky_double_lifts_Liverpool_over_Spurs__20261220_AUS_ONLY.jpg",
           "publishedUtc": "2026-12-19T22:10:22Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
-          "title": "Cody Gakpo shows he is vital for Liverpool as they beat Spurs",
-          "description": "Plenty of teams wanted Cody Gakpo last summer but he remained in Liverpool and showed Saturday just why he's so vital for Andoni Iraola as they defeated a resurgent Spurs.",
-          "url": "https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1219/r1762097_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-19T22:07:20Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50830177/cody-gakpo-liverpool-andoni-iraola-spurs",
-          "title": "Iraola heaps praise on Gakpo after he comes back to haunt Spurs again",
-          "description": "Andoni Iraola praised Cody Gakpo after the Liverpool forward proved the scourge of Tottenham once again.",
-          "url": "https://www.espn.com/soccer/story/_/id/50830177/cody-gakpo-liverpool-andoni-iraola-spurs",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1219/r1762079_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-19T21:22:32Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi",
-          "title": "Tottenham's De Zerbi slams officials in defeat: 'We're waiting for another excuse'",
-          "description": "Tottenham Hotspur head coach Roberto De Zerbi has lamented the decision not to award his side a \"clear penalty\" in his team's 2-1 defeat to Liverpool.",
-          "url": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1219/r1762070_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T11:42:52Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50829575/nicol-unhappy-liverpool-forwards-victory-vs-tottenham",
-          "title": "Nicol unhappy with Liverpool's forwards despite victory vs. Tottenham",
-          "description": "ESPN FC's Mark Donaldson is joined by Steve Nicol to react to Liverpool's 2-1 victory over Tottenham in the Premier League.",
-          "url": "https://www.espn.com/video/clip/_/id/50829575/nicol-unhappy-liverpool-forwards-victory-vs-tottenham",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/dm_261219_COM_SOC_Analysis_Nicol_unhappy_with_LiverpoolE28099s_forwards_despite_victory_vs_Tottenham_GLOBAL_2026/dm_261219_COM_SOC_Analysis_Nicol_unhappy_with_LiverpoolE28099s_forwards_despite_victory_vs_Tottenham_GLOBAL_2026.jpg",
-          "publishedUtc": "2026-12-19T20:17:25Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
-          "title": "Premier League recap: Liverpool beat Spurs 2-1; Pulisic's 50th Milan goal",
-          "description": "Cody Gakpo scored twice as Liverpool defeated Tottenham 2-1, Man City hung on to beat Hull 2-1 with an Erling Haaland brace, and Christian Pulisic scored his 50th goal for AC Milan.",
-          "url": "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1219/r1762037_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-19T19:36:52Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401879200",
-          "title": "Silky Gakpo double downs Spurs as Liverpool remain in title picture",
-          "description": "Cody Gakpo continued his fine scoring form against Tottenham as the Liverpool forward's brace saw off Roberto De Zerbi's spirited side.\n\n",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401879200",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1219/r1762023_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-19T19:54:39Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50829150/cody-gakpo-liverpool-tottenham",
-          "title": "Cody Gakpo scores twice against Tottenham, sends Liverpool third",
-          "description": "Cody Gakpo struck twice to steer Liverpool to a 2-1 win against Tottenham Hotspur on Saturday at Anfield.",
-          "url": "https://www.espn.com/soccer/story/_/id/50829150/cody-gakpo-liverpool-tottenham",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1219/r1762035_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-19T19:49:23Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -8142,7 +8142,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-20T19:53:52.417Z",
+      "updatedUtc": "2026-12-20T23:18:22.873Z",
       "matches": [
         {
           "id": "401882805",
@@ -9385,8 +9385,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
           },
           "venue": "Riazor, La Coruña",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "finished",
+          "score": {
+            "home": 0,
+            "away": 3
+          },
+          "note": "FT"
         },
         {
           "id": "401882765",
@@ -9438,14 +9442,14 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
               },
               "rank": 2,
-              "played": 17,
-              "won": 13,
+              "played": 18,
+              "won": 14,
               "drawn": 1,
               "lost": 3,
-              "gf": 44,
+              "gf": 47,
               "ga": 14,
-              "gd": 30,
-              "points": 40
+              "gd": 33,
+              "points": 43
             },
             {
               "team": {
@@ -9625,13 +9629,13 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
               },
               "rank": 13,
-              "played": 16,
+              "played": 17,
               "won": 4,
               "drawn": 7,
-              "lost": 5,
+              "lost": 6,
               "gf": 20,
-              "ga": 24,
-              "gd": -4,
+              "ga": 27,
+              "gd": -7,
               "points": 19
             },
             {
@@ -9757,6 +9761,56 @@
         }
       ],
       "news": [
+        {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401882763",
+          "title": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
+          "description": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401882763",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762522_2_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-20T22:42:43Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo",
+          "title": "Mbappé's birthday double powers Real Madrid past Deportivo",
+          "description": "Kylian Mbappé scores two on his birthday to help Real Madrid to a comfortable win over Deportivo in LaLiga.",
+          "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
+          "publishedUtc": "2026-12-20T22:27:24Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+          "title": "Real Madrid cruises 3-0 on the road",
+          "description": "Real Madrid cruises 3-0 on the road",
+          "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
+          "publishedUtc": "2026-12-20T22:05:24Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50839434/getafe-vs-levante-game-highlights",
+          "title": "Getafe vs. Levante - Game Highlights",
+          "description": "Watch the Game Highlights from Getafe vs. Levante, 12/20/2026",
+          "url": "https://www.espn.com/video/clip/_/id/50839434/getafe-vs-levante-game-highlights",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/df2cbccd-e6a9-4f69-a934-33f44e5a30cb/df2cbccd-e6a9-4f69-a934-33f44e5a30cb.jpg",
+          "publishedUtc": "2026-12-20T19:41:41Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50839362/alaves-vs-elche-game-highlights",
+          "title": "Alavés vs. Elche - Game Highlights",
+          "description": "Watch the Game Highlights from Alavés vs. Elche, 12/21/2026",
+          "url": "https://www.espn.com/video/clip/_/id/50839362/alaves-vs-elche-game-highlights",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/293fa46f-3eca-4ff8-b035-fefda91d4806/293fa46f-3eca-4ff8-b035-fefda91d4806.jpg",
+          "publishedUtc": "2026-12-20T19:32:31Z",
+          "source": "ESPN",
+          "transfer": false
+        },
         {
           "id": "https://www.espn.com/video/clip/_/id/50838409/celta-vigo-vs-atletico-madrid-game-highlights",
           "title": "Celta Vigo vs. Atletico Madrid - Game Highlights",
@@ -9888,6 +9942,16 @@
           "transfer": false
         },
         {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401882764",
+          "title": "Atlético Madrid return to winning ways with 2-0 win over Celta Vigo",
+          "description": "Atlético Madrid returned to winning ways in LaLiga as goals from Marcos Llorente and Dávid Hancko sealed a 2-0 win at Celta Vigo.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401882764",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762417_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-20T18:35:53Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
           "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
           "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
@@ -9934,66 +9998,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50783407/espanyol-vs-celta-vigo-game-highlights",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/b493c532-67c7-4270-8f33-d3228c1fc6aa/b493c532-67c7-4270-8f33-d3228c1fc6aa.jpg",
           "publishedUtc": "2026-12-14T22:15:42Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50778902/jose-mourinho-la-liga-pep-guardiola-record-previously-held",
-          "title": "José Mourinho breaks LaLiga record previously held by Pep Guardiola after Real Madrid win",
-          "description": "José Mourinho broke a LaLiga record previously held by Pep Guardiola when he celebrated his 100th league victory with Real Madrid in Sunday's 5-0 home win over Osasuna.",
-          "url": "https://www.espn.com/soccer/story/_/id/50778902/jose-mourinho-la-liga-pep-guardiola-record-previously-held",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1108/r1742741_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T13:22:52Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
-          "title": "January transfers to watch: Foden, Cherki due for Man City exit? Balogun to Man United?",
-          "description": "The winter window opens on Jan. 1, and there are plenty of players who will see it as a chance to land a big move or kick-start their career elsewhere.",
-          "url": "https://www.espn.com/soccer/story/_/id/50778750/january-transfers-phil-foden-folarin-balogun-joshua-zirkzee",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1214/r1759848_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T13:55:36Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50774596/mourinho-vincius-junior-real-madrid",
-          "title": "Mourinho asks fans to leave Vini 'in peace' after stunning Madrid goal",
-          "description": "José Mourinho said it's \"time to leave Vinicius Junior in peace\" after the struggling star scored a stunning goal in Real Madrid's 5-0 LaLiga win over Osasuna on Sunday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50774596/mourinho-vincius-junior-real-madrid",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1213/r1759658_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-14T13:52:18Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50773957/vinicius-junior-stunner-real-madrid-big-win-osasuna",
-          "title": "Vinícius Júnior stunner in Real Madrid's big win over Osasuna",
-          "description": "Vinícius Júnior's stunning strike caps a five-goal win for Real Madrid over Osasuna in LaLiga.",
-          "url": "https://www.espn.com/video/clip/_/id/50773957/vinicius-junior-stunner-real-madrid-big-win-osasuna",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_Vinicius_Junior_stunner_in_Real_Madrids_big_win_over_Osasuna/dm_261213_Vinicius_Junior_stunner_in_Real_Madrids_big_win_over_Osasuna.jpg",
-          "publishedUtc": "2026-12-13T22:36:32Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50773849/real-madrid-need-flawless-catch-barcelona",
-          "title": "Burley: Real Madrid need to be 'flawless' to catch Barcelona",
-          "description": "Craig Burley questions whether Real Madrid can challenge Barcelona with a LaLiga title charge in the second half of the season.",
-          "url": "https://www.espn.com/video/clip/_/id/50773849/real-madrid-need-flawless-catch-barcelona",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_COM_SOC_Analysis_Burley_Real_Madrid_need_to_be_flawless_to_catch_Barcelona_20261213_GLOBAL/dm_261213_COM_SOC_Analysis_Burley_Real_Madrid_need_to_be_flawless_to_catch_Barcelona_20261213_GLOBAL.jpg",
-          "publishedUtc": "2026-12-13T22:25:53Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401882769",
-          "title": "Real Madrid cruise to rout of Osasuna with five different scorers",
-          "description": "Real Madrid scored four times in the second half as they thrashed Osasuna 5-0 at the Bernabeu on Sunday.\n\n",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401882769",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1213/r1759605_1024x576_16-9.jpg",
-          "publishedUtc": "2026-12-13T22:17:45Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -10740,7 +10744,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-20T19:53:52.360Z",
+      "updatedUtc": "2026-12-20T23:18:22.768Z",
       "matches": [
         {
           "id": "401875056",
@@ -11935,12 +11939,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
           },
           "venue": "New Balance Arena, Bergamo",
-          "status": "live",
+          "status": "finished",
           "score": {
-            "home": 0,
-            "away": 0
+            "home": 2,
+            "away": 2
           },
-          "note": "9'"
+          "note": "FT"
         }
       ],
       "tables": [
@@ -12091,14 +12095,14 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
               },
               "rank": 9,
-              "played": 15,
+              "played": 16,
               "won": 6,
-              "drawn": 4,
+              "drawn": 5,
               "lost": 5,
-              "gf": 28,
-              "ga": 27,
+              "gf": 30,
+              "ga": 29,
               "gd": 1,
-              "points": 22
+              "points": 23
             },
             {
               "team": {
@@ -12108,14 +12112,14 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
               },
               "rank": 10,
-              "played": 15,
+              "played": 16,
               "won": 5,
-              "drawn": 5,
+              "drawn": 6,
               "lost": 5,
-              "gf": 20,
-              "ga": 16,
+              "gf": 22,
+              "ga": 18,
               "gd": 4,
-              "points": 20
+              "points": 21
             },
             {
               "team": {
@@ -13279,7 +13283,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-20T19:53:52.271Z",
+      "updatedUtc": "2026-12-20T23:18:22.714Z",
       "matches": [
         {
           "id": "401884736",
@@ -14354,12 +14358,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png"
           },
           "venue": "Veltins Arena, Gelsenkirchen",
-          "status": "live",
+          "status": "finished",
           "score": {
-            "home": 1,
+            "home": 2,
             "away": 1
           },
-          "note": "66'"
+          "note": "FT"
         }
       ],
       "tables": [
@@ -14629,14 +14633,14 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
               },
               "rank": 16,
-              "played": 13,
-              "won": 2,
+              "played": 14,
+              "won": 3,
               "drawn": 4,
               "lost": 7,
-              "gf": 9,
-              "ga": 21,
-              "gd": -12,
-              "points": 10
+              "gf": 11,
+              "ga": 22,
+              "gd": -11,
+              "points": 13
             },
             {
               "team": {
@@ -14663,13 +14667,13 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png"
               },
               "rank": 18,
-              "played": 13,
+              "played": 14,
               "won": 1,
               "drawn": 3,
-              "lost": 9,
-              "gf": 18,
-              "ga": 34,
-              "gd": -16,
+              "lost": 10,
+              "gf": 19,
+              "ga": 36,
+              "gd": -17,
               "points": 6
             }
           ]
@@ -15660,7 +15664,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-20T19:53:52.222Z",
+      "updatedUtc": "2026-12-20T23:18:22.685Z",
       "matches": [
         {
           "id": "401876395",
@@ -17817,7 +17821,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-20T19:53:52.187Z",
+      "updatedUtc": "2026-12-20T23:18:22.577Z",
       "matches": [
         {
           "id": "401861180",
@@ -20230,7 +20234,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-20T19:53:52.491Z",
+      "updatedUtc": "2026-12-20T23:18:22.958Z",
       "matches": [
         {
           "id": "401933535",
@@ -22431,7 +22435,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-20T19:53:52.104Z",
+      "updatedUtc": "2026-12-20T23:18:22.548Z",
       "matches": [
         {
           "id": "760415",
