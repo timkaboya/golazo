@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-21T14:50:01.149Z",
+  "updatedUtc": "2026-12-21T22:55:18.858Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T14:50:00.599Z",
+      "updatedUtc": "2026-12-21T22:55:18.858Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T14:50:00.624Z",
+      "updatedUtc": "2026-12-21T22:55:17.147Z",
       "matches": [
         {
           "id": "401915506",
@@ -4969,7 +4969,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T14:50:00.769Z",
+      "updatedUtc": "2026-12-21T22:55:17.139Z",
       "matches": [
         {
           "id": "401879233",
@@ -6404,8 +6404,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
           },
           "venue": "Stamford Bridge, London",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "finished",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "note": "FT"
         },
         {
           "id": "401878737",
@@ -6916,12 +6920,29 @@
             },
             {
               "team": {
+                "id": "362",
+                "name": "Aston Villa",
+                "abbreviation": "AVL",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+              },
+              "rank": 7,
+              "played": 16,
+              "won": 6,
+              "drawn": 7,
+              "lost": 3,
+              "gf": 29,
+              "ga": 23,
+              "gd": 6,
+              "points": 25
+            },
+            {
+              "team": {
                 "id": "361",
                 "name": "Newcastle",
                 "abbreviation": "NEW",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
               },
-              "rank": 7,
+              "rank": 8,
               "played": 16,
               "won": 7,
               "drawn": 4,
@@ -6938,7 +6959,7 @@
                 "abbreviation": "HUL",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
               },
-              "rank": 8,
+              "rank": 9,
               "played": 16,
               "won": 6,
               "drawn": 6,
@@ -6955,14 +6976,14 @@
                 "abbreviation": "CHE",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
               },
-              "rank": 9,
-              "played": 15,
+              "rank": 10,
+              "played": 16,
               "won": 7,
               "drawn": 2,
-              "lost": 6,
+              "lost": 7,
               "gf": 30,
-              "ga": 27,
-              "gd": 3,
+              "ga": 29,
+              "gd": 1,
               "points": 23
             },
             {
@@ -6972,7 +6993,7 @@
                 "abbreviation": "BOU",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
               },
-              "rank": 10,
+              "rank": 11,
               "played": 16,
               "won": 6,
               "drawn": 5,
@@ -6981,23 +7002,6 @@
               "ga": 22,
               "gd": 0,
               "points": 23
-            },
-            {
-              "team": {
-                "id": "362",
-                "name": "Aston Villa",
-                "abbreviation": "AVL",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-              },
-              "rank": 11,
-              "played": 15,
-              "won": 5,
-              "drawn": 7,
-              "lost": 3,
-              "gf": 27,
-              "ga": 23,
-              "gd": 4,
-              "points": 22
             },
             {
               "team": {
@@ -7157,6 +7161,66 @@
       ],
       "news": [
         {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401879202",
+          "title": "Ten-man Aston Villa survive VAR drama to beat Chelsea at Stamford Bridge",
+          "description": "Aston Villa hung on with 10 men to beat Chelsea 2-0 in a pulsating game at Stamford Bridge to extend their unbeaten Premier League run to 12 games.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401879202",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762990_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-21T22:05:59Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50850799/ollie-watkins-premier-league-saudi-pro-league-january-transfer-window",
+          "title": "Ollie Watkins has 'no interest in going back to Premier League' in January",
+          "description": "Ollie Watkins says he has \"no interest in going back to the Premier League\" after being linked with a possible January move to Manchester United or Tottenham",
+          "url": "https://www.espn.com/soccer/story/_/id/50850799/ollie-watkins-premier-league-saudi-pro-league-january-transfer-window",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1209/r1757907_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-21T20:29:38Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
+          "title": "Transfer rumors, news: Arsenal prepared to sign Antonio Nusa in club-record deal",
+          "description": "Arsenal could need to spend €100m in transfer fees to get Antonio Nusa from RB Leipzig, a figure they're prepared to pay. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762950_2_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-21T20:21:06Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50849053/man-city-jeremy-doku",
+          "title": "Man City's Jérémy Doku fined over Mercedes speeding incident",
+          "description": "Manchester City winger Jérémy Doku has been ordered by a court to pay more than £1,000 in penalties after his car was caught speeding.",
+          "url": "https://www.espn.com/soccer/story/_/id/50849053/man-city-jeremy-doku",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762848_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-21T16:36:04Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
+          "title": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
+          "description": "Being bottom at Christmas doesn't mean Man United are finished; they can take more positives from the Arsenal defeat than the Gunners can. Plus: Juventus dent Roma's top-four hopes in Italy as Gab Marcotti recaps the weekend.",
+          "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-21T15:28:20Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50848455/man-city-rayan-cherki-enzo-fernandez-premier-league",
+          "title": "Enzo Maresca insists Rayan Cherki and Enzo Fernández can play in same team",
+          "description": "Enzo Maresca felt Manchester City's weekend victory over Hull demonstrated how Rayan Cherki and Enzo Fernández can operate in the same team.",
+          "url": "https://www.espn.com/soccer/story/_/id/50848455/man-city-rayan-cherki-enzo-fernandez-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762819_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-21T14:42:54Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50847466/liverpool-milos-kerkez",
           "title": "Liverpool's Milos Kerkez hits back at social media critics: 'I don't need that stuff'",
           "description": "Liverpool defender Milos Kerkez has hit back at criticism of his performances this season but admitted he is working to improve the offensive side of his game.",
@@ -7165,16 +7229,6 @@
           "publishedUtc": "2026-12-21T12:00:13Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-          "title": "Transfer rumors, news: Bayern eye Man United's Joshua Zirkzee to replace Harry Kane",
-          "description": "Manchester United forward Joshua Zirkzee is an option to replace injured Bayern Munich striker Harry Kane. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-          "imageUrl": "https://a.espncdn.com/photo/2026/0819/r1704047_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T14:22:25Z",
-          "source": "ESPN",
-          "transfer": true
         },
         {
           "id": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
@@ -7189,10 +7243,10 @@
         {
           "id": "https://www.espn.com/soccer/story/_/id/50847429/manchester-united-transfers-wayne-rooney-alan-shearer",
           "title": "Man United will struggle to attract new players in January - Wayne Rooney",
-          "description": "Wayne Rooney and Alan Shearer believe that Manchester United will struggle to attract players who can help them stave off relegation in the January transfer window",
+          "description": "Wayne Rooney and Alan Shearer said that Manchester United will struggle to attract players who can help them stave off relegation in the January transfer window",
           "url": "https://www.espn.com/soccer/story/_/id/50847429/manchester-united-transfers-wayne-rooney-alan-shearer",
           "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762761_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T11:18:27Z",
+          "publishedUtc": "2026-12-21T15:15:57Z",
           "source": "ESPN",
           "transfer": true
         },
@@ -7209,10 +7263,10 @@
         {
           "id": "https://www.espn.com/soccer/story/_/id/50847012/manchester-united-ratcliffe-relegation-premier-league",
           "title": "Sir Jim Ratcliffe's Man United dream has become a nightmare, and it could get worse",
-          "description": "For all Sir Jim Ratcliffe's big talk and early ambition, he only has three years of decline, misery and acrimony to show for his time at Old Trafford. And it could get worse.",
+          "description": "For all Sir Jim Ratcliffe's big talk and early ambition, he has only three years of decline, misery and acrimony to show for his time at Old Trafford. And it could get worse.",
           "url": "https://www.espn.com/soccer/story/_/id/50847012/manchester-united-ratcliffe-relegation-premier-league",
           "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762751_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T10:19:29Z",
+          "publishedUtc": "2026-12-21T15:17:59Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7345,56 +7399,6 @@
           "publishedUtc": "2026-12-20T16:19:25Z",
           "source": "ESPN",
           "transfer": true
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401878738",
-          "title": "Kevin Danso snatches a late point for Sunderland against Crystal Palace",
-          "description": "Kevin Danso's last-gasp equaliser salvaged a point for Sunderland as they snatched an unlikely 2-2 draw with fellow Premier League strugglers Crystal Palace at the Stadium of Light.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401878738",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762357_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T16:15:05Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401878739",
-          "title": "Diego Gómez brace helps Brighton thrash Ipswich, go third in Premier League",
-          "description": "Diego Gómez scored twice as high-flying Brighton piled more pressure on under-fire Ipswich manager Gary O'Neil with a thumping 4-0 Premier League success.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401878739",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762339_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T16:01:35Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50837657/marcus-rashford-starts-arsenal-vs-manchester-united-team-news",
-          "title": "Arsenal vs. Man United team news, lineups: Marcus Rashford starts",
-          "description": "Marcus Rashford will start for Manchester United in Sunday afternoon's Premier League clash away to Arsenal.",
-          "url": "https://www.espn.com/soccer/story/_/id/50837657/marcus-rashford-starts-arsenal-vs-manchester-united-team-news",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762327_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T15:31:31Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50837543/erling-haaland-man-city-enzo-maresca",
-          "title": "Erling Haaland service is Man City 'duty' - Enzo Maresca",
-          "description": "Enzo Maresca said it is Manchester City's \"duty\" to supply Erling Haaland, in response to whether they are too reliant on their star striker.",
-          "url": "https://www.espn.com/soccer/story/_/id/50837543/erling-haaland-man-city-enzo-maresca",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1219/r1761963_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T14:45:59Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50836908/andy-robertson-tottenham-hotspur-successful",
-          "title": "Tottenham will be successful under Roberto De Zerbi - Andy Robertson",
-          "description": "Andy Robertson believes Tottenham Hotspur have \"everything in place\" to be successful under Roberto De Zerbi.",
-          "url": "https://www.espn.com/soccer/story/_/id/50836908/andy-robertson-tottenham-hotspur-successful",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1219/r1762000_608x342_16-9.jpg",
-          "publishedUtc": "2026-12-20T12:59:26Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -8142,7 +8146,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T14:50:00.887Z",
+      "updatedUtc": "2026-12-21T22:55:17.434Z",
       "matches": [
         {
           "id": "401882805",
@@ -9409,8 +9413,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
           },
           "venue": "San Mamés, Bilbao",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "finished",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "note": "FT"
         }
       ],
       "tables": [
@@ -9476,13 +9484,13 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
               },
               "rank": 4,
-              "played": 16,
+              "played": 17,
               "won": 9,
               "drawn": 4,
-              "lost": 3,
-              "gf": 28,
-              "ga": 23,
-              "gd": 5,
+              "lost": 4,
+              "gf": 29,
+              "ga": 25,
+              "gd": 4,
               "points": 31
             },
             {
@@ -9504,12 +9512,29 @@
             },
             {
               "team": {
+                "id": "93",
+                "name": "Athletic",
+                "abbreviation": "ATH",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+              },
+              "rank": 6,
+              "played": 17,
+              "won": 7,
+              "drawn": 6,
+              "lost": 4,
+              "gf": 28,
+              "ga": 18,
+              "gd": 10,
+              "points": 27
+            },
+            {
+              "team": {
                 "id": "102",
                 "name": "Villarreal",
                 "abbreviation": "VIL",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
               },
-              "rank": 6,
+              "rank": 7,
               "played": 17,
               "won": 8,
               "drawn": 3,
@@ -9526,7 +9551,7 @@
                 "abbreviation": "RSO",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
               },
-              "rank": 7,
+              "rank": 8,
               "played": 18,
               "won": 8,
               "drawn": 1,
@@ -9535,23 +9560,6 @@
               "ga": 37,
               "gd": -9,
               "points": 25
-            },
-            {
-              "team": {
-                "id": "93",
-                "name": "Athletic",
-                "abbreviation": "ATH",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
-              },
-              "rank": 8,
-              "played": 16,
-              "won": 6,
-              "drawn": 6,
-              "lost": 4,
-              "gf": 26,
-              "ga": 17,
-              "gd": 9,
-              "points": 24
             },
             {
               "team": {
@@ -9761,6 +9769,16 @@
         }
       ],
       "news": [
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50851640/athletic-club-vs-real-betis-game-highlights",
+          "title": "Athletic Club vs. Real Betis - Game Highlights",
+          "description": "Watch the Game Highlights from Athletic Club vs. Real Betis, 12/22/2026",
+          "url": "https://www.espn.com/video/clip/_/id/50851640/athletic-club-vs-real-betis-game-highlights",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/d8ce4a64-22f4-4655-ad10-3fb7804ab217/d8ce4a64-22f4-4655-ad10-3fb7804ab217.jpg",
+          "publishedUtc": "2026-12-21T22:12:17Z",
+          "source": "ESPN",
+          "transfer": false
+        },
         {
           "id": "https://www.espn.com/soccer/story/_/id/50820474/laliga-awards-mourinho-yamal-real-madrid-barcelona",
           "title": "LaLiga 2026-27 midseason awards: José Mourinho, Lamine Yamal among winners",
@@ -9990,16 +10008,6 @@
           "publishedUtc": "2026-12-16T22:39:14Z",
           "source": "ESPN",
           "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick",
-          "title": "Gabriel Jesus' biggest problem is Raphinha - Barcelona boss Flick",
-          "description": "Hansi Flick said Gabriel Jesus' biggest problem is Raphinha after the former Arsenal striker took his goal tally for the season to nine with a brace in Barcelona's 3-0 Copa del Rey win over third tier Real Zaragoza on Tuesday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1216/r1760630_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-16T12:28:17Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -10744,7 +10752,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T14:50:01.149Z",
+      "updatedUtc": "2026-12-21T22:55:17.267Z",
       "matches": [
         {
           "id": "401875056",
@@ -13283,7 +13291,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T14:50:00.931Z",
+      "updatedUtc": "2026-12-21T22:55:17.330Z",
       "matches": [
         {
           "id": "401884736",
@@ -14682,11 +14690,11 @@
       "news": [
         {
           "id": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-          "title": "Transfer rumors, news: Bayern eye Man United's Joshua Zirkzee to replace Harry Kane",
-          "description": "Manchester United forward Joshua Zirkzee is an option to replace injured Bayern Munich striker Harry Kane. Transfer Talk has the latest.",
+          "title": "Transfer rumors, news: Arsenal prepared to sign Antonio Nusa in club-record deal",
+          "description": "Arsenal could need to spend €100m in transfer fees to get Antonio Nusa from RB Leipzig, a figure they're prepared to pay. Transfer Talk has the latest.",
           "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-          "imageUrl": "https://a.espncdn.com/photo/2026/0819/r1704047_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T11:47:17Z",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762950_2_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-21T20:21:06Z",
           "source": "ESPN",
           "transfer": true
         },
@@ -15664,7 +15672,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T14:50:00.982Z",
+      "updatedUtc": "2026-12-21T22:55:17.648Z",
       "matches": [
         {
           "id": "401876395",
@@ -17821,248 +17829,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-21T14:50:00.945Z",
+      "updatedUtc": "2026-12-21T22:55:17.173Z",
       "matches": [
-        {
-          "id": "401861180",
-          "utc": "2026-11-16T15:00Z",
-          "phase": "League Phase",
-          "home": {
-            "id": "447",
-            "name": "Faroe Islands",
-            "abbreviation": "FRO",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fro.png"
-          },
-          "away": {
-            "id": "483",
-            "name": "Moldova",
-            "abbreviation": "MDA",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png"
-          },
-          "venue": "Tórsvollur, Tórshavn",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401861181",
-          "utc": "2026-11-16T15:00Z",
-          "phase": "League Phase",
-          "home": {
-            "id": "2619",
-            "name": "Kazakhstan",
-            "abbreviation": "KAZ",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
-          },
-          "away": {
-            "id": "468",
-            "name": "Slovakia",
-            "abbreviation": "SVK",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svk.png"
-          },
-          "venue": "Astana Arena, Astana",
-          "status": "finished",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401861183",
-          "utc": "2026-11-16T17:00Z",
-          "phase": "League Phase",
-          "home": {
-            "id": "444",
-            "name": "Estonia",
-            "abbreviation": "EST",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/est.png"
-          },
-          "away": {
-            "id": "462",
-            "name": "Bulgaria",
-            "abbreviation": "BUL",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bul.png"
-          },
-          "venue": "A. Le Coq Arena, Tallinn",
-          "status": "finished",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401861182",
-          "utc": "2026-11-16T17:00Z",
-          "phase": "League Phase",
-          "home": {
-            "id": "470",
-            "name": "Iceland",
-            "abbreviation": "ISL",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/isl.png"
-          },
-          "away": {
-            "id": "582",
-            "name": "Luxembourg",
-            "abbreviation": "LUX",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lux.png"
-          },
-          "venue": "Laugardalsvöllur, Reykjavik",
-          "status": "finished",
-          "score": {
-            "home": 3,
-            "away": 0
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401861184",
-          "utc": "2026-11-16T17:00Z",
-          "phase": "League Phase",
-          "home": {
-            "id": "460",
-            "name": "Lithuania",
-            "abbreviation": "LTU",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ltu.png"
-          },
-          "away": {
-            "id": "589",
-            "name": "Liechtenstein",
-            "abbreviation": "LIE",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/lie.png"
-          },
-          "venue": "S. Darius and S. Gireno Stadium, Kaunas",
-          "status": "finished",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401861185",
-          "utc": "2026-11-16T19:45Z",
-          "phase": "League Phase",
-          "home": {
-            "id": "481",
-            "name": "Germany",
-            "abbreviation": "GER",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
-          },
-          "away": {
-            "id": "449",
-            "name": "Netherlands",
-            "abbreviation": "NED",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png"
-          },
-          "venue": "Olympic Stadium Berlin, Berlin",
-          "status": "finished",
-          "score": {
-            "home": 5,
-            "away": 0
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401861179",
-          "utc": "2026-11-16T19:45Z",
-          "phase": "League Phase",
-          "home": {
-            "id": "16721",
-            "name": "Gibraltar",
-            "abbreviation": "GIB",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gib.png"
-          },
-          "away": {
-            "id": "453",
-            "name": "Malta",
-            "abbreviation": "MLT",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mlt.png"
-          },
-          "venue": "Europa Point Stadium, Gibraltar",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401861188",
-          "utc": "2026-11-16T19:45Z",
-          "phase": "League Phase",
-          "home": {
-            "id": "455",
-            "name": "Greece",
-            "abbreviation": "GRE",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png"
-          },
-          "away": {
-            "id": "6757",
-            "name": "Serbia",
-            "abbreviation": "SRB",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sba.png"
-          },
-          "venue": "Panthessaliko Stadium, Volos",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401861187",
-          "utc": "2026-11-16T19:45Z",
-          "phase": "League Phase",
-          "home": {
-            "id": "463",
-            "name": "North Macedonia",
-            "abbreviation": "MKD",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mkd.png"
-          },
-          "away": {
-            "id": "472",
-            "name": "Slovenia",
-            "abbreviation": "SVN",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/svn.png"
-          },
-          "venue": "Toše Proeski Arena, Skopje",
-          "status": "finished",
-          "score": {
-            "home": 0,
-            "away": 3
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401861186",
-          "utc": "2026-11-16T19:45Z",
-          "phase": "League Phase",
-          "home": {
-            "id": "475",
-            "name": "Switzerland",
-            "abbreviation": "SUI",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
-          },
-          "away": {
-            "id": "580",
-            "name": "Scotland",
-            "abbreviation": "SCO",
-            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/sco.png"
-          },
-          "venue": "Kybunpark, St. Gallen",
-          "status": "finished",
-          "score": {
-            "home": 4,
-            "away": 0
-          },
-          "note": "FT"
-        },
         {
           "id": "401861196",
           "utc": "2026-11-17T19:45Z",
@@ -20234,7 +20002,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T14:50:01.036Z",
+      "updatedUtc": "2026-12-21T22:55:17.327Z",
       "matches": [
         {
           "id": "401933535",
@@ -21554,11 +21322,11 @@
         },
         {
           "id": "https://www.espn.com/soccer/story/_/id/50819788/usmnt-roberto-martinez-new-manager-reasons",
-          "title": "Why USMNT wants Roberto Martinez as manager: attacking play and talent development",
-          "description": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to be the right choice?",
+          "title": "Why USMNT wants Roberto Martínez as manager: attacking play and talent development",
+          "description": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martínez prove to be the right choice?",
           "url": "https://www.espn.com/soccer/story/_/id/50819788/usmnt-roberto-martinez-new-manager-reasons",
           "imageUrl": "https://a.espncdn.com/photo/2026/1218/r1761676_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-18T22:50:04Z",
+          "publishedUtc": "2026-12-21T14:44:08Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -22435,7 +22203,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-21T14:50:00.958Z",
+      "updatedUtc": "2026-12-21T22:55:17.276Z",
       "matches": [
         {
           "id": "760415",
@@ -25814,6 +25582,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
+          "title": "How new USMNT boss Roberto Martínez will be different from Mauricio Pochettino",
+          "description": "The U.S. Soccer Federation's hiring of Roberto Martínez is mainly about getting the team into the quarterfinals of a World Cup. Can he improve on Mauricio Pochettino's foundations?",
+          "url": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762743_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-21T14:51:21Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/espn/story/_/id/50847152/espn-unofficial-south-african-football-awards-2026",
           "title": "ESPN's (unofficial) South African Football Awards for 2026",
           "description": "In terms of both club and international achievements, 2026 was an historic year for South African football.",
@@ -26030,16 +25808,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50540283/harry-kane-champions-league-bayern-munich-england",
           "imageUrl": "https://a.espncdn.com/photo/2026/1102/r1739991_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-20T12:35:56Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50532452/infantino-respect-fifa-elections-rivals-diallo-tashima",
-          "title": "Infantino calls for 'fair play' in upcoming FIFA elections",
-          "description": "Gianni Infantino has called for \"fair play\" during the election campaign for the FIFA presidency.",
-          "url": "https://www.espn.com/soccer/story/_/id/50532452/infantino-respect-fifa-elections-rivals-diallo-tashima",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748039_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-19T18:17:36Z",
           "source": "ESPN",
           "transfer": false
         }
