@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-21T22:55:18.858Z",
+  "updatedUtc": "2026-12-22T06:22:37.943Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T22:55:18.858Z",
+      "updatedUtc": "2026-12-22T06:22:37.506Z",
       "matches": [
         {
           "id": "401915380",
@@ -1505,6 +1505,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
+          "title": "Could Endrick leave Real Madrid in January?",
+          "description": "Nedum Onuoha discusses the 'tricky' situation facing Endrick at Real Madrid as José Mourinho continues to limit his playing time.",
+          "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_COM_SOC_ANALYSIS_Could_Endrick_leave_Real_Madrid_in_January_2026_12_22/dm_261221_COM_SOC_ANALYSIS_Could_Endrick_leave_Real_Madrid_in_January_2026_12_22.jpg",
+          "publishedUtc": "2026-12-22T00:18:19Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
           "title": "Maresca confident Man City's appeal won't affect January signings",
           "description": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
@@ -1731,16 +1741,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50722930/2026-27-champions-league-knockout-rounds-qualifying-teams",
           "imageUrl": "https://a.espncdn.com/photo/2026/1209/r1757918_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-10T01:26:35Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50735630/usa-ricardo-pepi-psv-eindhoven-atletico-madrid-champions-league",
-          "title": "USMNT's Pepi scores milestone goal to rescue point for PSV against Atlético",
-          "description": "United States striker Ricardo Pepi struck a milestone goal with five minutes remaining to rescue a draw for PSV Eindhoven at home to Atlético Madrid.",
-          "url": "https://www.espn.com/soccer/story/_/id/50735630/usa-ricardo-pepi-psv-eindhoven-atletico-madrid-champions-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1210/r1757949_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-10T00:18:57Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T22:55:17.147Z",
+      "updatedUtc": "2026-12-22T06:22:37.644Z",
       "matches": [
         {
           "id": "401915506",
@@ -4969,7 +4969,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T22:55:17.139Z",
+      "updatedUtc": "2026-12-22T06:22:37.845Z",
       "matches": [
         {
           "id": "401879233",
@@ -7161,12 +7161,62 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+          "title": "VAR review: Why João Gomes shouldn't have been sent off vs. Chelsea",
+          "description": "Aston Villa walked away with a 2-0 win at Chelsea, but it was a difficult night for referee John Brooks and VAR Paul Howard.",
+          "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1763043_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-22T00:52:46Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50852699/will-man-united-comfortably-avoid-relegation",
+          "title": "Will Man United comfortably avoid relegation?",
+          "description": "Nedum Onuoha believes Manchester United will comfortably avoid relegation despite sitting bottom of the table at Christmas.",
+          "url": "https://www.espn.com/video/clip/_/id/50852699/will-man-united-comfortably-avoid-relegation",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_COM_SOC_ANALYSIS_Will_Man_United_comfortably_avoid_relegation_2026_12_22/dm_261221_COM_SOC_ANALYSIS_Will_Man_United_comfortably_avoid_relegation_2026_12_22.jpg",
+          "publishedUtc": "2026-12-22T00:19:01Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50852659/chelsea-lack-clear-identity-alonso",
+          "title": "Robson: Chelsea still lack a clear identity under Alonso",
+          "description": "Stewart Robson questions Chelsea's identity under Xabi Alonso after their 2-0 defeat to Aston Villa, arguing that the team's direction remains unclear.",
+          "url": "https://www.espn.com/video/clip/_/id/50852659/chelsea-lack-clear-identity-alonso",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_COM_SOC_ANLAYSIS_Robson__Chelsea_still_lack_a_clear_identity_under_Alonso_2026_12_22/dm_261221_COM_SOC_ANLAYSIS_Robson__Chelsea_still_lack_a_clear_identity_under_Alonso_2026_12_22.jpg",
+          "publishedUtc": "2026-12-22T00:15:53Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
+          "title": "Unai Emery: Aston Villa's win at Chelsea 'is my Christmas'",
+          "description": "Unai Emery has said Aston Villa's 2-0 win at Chelsea on Monday night is his \"Christmas\" ahead of a busy festive schedule.",
+          "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1763033_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-21T23:57:47Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
+          "title": "Chelsea's failing transfer strategy on full display in Aston Villa loss",
+          "description": "If Chelsea are going to transform into Premier League contenders in the transfer window, they should copy Aston Villa.",
+          "url": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1763038_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-22T00:38:03Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "http://www.espn.com/soccer/report/_/gameId/401879202",
           "title": "Ten-man Aston Villa survive VAR drama to beat Chelsea at Stamford Bridge",
           "description": "Aston Villa hung on with 10 men to beat Chelsea 2-0 in a pulsating game at Stamford Bridge to extend their unbeaten Premier League run to 12 games.",
           "url": "http://www.espn.com/soccer/report/_/gameId/401879202",
           "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762990_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T22:05:59Z",
+          "publishedUtc": "2026-12-21T22:18:24Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7349,56 +7399,6 @@
           "publishedUtc": "2026-12-20T20:51:24Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
-          "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
-          "description": "Manchester United will suffer the ignominy of being at the bottom of the Premier League table on Christmas Day after losing at Arsenal on Sunday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762414_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T02:11:27Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united",
-          "title": "Premier League recap: Arsenal's win keeps Man United bottom of the table",
-          "description": "Arsenal's 3-2 win over Man United ensures the Red Devils will spend Christmas propping up the Premier League table. Relive all the action with ESPN.",
-          "url": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762378_2_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T18:26:12Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-          "title": "VAR review: Man United fortunate to get penalty decision in defeat at Arsenal",
-          "description": "Arsenal hung on for a 3-2 win over Manchester United on Sunday, but only a poor penalty decision kept the Red Devils that close to the league leaders.",
-          "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762412_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T19:42:46Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50838835/ipswich-premier-league-record-clean-sheet",
-          "title": "Unwanted Premier League record broken for games without a clean sheet",
-          "description": "Ipswich made history for the wrong reasons as a 4-0 hammering at Brighton ensured they will spend Christmas in the relegation zone.",
-          "url": "https://www.espn.com/soccer/story/_/id/50838835/ipswich-premier-league-record-clean-sheet",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762408_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T20:18:16Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401879198",
-          "title": "Liam Delap fires Nottingham Forest past Everton to move clear of relegation danger",
-          "description": "Liam Delap's goal proved decisive as Nottingham Forest earned a 2-1 win over Everton.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401879198",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762364_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T16:19:25Z",
-          "source": "ESPN",
-          "transfer": true
         }
       ],
       "leaders": {
@@ -8146,7 +8146,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T22:55:17.434Z",
+      "updatedUtc": "2026-12-22T06:22:37.904Z",
       "matches": [
         {
           "id": "401882805",
@@ -9770,6 +9770,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
+          "title": "Could Endrick leave Real Madrid in January?",
+          "description": "Nedum Onuoha discusses the 'tricky' situation facing Endrick at Real Madrid as José Mourinho continues to limit his playing time.",
+          "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_COM_SOC_ANALYSIS_Could_Endrick_leave_Real_Madrid_in_January_2026_12_22/dm_261221_COM_SOC_ANALYSIS_Could_Endrick_leave_Real_Madrid_in_January_2026_12_22.jpg",
+          "publishedUtc": "2026-12-22T00:18:19Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50851640/athletic-club-vs-real-betis-game-highlights",
           "title": "Athletic Club vs. Real Betis - Game Highlights",
           "description": "Watch the Game Highlights from Athletic Club vs. Real Betis, 12/22/2026",
@@ -9998,16 +10008,6 @@
           "publishedUtc": "2026-12-17T13:19:44Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-          "title": "Transfer rumors, news: Real Madrid plan new contract for Kylian Mbappé",
-          "description": "Kylian Mbappé could soon be extending his stay in Madrid. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1216/r1760923_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-16T22:39:14Z",
-          "source": "ESPN",
-          "transfer": true
         }
       ],
       "leaders": {
@@ -10752,7 +10752,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T22:55:17.267Z",
+      "updatedUtc": "2026-12-22T06:22:37.866Z",
       "matches": [
         {
           "id": "401875056",
@@ -13291,7 +13291,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T22:55:17.330Z",
+      "updatedUtc": "2026-12-22T06:22:37.783Z",
       "matches": [
         {
           "id": "401884736",
@@ -15672,7 +15672,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T22:55:17.648Z",
+      "updatedUtc": "2026-12-22T06:22:37.805Z",
       "matches": [
         {
           "id": "401876395",
@@ -17829,7 +17829,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-21T22:55:17.173Z",
+      "updatedUtc": "2026-12-22T06:22:37.750Z",
       "matches": [
         {
           "id": "401861196",
@@ -20002,7 +20002,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-21T22:55:17.327Z",
+      "updatedUtc": "2026-12-22T06:22:37.943Z",
       "matches": [
         {
           "id": "401933535",
@@ -22203,7 +22203,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-21T22:55:17.276Z",
+      "updatedUtc": "2026-12-22T06:22:37.759Z",
       "matches": [
         {
           "id": "760415",
@@ -25582,6 +25582,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50852667/is-roberto-martinez-right-man-usmnt",
+          "title": "Is Roberto Martínez the right man for the USMNT?",
+          "description": "Shaka Hislop and Stewart Robson discuss the USMNT's appointment of Roberto Martínez and whether he is the right fit for the national team.",
+          "url": "https://www.espn.com/video/clip/_/id/50852667/is-roberto-martinez-right-man-usmnt",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_COM_SOC_ANALYSIS_Is_Roberto_Martinez_the_right_man_for_the_USMNT_2026_12_22/dm_261221_COM_SOC_ANALYSIS_Is_Roberto_Martinez_the_right_man_for_the_USMNT_2026_12_22.jpg",
+          "publishedUtc": "2026-12-22T00:17:59Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
           "title": "How new USMNT boss Roberto Martínez will be different from Mauricio Pochettino",
           "description": "The U.S. Soccer Federation's hiring of Roberto Martínez is mainly about getting the team into the quarterfinals of a World Cup. Can he improve on Mauricio Pochettino's foundations?",
@@ -25798,16 +25808,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50542739/conmebol-backs-infantino-reelection-fifa-president",
           "imageUrl": "https://a.espncdn.com/photo/2025/0410/r1476780_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-20T19:51:36Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50540283/harry-kane-champions-league-bayern-munich-england",
-          "title": "Harry Kane sets sights on Champions League, England trophy after Ballon d'Or win",
-          "description": "Ballon d'Or winner Harry Kane is on a mission to claim trophies that have so far eluded him in his career, namely a Champions League and a tittle with England.",
-          "url": "https://www.espn.com/soccer/story/_/id/50540283/harry-kane-champions-league-bayern-munich-england",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1102/r1739991_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-20T12:35:56Z",
           "source": "ESPN",
           "transfer": false
         }
