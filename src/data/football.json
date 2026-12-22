@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-22T06:22:37.943Z",
+  "updatedUtc": "2026-12-22T15:43:51.366Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T06:22:37.506Z",
+      "updatedUtc": "2026-12-22T15:43:51.366Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T06:22:37.644Z",
+      "updatedUtc": "2026-12-22T15:43:50.921Z",
       "matches": [
         {
           "id": "401915506",
@@ -4969,7 +4969,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T06:22:37.845Z",
+      "updatedUtc": "2026-12-22T15:43:51.164Z",
       "matches": [
         {
           "id": "401879233",
@@ -7161,12 +7161,92 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
+          "title": "Transfer rumors, news: Arsenal want FC Porto midfielder Victor Froholdt",
+          "description": "Arsenal are weighing up a move for FC Porto midfielder Victor Froholdt. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1222/r1763150_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-22T13:06:46Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50856436/chelsea-conceding-too-many-goals-small-chances",
+          "title": "Alonso: Chelsea are conceding too many goals from small chances",
+          "description": "Xabi Alonso insists Chelsea are committed to defending after their 2-0 loss to Aston Villa.",
+          "url": "https://www.espn.com/video/clip/_/id/50856436/chelsea-conceding-too-many-goals-small-chances",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Presser_Alonso_Chelsea_are_conceding_too_many_goals_from_small_chances__20261222_GLOBAL/dm_261222_COM_SOC_Presser_Alonso_Chelsea_are_conceding_too_many_goals_from_small_chances__20261222_GLOBAL.jpg",
+          "publishedUtc": "2026-12-22T10:29:17Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50368109/the-worlds-smallest-soccer-league-isles-scilly-two-teams-garrison-gunners-woolpack-wanderers",
+          "title": "The world's smallest soccer league: Isles of Scilly's two teams play every week",
+          "description": "The Isles of Scilly, 30 miles off England's southwest coast, is proudly home to a league comprising two teams that play each other 24 times a season.",
+          "url": "https://www.espn.com/soccer/story/_/id/50368109/the-worlds-smallest-soccer-league-isles-scilly-two-teams-garrison-gunners-woolpack-wanderers",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1109/r1743724_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-22T10:41:26Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+          "title": "Man City charges: Appeal hearing ends, club awaits verdict",
+          "description": "Manchester City's appeal against a ruling finding them guilty of serious financial misconduct has ended.",
+          "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1001/r1724393_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-22T12:22:53Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city",
+          "title": "Are Premier League referees biased against certain teams? Data explains",
+          "description": "The referees in the Premier League are clearly biased against certain teams and try to help other teams. Uh, right?",
+          "url": "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1763007_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-22T08:07:08Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+          "title": "January transfer needs for all 20 Premier League teams",
+          "description": "The Premier League season is nearing its midway point, but what should your team be focusing on ahead of the January transfer window?",
+          "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1218/r1761624_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-22T08:04:04Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/espn/story/_/id/50855812/manchester-united-mbeumo-diallo-premier-league-relegation",
+          "title": "Can Manchester United's African stars save the club from relegation?",
+          "description": "Four of Africa's leading players are currently ensconced in the wretched situation at Old Trafford, and the considerable optimism with which their respective United careers began has long since dissipated.",
+          "url": "https://www.espn.com/espn/story/_/id/50855812/manchester-united-mbeumo-diallo-premier-league-relegation",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1013/r1730274_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-22T07:48:36Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+          "title": "Which Premier League players are banned for Boxing Day?",
+          "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+          "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+          "imageUrl": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-22T07:26:01Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
           "title": "VAR review: Why João Gomes shouldn't have been sent off vs. Chelsea",
           "description": "Aston Villa walked away with a 2-0 win at Chelsea, but it was a difficult night for referee John Brooks and VAR Paul Howard.",
           "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
           "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1763043_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-22T00:52:46Z",
+          "publishedUtc": "2026-12-22T08:43:44Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7281,16 +7361,6 @@
           "transfer": false
         },
         {
-          "id": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-          "title": "Which Premier League players are banned for Boxing Day?",
-          "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-          "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-          "imageUrl": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T11:06:56Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
           "id": "https://www.espn.com/soccer/story/_/id/50847429/manchester-united-transfers-wayne-rooney-alan-shearer",
           "title": "Man United will struggle to attract new players in January - Wayne Rooney",
           "description": "Wayne Rooney and Alan Shearer said that Manchester United will struggle to attract players who can help them stave off relegation in the January transfer window",
@@ -7327,76 +7397,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_EPL_Highlight_Arsenal_keep_Man_United_bottom_of_the_table_at_Christmas_20261221_AUS_ONLY/dm_261220_EPL_Highlight_Arsenal_keep_Man_United_bottom_of_the_table_at_Christmas_20261221_AUS_ONLY.jpg",
           "publishedUtc": "2026-12-20T22:08:46Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united",
-          "title": "Pochettino: Bottom at Christmas a 'disaster' for Man United",
-          "description": "Mauricio Pochettino insists Manchester United will escape the relegation zone after defeat to Arsenal confirmed his side will be bottom of the Premier League table at Christmas.",
-          "url": "https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Presser_Pochettino_Bottom_at_Christmas_a_disaster_for_Man_United_20261220_GLOBAL/dm_261220_COM_SOC_Presser_Pochettino_Bottom_at_Christmas_a_disaster_for_Man_United_20261220_GLOBAL.jpg",
-          "publishedUtc": "2026-12-20T21:22:24Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
-          "title": "Ipswich sack Gary O'Neil as Premier League relegation fears increase",
-          "description": "Gary O'Neil has been sacked by Ipswich Town after a 4-0 defeat to Brighton & Hove Albion.",
-          "url": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1218/r1761507_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T20:16:51Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
-          "title": "Mauricio Pochettino: Bottom three a 'disaster' but Man United will survive",
-          "description": "Mauricio Pochettino said it is a \"disaster\" for Manchester United to be in the Premier League relegation zone.",
-          "url": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762442_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T22:02:48Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
-          "title": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
-          "description": "Man United will spend Christmas bottom of the table for the first time since 1936, but Sunday's loss at Arsenal suggests relegation is no certainty.",
-          "url": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762433_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T20:01:58Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50839275/bruno-fernandes-man-united-relegation",
-          "title": "Bruno Fernandes: Relegation 'won't happen' to Man United",
-          "description": "Bruno Fernandes said relegation \"won't happen to Manchester United\" despite the 20-time English champions dropping to the bottom of the Premier League.",
-          "url": "https://www.espn.com/soccer/story/_/id/50839275/bruno-fernandes-man-united-relegation",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762429_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T21:27:04Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50839234/man-united-feel-hard-done-arsenal-defeat",
-          "title": "Hislop: Man United will feel 'hard done by' in Arsenal defeat",
-          "description": "Shaka Hislop reacts to Manchester United's comeback efforts after falling to a 3-2 defeat against Premier League leaders Arsenal.",
-          "url": "https://www.espn.com/video/clip/_/id/50839234/man-united-feel-hard-done-arsenal-defeat",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Analysis_Hislop_Man_United_will_feel_hard_done_by_in_Arsenal_defeat_20261220_GLOBAL/dm_261220_COM_SOC_Analysis_Hislop_Man_United_will_feel_hard_done_by_in_Arsenal_defeat_20261220_GLOBAL.jpg",
-          "publishedUtc": "2026-12-20T19:17:26Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401879204",
-          "title": "Arsenal hold on to leave Man United bottom at Christmas",
-          "description": "Manchester United will spend Christmas rooted to the foot of the Premier League after a 3-2 defeat to Arsenal at the Emirates Stadium.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401879204",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762416_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T20:51:24Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -7450,6 +7450,18 @@
             },
             "goals": 8,
             "assists": 3
+          },
+          {
+            "id": "382839",
+            "name": "Alysson",
+            "team": {
+              "id": "362",
+              "name": "Aston Villa",
+              "abbreviation": "AVL",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+            },
+            "goals": 8,
+            "assists": 0
           },
           {
             "id": "124091",
@@ -7558,18 +7570,6 @@
             },
             "goals": 6,
             "assists": 1
-          },
-          {
-            "id": "382839",
-            "name": "Alysson",
-            "team": {
-              "id": "362",
-              "name": "Aston Villa",
-              "abbreviation": "AVL",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-            },
-            "goals": 6,
-            "assists": 0
           },
           {
             "id": "284960",
@@ -7767,6 +7767,18 @@
         ],
         "assists": [
           {
+            "id": "386992",
+            "name": "Johan Manzambi",
+            "team": {
+              "id": "362",
+              "name": "Aston Villa",
+              "abbreviation": "AVL",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+            },
+            "goals": 3,
+            "assists": 7
+          },
+          {
             "id": "303748",
             "name": "Florian Wirtz",
             "team": {
@@ -7800,18 +7812,6 @@
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
             },
             "goals": 6,
-            "assists": 5
-          },
-          {
-            "id": "386992",
-            "name": "Johan Manzambi",
-            "team": {
-              "id": "362",
-              "name": "Aston Villa",
-              "abbreviation": "AVL",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-            },
-            "goals": 3,
             "assists": 5
           },
           {
@@ -8146,7 +8146,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T06:22:37.904Z",
+      "updatedUtc": "2026-12-22T15:43:51.362Z",
       "matches": [
         {
           "id": "401882805",
@@ -10752,7 +10752,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T06:22:37.866Z",
+      "updatedUtc": "2026-12-22T15:43:51.089Z",
       "matches": [
         {
           "id": "401875056",
@@ -13291,7 +13291,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T06:22:37.783Z",
+      "updatedUtc": "2026-12-22T15:43:51.216Z",
       "matches": [
         {
           "id": "401884736",
@@ -15672,7 +15672,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T06:22:37.805Z",
+      "updatedUtc": "2026-12-22T15:43:51.106Z",
       "matches": [
         {
           "id": "401876395",
@@ -17829,7 +17829,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-22T06:22:37.750Z",
+      "updatedUtc": "2026-12-22T15:43:50.917Z",
       "matches": [
         {
           "id": "401861196",
@@ -20002,7 +20002,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T06:22:37.943Z",
+      "updatedUtc": "2026-12-22T15:43:51.045Z",
       "matches": [
         {
           "id": "401933535",
@@ -22203,7 +22203,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-22T06:22:37.759Z",
+      "updatedUtc": "2026-12-22T15:43:51.092Z",
       "matches": [
         {
           "id": "760415",
@@ -25582,6 +25582,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50856255/martinez-hopes-continue-usmnt-great-momentum",
+          "title": "Martínez hopes to continue the USMNT's 'great momentum'",
+          "description": "Roberto Martínez speaks about facing Mexico in his first match in charge of the USMNT.",
+          "url": "https://www.espn.com/video/clip/_/id/50856255/martinez-hopes-continue-usmnt-great-momentum",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Interview_Martinez_hopes_to_continue_the_USMNTs_great_momentum__20261222_GLOBAL/dm_261222_COM_SOC_Interview_Martinez_hopes_to_continue_the_USMNTs_great_momentum__20261222_GLOBAL.jpg",
+          "publishedUtc": "2026-12-22T09:36:38Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50852667/is-roberto-martinez-right-man-usmnt",
           "title": "Is Roberto Martínez the right man for the USMNT?",
           "description": "Shaka Hislop and Stewart Robson discuss the USMNT's appointment of Roberto Martínez and whether he is the right fit for the national team.",
@@ -25798,16 +25808,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50585622/leaked-fifa-documents-96-year-world-cup-selloff",
           "imageUrl": "https://a.espncdn.com/photo/2026/0731/r1695859_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-24T23:07:05Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50542739/conmebol-backs-infantino-reelection-fifa-president",
-          "title": "CONMEBOL backs Infantino's reelection as FIFA president",
-          "description": "Support for the reelection of FIFA president Gianni Infantino was reaffirmed by the 10 members of CONMEBOL on Friday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50542739/conmebol-backs-infantino-reelection-fifa-president",
-          "imageUrl": "https://a.espncdn.com/photo/2025/0410/r1476780_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-20T19:51:36Z",
           "source": "ESPN",
           "transfer": false
         }
