@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-22T21:21:02.073Z",
+  "updatedUtc": "2026-12-23T02:03:41.520Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T21:21:01.406Z",
+      "updatedUtc": "2026-12-23T02:03:41.152Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T21:21:01.562Z",
+      "updatedUtc": "2026-12-23T02:03:41.183Z",
       "matches": [
         {
           "id": "401915506",
@@ -4969,7 +4969,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T21:21:01.559Z",
+      "updatedUtc": "2026-12-23T02:03:41.398Z",
       "matches": [
         {
           "id": "401879233",
@@ -7161,12 +7161,32 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
+          "title": "Leboeuf believes Palmer needs to 'wake up' after Chelsea's defeat vs. Aston Villa",
+          "description": "ESPN's Steve Nicol, Frank Leboeuf and Theo Walcott Dan Thomas discuss Cole Palmer's poor season under Xabi Alonso at Chelsea.",
+          "url": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Analysis_Leboeuf_believes_Palmer1076/dm_261222_COM_SOC_Analysis_Leboeuf_believes_Palmer1076.jpg",
+          "publishedUtc": "2026-12-22T22:56:26Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50862271/are-arsenal-attacking-options-worst-last-season",
+          "title": "Are Arsenal's attacking options worst than last season?",
+          "description": "ESPN's Steve Nicol, Frank Leboeuf and Theo Walcott Dan Thomas debate Arsenal's attacking options under Mikel Arteta.",
+          "url": "https://www.espn.com/video/clip/_/id/50862271/are-arsenal-attacking-options-worst-last-season",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Analysis_Are_ArsenalE28099s_attacking_options_worst_than_last_season3F__GLOBAL_2026-12-22/dm_261222_COM_SOC_Analysis_Are_ArsenalE28099s_attacking_options_worst_than_last_season3F__GLOBAL_2026-12-22.jpg",
+          "publishedUtc": "2026-12-22T22:54:50Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
-          "title": "Transfer rumors, news: Arsenal want FC Porto midfielder Victor Froholdt",
-          "description": "Arsenal are weighing up a move for FC Porto midfielder Victor Froholdt. Transfer Talk has the latest.",
+          "title": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
+          "description": "Manchester United are interested in reuniting Antonee Robinson with Mauricio Pochettino. Transfer Talk has the latest.",
           "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1222/r1763150_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-22T16:38:23Z",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1222/r1763398_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-22T21:21:21Z",
           "source": "ESPN",
           "transfer": true
         },
@@ -7377,26 +7397,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50847186/carlos-tevez-farewell-leo-messi-boca-juniors-bombonera",
           "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762757_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-21T10:42:09Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50847012/manchester-united-ratcliffe-relegation-premier-league",
-          "title": "Sir Jim Ratcliffe's Man United dream has become a nightmare, and it could get worse",
-          "description": "For all Sir Jim Ratcliffe's big talk and early ambition, he has only three years of decline, misery and acrimony to show for his time at Old Trafford. And it could get worse.",
-          "url": "https://www.espn.com/soccer/story/_/id/50847012/manchester-united-ratcliffe-relegation-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762751_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T15:17:59Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
-          "title": "Arsenal keep Man United bottom of the table at Christmas",
-          "description": "Manchester United fall short in a 3-2 loss at Arsenal to leave Mauricio Pochettino's side rooted to the bottom of the Premier League table.",
-          "url": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_EPL_Highlight_Arsenal_keep_Man_United_bottom_of_the_table_at_Christmas_20261221_AUS_ONLY/dm_261220_EPL_Highlight_Arsenal_keep_Man_United_bottom_of_the_table_at_Christmas_20261221_AUS_ONLY.jpg",
-          "publishedUtc": "2026-12-20T22:08:46Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -8146,7 +8146,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T21:21:01.986Z",
+      "updatedUtc": "2026-12-23T02:03:41.454Z",
       "matches": [
         {
           "id": "401882805",
@@ -10752,7 +10752,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T21:21:01.891Z",
+      "updatedUtc": "2026-12-23T02:03:41.334Z",
       "matches": [
         {
           "id": "401875056",
@@ -13291,7 +13291,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T21:21:01.989Z",
+      "updatedUtc": "2026-12-23T02:03:41.286Z",
       "matches": [
         {
           "id": "401884736",
@@ -15672,7 +15672,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T21:21:02.073Z",
+      "updatedUtc": "2026-12-23T02:03:41.246Z",
       "matches": [
         {
           "id": "401876395",
@@ -17829,7 +17829,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-22T21:21:01.925Z",
+      "updatedUtc": "2026-12-23T02:03:41.208Z",
       "matches": [
         {
           "id": "401861118",
@@ -21730,7 +21730,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-22T21:21:02.054Z",
+      "updatedUtc": "2026-12-23T02:03:41.520Z",
       "matches": [
         {
           "id": "401933535",
@@ -22929,6 +22929,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50862984/whitecaps-mls-cup-biggest-audience",
+          "title": "Whitecaps win in MLS Cup nears 1.3M viewers, biggest audience in 4 years",
+          "description": "The Vancouver Whitecaps win over the New England Revolution in last Friday's MLS Cup turned in the league's highest television audience in four years.",
+          "url": "https://www.espn.com/soccer/story/_/id/50862984/whitecaps-mls-cup-biggest-audience",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1219/r1761857_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-23T00:52:05Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50840544/mls-cup-championship-offseason",
           "title": "The MLS season is over. Now what? Inside the first days of the offseason",
           "description": "The 2026 MLS season just ended, but there's plenty of roster building to do before teams' front offices can leave for offseason vacations.",
@@ -22955,16 +22965,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50843217/messi-assists-inter-miami-manager-tevez-farewell",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL.jpg",
           "publishedUtc": "2026-12-21T08:48:35Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50829912/the-whitecaps-win-mls-cup",
-          "title": "The Whitecaps win MLS Cup",
-          "description": "Jeff Carlisle recaps the Whitecaps MLS Title match against the Revolution.",
-          "url": "https://www.espn.com/video/clip/_/id/50829912/the-whitecaps-win-mls-cup",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/dm_261219_16x9_USMNT_IA/dm_261219_16x9_USMNT_IA.jpg",
-          "publishedUtc": "2026-12-19T20:48:56Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -23931,7 +23931,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-22T21:21:02.062Z",
+      "updatedUtc": "2026-12-23T02:03:41.116Z",
       "matches": [
         {
           "id": "760415",
