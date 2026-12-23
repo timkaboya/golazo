@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-23T11:20:06.100Z",
+  "updatedUtc": "2026-12-23T18:54:10.289Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-23T11:20:05.845Z",
+      "updatedUtc": "2026-12-23T18:54:10.116Z",
       "matches": [
         {
           "id": "401915380",
@@ -1505,6 +1505,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
+          "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
+          "description": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
+          "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1223/r1763565_1206x678_16-9.jpg",
+          "publishedUtc": "2026-12-23T11:30:22Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
           "title": "Could Endrick leave Real Madrid in January?",
           "description": "Nedum Onuoha discusses the 'tricky' situation facing Endrick at Real Madrid as José Mourinho continues to limit his playing time.",
@@ -1731,16 +1741,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50735657/burley-criticizes-arsenal-tactics-marking-mbappe-one-player",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Burley_criticises_Arsenal_tactics_for_marking_Mbappe_with_one_player/dm_261209_Burley_criticises_Arsenal_tactics_for_marking_Mbappe_with_one_player.jpg",
           "publishedUtc": "2026-12-10T00:33:29Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50722930/2026-27-champions-league-knockout-rounds-qualifying-teams",
-          "title": "How teams can qualify for 2026-27 Champions League knockout rounds",
-          "description": "With just two matchweeks of the league phase left, the Champions League knockout rounds are starting to take shape. Here's what every team needs to qualify.",
-          "url": "https://www.espn.com/soccer/story/_/id/50722930/2026-27-champions-league-knockout-rounds-qualifying-teams",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1209/r1757918_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-10T01:26:35Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-23T11:20:05.823Z",
+      "updatedUtc": "2026-12-23T18:54:09.947Z",
       "matches": [
         {
           "id": "401915506",
@@ -4969,7 +4969,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-23T11:20:05.998Z",
+      "updatedUtc": "2026-12-23T18:54:09.925Z",
       "matches": [
         {
           "id": "401879233",
@@ -7161,6 +7161,76 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
+          "title": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
+          "description": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future.",
+          "url": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1216/r1760839_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-23T15:15:39Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
+          "title": "Transfer rumors, news: Monaco open to exit for Man United target Folarin Balogun",
+          "description": "Monaco have cleared the way for Manchester United to sign U.S. striker Folarin Balogun. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1223/r1763542_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-23T14:20:23Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50866163/maresca-admits-man-city-need-rest-haaland",
+          "title": "Maresca admits Man City need to rest Haaland",
+          "description": "Enzo Maresca says it's \"impossible\" for Erling Haaland to play every game for Man City over the festive period.",
+          "url": "https://www.espn.com/video/clip/_/id/50866163/maresca-admits-man-city-need-rest-haaland",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_COM_SOC_Presser_Maresca_admits_Man_City_need_to_rest_Haaland_20261223_GLOBAL/dm_261223_COM_SOC_Presser_Maresca_admits_Man_City_need_to_rest_Haaland_20261223_GLOBAL.jpg",
+          "publishedUtc": "2026-12-23T12:10:10Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
+          "title": "Piero Hincapié signs new long-term Arsenal contract",
+          "description": "Piero Hincapié has signed a new long-term contract with Arsenal, the club confirmed on Wednesday.",
+          "url": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1223/r1763572_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-23T15:42:39Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50865809/nico-oreilly-enzo-maresca-man-city",
+          "title": "Nico O'Reilly deal proves Man City attractive despite charges - Enzo Maresca",
+          "description": "Enzo Maresca has said Nico O'Reilly's decision to sign a new contract at Manchester City is proof that the club remains an attractive proposition.",
+          "url": "https://www.espn.com/soccer/story/_/id/50865809/nico-oreilly-enzo-maresca-man-city",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0917/r1718300_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-23T11:43:58Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50865936/man-united-bryan-mbeumo-leny-yoro",
+          "title": "Man United's Bryan Mbeumo, Leny Yoro fail to beat YouTuber in free-kick challenge",
+          "description": "Manchester United duo Bryan Mbuemo and Leny Yoto failed to beat YouTuber Chris MD in a freekick challenge.",
+          "url": "https://www.espn.com/soccer/story/_/id/50865936/man-united-bryan-mbeumo-leny-yoro",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1202/r1754766_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-23T11:31:02Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50865886/manchester-united-crystal-palace-penalty-premier-league",
+          "title": "Man United should have had penalty in Crystal Palace defeat - KMI panel",
+          "description": "Manchester United should have been awarded a second-half penalty in their 2-1 defeat at Crystal Palace earlier this month, an expert panel has ruled.",
+          "url": "https://www.espn.com/soccer/story/_/id/50865886/manchester-united-crystal-palace-penalty-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1223/r1763559_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-23T11:22:31Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50865730/arsenal-theo-walcott-premier-league",
           "title": "Arsenal are 'worse off than last year' - Theo Walcott",
           "description": "Former Arsenal winger Theo Walcott believes the Gunners are \"worse off than last year\" despite sitting top of the Premier League at Christmas.",
@@ -7179,16 +7249,6 @@
           "publishedUtc": "2026-12-23T09:04:11Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-          "title": "Transfer rumors, news: Monaco open to exit for Man United target Folarin Balogun",
-          "description": "Monaco have cleared the way for Manchester United to sign U.S. striker Folarin Balogun. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1223/r1763542_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-23T09:03:11Z",
-          "source": "ESPN",
-          "transfer": true
         },
         {
           "id": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes",
@@ -7337,66 +7397,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50852659/chelsea-lack-clear-identity-alonso",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_COM_SOC_ANLAYSIS_Robson__Chelsea_still_lack_a_clear_identity_under_Alonso_2026_12_22/dm_261221_COM_SOC_ANLAYSIS_Robson__Chelsea_still_lack_a_clear_identity_under_Alonso_2026_12_22.jpg",
           "publishedUtc": "2026-12-22T00:15:53Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
-          "title": "Unai Emery: Aston Villa's win at Chelsea 'is my Christmas'",
-          "description": "Unai Emery has said Aston Villa's 2-0 win at Chelsea on Monday night is his \"Christmas\" ahead of a busy festive schedule.",
-          "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1763033_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T23:57:47Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
-          "title": "Chelsea's failing transfer strategy on full display in Aston Villa loss",
-          "description": "If Chelsea are going to transform into Premier League contenders in the transfer window, they should copy Aston Villa.",
-          "url": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1763038_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-22T00:38:03Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401879202",
-          "title": "Ten-man Aston Villa survive VAR drama to beat Chelsea at Stamford Bridge",
-          "description": "Aston Villa hung on with 10 men to beat Chelsea 2-0 in a pulsating game at Stamford Bridge to extend their unbeaten Premier League run to 12 games.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401879202",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762990_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T22:18:24Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50850799/ollie-watkins-premier-league-saudi-pro-league-january-transfer-window",
-          "title": "Ollie Watkins has 'no interest in going back to Premier League' in January",
-          "description": "Ollie Watkins says he has \"no interest in going back to the Premier League\" after being linked with a possible January move to Manchester United or Tottenham",
-          "url": "https://www.espn.com/soccer/story/_/id/50850799/ollie-watkins-premier-league-saudi-pro-league-january-transfer-window",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1209/r1757907_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T20:29:38Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-          "title": "Transfer rumors, news: Arsenal prepared to sign Antonio Nusa in club-record deal",
-          "description": "Arsenal could need to spend €100m in transfer fees to get Antonio Nusa from RB Leipzig, a figure they're prepared to pay. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762950_2_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T20:21:06Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50849053/man-city-jeremy-doku",
-          "title": "Man City's Jérémy Doku fined over Mercedes speeding incident",
-          "description": "Manchester City winger Jérémy Doku has been ordered by a court to pay more than £1,000 in penalties after his car was caught speeding.",
-          "url": "https://www.espn.com/soccer/story/_/id/50849053/man-city-jeremy-doku",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762848_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T16:36:04Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -8146,7 +8146,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-23T11:20:06.043Z",
+      "updatedUtc": "2026-12-23T18:54:10.016Z",
       "matches": [
         {
           "id": "401882805",
@@ -9770,12 +9770,32 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50865736/jude-bellingham-receives-freedom-home-borough",
+          "title": "Jude Bellingham receives freedom of home borough",
+          "description": "Real Madrid's Jude Bellingham receives the freedom of Dudley.",
+          "url": "https://www.espn.com/video/clip/_/id/50865736/jude-bellingham-receives-freedom-home-borough",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_COM_SOC_News_Jude_Bellingham_receives_freedom_of_home_borough_20261223_GLOBAL/dm_261223_COM_SOC_News_Jude_Bellingham_receives_freedom_of_home_borough_20261223_GLOBAL.jpg",
+          "publishedUtc": "2026-12-23T10:03:16Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
+          "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
+          "description": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
+          "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1223/r1763565_1206x678_16-9.jpg",
+          "publishedUtc": "2026-12-23T11:30:22Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50858556/jude-bellingham-freedom-dudley-birmingham",
           "title": "Emotional Jude Bellingham 'humbled' to receive Freedom of Dudley",
           "description": "England and Real Madrid star Jude Bellingham has received the freedom of his home borough at an emotional ceremony.",
           "url": "https://www.espn.com/soccer/story/_/id/50858556/jude-bellingham-freedom-dudley-birmingham",
           "imageUrl": "https://a.espncdn.com/photo/2026/1222/r1763234_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-22T15:56:07Z",
+          "publishedUtc": "2026-12-23T10:04:22Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -9805,7 +9825,7 @@
           "description": "As we enter LaLiga's winter break Barcelona are top, Real Madrid are second and Atlético Madrid are third. So far, so normal, right? Wrong.",
           "url": "https://www.espn.com/soccer/story/_/id/50820474/laliga-awards-mourinho-yamal-real-madrid-barcelona",
           "imageUrl": "https://a.espncdn.com/photo/2026/1026/r1736644_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-21T08:42:53Z",
+          "publishedUtc": "2026-12-23T09:58:16Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -9986,26 +10006,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50826369/jose-mourinho-endrick-exiting-real-madrid",
           "imageUrl": "https://a.espncdn.com/photo/2026/1219/r1761898_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-19T12:35:40Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50817093/beer-barcelona-real-madrid-laliga",
-          "title": "Beer at Real Madrid and Barcelona? LaLiga chief wants ban ended",
-          "description": "LaLiga president Javier Tebas wants beer to be put on the menu at Spanish football grounds.",
-          "url": "https://www.espn.com/soccer/story/_/id/50817093/beer-barcelona-real-madrid-laliga",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1218/r1761512_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-18T10:44:00Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401882764",
-          "title": "Atlético Madrid return to winning ways with 2-0 win over Celta Vigo",
-          "description": "Atlético Madrid returned to winning ways in LaLiga as goals from Marcos Llorente and Dávid Hancko sealed a 2-0 win at Celta Vigo.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401882764",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762417_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-20T18:35:53Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -10752,7 +10752,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-23T11:20:05.964Z",
+      "updatedUtc": "2026-12-23T18:54:10.062Z",
       "matches": [
         {
           "id": "401875056",
@@ -13291,7 +13291,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-23T11:20:05.925Z",
+      "updatedUtc": "2026-12-23T18:54:10.150Z",
       "matches": [
         {
           "id": "401884736",
@@ -15672,7 +15672,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-23T11:20:05.901Z",
+      "updatedUtc": "2026-12-23T18:54:10.289Z",
       "matches": [
         {
           "id": "401876395",
@@ -17829,7 +17829,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-23T11:20:05.866Z",
+      "updatedUtc": "2026-12-23T18:54:10.110Z",
       "matches": [
         {
           "id": "401861118",
@@ -20744,6 +20744,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action",
+          "title": "Arteta won't rush Bukayo Saka back into Arsenal action",
+          "description": "Mikel Arteta gives an injury update on Bukayo Saka as the England winger nears a return to action.",
+          "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action.jpg",
+          "publishedUtc": "2026-12-23T16:36:54Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50779589/harry-kane-champions-league-nations-league-glory",
           "title": "Harry Kane targets Champions League, Nations League glory after incredible 12 months",
           "description": "Harry Kane has targeted Champions League and Nations League glory as the freshly-crowned BBC Sports Personality of the Year seeks to surpass the best 12 months of his career.",
@@ -20970,16 +20980,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50500212/jurgen-klopp-fifa-president-gianni-infantino-sepp-blatter",
           "imageUrl": "https://a.espncdn.com/photo/2026/0917/r1717966_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-16T10:41:45Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50500125/fifa-worse-infantino-blatter",
-          "title": "Klopp: FIFA worse under Infantino than Blatter",
-          "description": "Klopp: FIFA worse under Infantino than Blatter",
-          "url": "https://www.espn.com/video/clip/_/id/50500125/fifa-worse-infantino-blatter",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1116/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL.jpg",
-          "publishedUtc": "2026-11-16T10:01:50Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -21730,7 +21730,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-23T11:20:06.100Z",
+      "updatedUtc": "2026-12-23T18:54:10.188Z",
       "matches": [
         {
           "id": "401933535",
@@ -22929,6 +22929,26 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50860188/mls-2026-messi-mvp-vancouver-whitecaps",
+          "title": "From Vancouver's glory to Messi's MVP three-peat: 2026 MLS season in review",
+          "description": "The 2026 MLS season ended with the Vancouver Whitecaps taking home the cup, though it has been a campaign to remember for a number of reasons.",
+          "url": "https://www.espn.com/soccer/story/_/id/50860188/mls-2026-messi-mvp-vancouver-whitecaps",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1222/r1763385_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-23T09:11:46Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes",
+          "title": "Man United should sign Robert Lewandowski to avoid relegation - Paul Scholes",
+          "description": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
+          "url": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1752869_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-23T09:17:42Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50862984/whitecaps-mls-cup-biggest-audience",
           "title": "Whitecaps win in MLS Cup nears 1.3M viewers, biggest audience in 4 years",
           "description": "The Vancouver Whitecaps win over the New England Revolution in last Friday's MLS Cup turned in the league's highest television audience in four years.",
@@ -23145,26 +23165,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50804427/usmnt-snubs-revolution-matt-turner",
           "imageUrl": "https://a.espncdn.com/photo/2026/1217/r1760990_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-17T18:50:51Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50803899/thomas-muller-mls-promotion-relegation",
-          "title": "Müller: Criticism of MLS not about pro-rel, just want every game to 'matter'",
-          "description": "Vancouver Whitecaps attacker Thomas Müller said Wednesday his criticism of MLS had nothing to do with a lack of promotion and relegation, but that he wished that every game mattered throughout the season.",
-          "url": "https://www.espn.com/soccer/story/_/id/50803899/thomas-muller-mls-promotion-relegation",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1217/r1760967_1024x576_16-9.jpg",
-          "publishedUtc": "2026-12-17T01:33:39Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50803589/mls-cup-final-carles-gil-new-england-revolution-spain-child",
-          "title": "Sources: Gil travels to Spain on Kraft's jet for child's birth ahead of MLS Cup",
-          "description": "New England Revolution captain Carles Gil is having an eventful week in preparation for Friday's MLS Cup final.",
-          "url": "https://www.espn.com/soccer/story/_/id/50803589/mls-cup-final-carles-gil-new-england-revolution-spain-child",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1216/r1760961_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-17T00:12:42Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -23931,7 +23931,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-23T11:20:05.794Z",
+      "updatedUtc": "2026-12-23T18:54:10.159Z",
       "matches": [
         {
           "id": "760415",
