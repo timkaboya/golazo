@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-24T08:37:29.140Z",
+  "updatedUtc": "2026-12-24T17:08:49.144Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-24T08:37:28.813Z",
+      "updatedUtc": "2026-12-24T17:08:48.678Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-24T08:37:28.841Z",
+      "updatedUtc": "2026-12-24T17:08:48.645Z",
       "matches": [
         {
           "id": "401915506",
@@ -4969,7 +4969,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-24T08:37:29.015Z",
+      "updatedUtc": "2026-12-24T17:08:48.838Z",
       "matches": [
         {
           "id": "401879233",
@@ -7161,6 +7161,116 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+          "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+          "description": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+          "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T16:38:59Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+          "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
+          "description": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+          "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T13:24:13Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
+          "title": "Chelsea goalkeeper Mike Penders re-signs until 2033",
+          "description": "Chelsea goalkeeper Mike Penders has extended his contract until 2033.",
+          "url": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763892_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T12:05:42Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
+          "title": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
+          "description": "Richarlison has completed his transfer to Trabzonspor from Tottenham, the Premier League club have announced.",
+          "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763895_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T16:24:06Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
+          "title": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
+          "description": "Former Liverpool forward Darwin Núñez is an option for Manchester United in the January transfer window. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763879_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T12:34:19Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50872472/no-credible-player-join-man-city",
+          "title": "Ogden: No credible player will join Man City",
+          "description": "Mark Ogden believes Manchester City will struggle to attract top players in January with the Premier League charges hanging over the club.",
+          "url": "https://www.espn.com/video/clip/_/id/50872472/no-credible-player-join-man-city",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/dm_261224_COM_SOC_ANALYSIS_Ogden_No_credible_player_will_join_Man_City_2026_12_24/dm_261224_COM_SOC_ANALYSIS_Ogden_No_credible_player_will_join_Man_City_2026_12_24.jpg",
+          "publishedUtc": "2026-12-24T11:52:59Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+          "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
+          "description": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
+          "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1011/r1729104_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T09:12:47Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window",
+          "title": "The Premier League's transfer bubble is about to pop, and the fallout could be ugly",
+          "description": "Soccer's transfer window has been fueled by player trading and fee inflation for years as teams use it to offset their spending. But now that bubble looks set to pop, and it won't be pretty when it does.",
+          "url": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763887_2_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T10:05:05Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T08:57:04Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50871890/crystal-palace-jean-philippe-mateta-thomas-frank",
+          "title": "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank",
+          "description": "Crystal Palace manager Thomas Frank confirmed that Jean-Philippe Mateta will be sidelined for \"some weeks\" with a hamstring injury he picked up in the draw against Sunderland.",
+          "url": "https://www.espn.com/soccer/story/_/id/50871890/crystal-palace-jean-philippe-mateta-thomas-frank",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763876_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T08:47:01Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett",
+          "title": "Roberto De Zerbi explains Luca Williams-Barnett role as Tottenham prepare to rotate",
+          "description": "Tottenham boss Roberto De Zerbi will rotate during a busy festive period, but will not use highly-rated attacker Luca Williams-Barnett as an alternative to James Maddison.",
+          "url": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763874_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T08:28:06Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50871748/morgan-rogers-jude-bellingham-chelsea",
           "title": "Morgan Rogers follows Jude Bellingham by receiving Freedom of Dudley",
           "description": "Morgan Rogers will follow in the footsteps of England teammate Jude Bellingham by receiving the freedom of his home borough.",
@@ -7289,116 +7399,6 @@
           "publishedUtc": "2026-12-23T11:43:58Z",
           "source": "ESPN",
           "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50865936/man-united-bryan-mbeumo-leny-yoro",
-          "title": "Man United's Bryan Mbeumo, Leny Yoro fail to beat YouTuber in free-kick challenge",
-          "description": "Manchester United duo Bryan Mbuemo and Leny Yoto failed to beat YouTuber Chris MD in a freekick challenge.",
-          "url": "https://www.espn.com/soccer/story/_/id/50865936/man-united-bryan-mbeumo-leny-yoro",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1202/r1754766_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-23T11:31:02Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50865886/manchester-united-crystal-palace-penalty-premier-league",
-          "title": "Man United should have had penalty in Crystal Palace defeat - KMI panel",
-          "description": "Manchester United should have been awarded a second-half penalty in their 2-1 defeat at Crystal Palace earlier this month, an expert panel has ruled.",
-          "url": "https://www.espn.com/soccer/story/_/id/50865886/manchester-united-crystal-palace-penalty-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1223/r1763559_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-23T11:22:31Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50865730/arsenal-theo-walcott-premier-league",
-          "title": "Arsenal are 'worse off than last year' - Theo Walcott",
-          "description": "Former Arsenal winger Theo Walcott believes the Gunners are \"worse off than last year\" despite sitting top of the Premier League at Christmas.",
-          "url": "https://www.espn.com/soccer/story/_/id/50865730/arsenal-theo-walcott-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1220/r1762373_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-23T10:04:38Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50800399/premier-league-quality-arsenal-man-city-liverpool",
-          "title": "Is the English Premier League still the best league in the world?",
-          "description": "On paper, the Premier League is healthier and more competitive than ever, with an unmatched depth up and down the table. Yet is it fun to watch? And are we enjoying it? Gab Marcotti and Mark Ogden debate.",
-          "url": "https://www.espn.com/soccer/story/_/id/50800399/premier-league-quality-arsenal-man-city-liverpool",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762916_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-23T09:04:11Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes",
-          "title": "Man United should sign Robert Lewandowski to avoid relegation - Paul Scholes",
-          "description": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
-          "url": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1129/r1752869_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-23T09:17:42Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50865476/roberto-de-zerbi-tottenham-penalties",
-          "title": "Roberto De Zerbi would rather lose than see Tottenham dive to win a penalty",
-          "description": "Roberto De Zerbi is frustrated by Tottenham's lengthy run without a penalty, but will not instruct his players to dive and would rather lose than watch his team be dishonest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50865476/roberto-de-zerbi-tottenham-penalties",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1019/r1733146_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-23T08:38:46Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
-          "title": "Leboeuf believes Palmer needs to 'wake up' after Chelsea's defeat vs. Aston Villa",
-          "description": "Steve Nicol, Frank Leboeuf and Theo Walcott discuss Cole Palmer's poor season under Xabi Alonso at Chelsea.",
-          "url": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Analysis_Leboeuf_believes_Palmer1076/dm_261222_COM_SOC_Analysis_Leboeuf_believes_Palmer1076.jpg",
-          "publishedUtc": "2026-12-23T08:32:55Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50862271/arsenal-worse-season",
-          "title": "Walcott: Arsenal are worse off this season",
-          "description": "Theo Walcott speaks about why Arsenal have been struggling for form this season.",
-          "url": "https://www.espn.com/video/clip/_/id/50862271/arsenal-worse-season",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261222_COM_SOC_Analysis_Are_ArsenalE28099s_atta287/dm_261222_COM_SOC_Analysis_Are_ArsenalE28099s_atta287.jpg",
-          "publishedUtc": "2026-12-23T09:49:29Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
-          "title": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
-          "description": "Manchester United are interested in reuniting Antonee Robinson with Mauricio Pochettino. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1222/r1763398_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-22T21:21:21Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50856436/chelsea-conceding-too-many-goals-small-chances",
-          "title": "Alonso: Chelsea are conceding too many goals from small chances",
-          "description": "Xabi Alonso insists Chelsea are committed to defending after their 2-0 loss to Aston Villa.",
-          "url": "https://www.espn.com/video/clip/_/id/50856436/chelsea-conceding-too-many-goals-small-chances",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Presser_Alonso_Chelsea_are_conceding_too_many_goals_from_small_chances__20261222_GLOBAL/dm_261222_COM_SOC_Presser_Alonso_Chelsea_are_conceding_too_many_goals_from_small_chances__20261222_GLOBAL.jpg",
-          "publishedUtc": "2026-12-22T10:29:17Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50368109/the-worlds-smallest-soccer-league-isles-scilly-two-teams-garrison-gunners-woolpack-wanderers",
-          "title": "The world's smallest soccer league: Isles of Scilly's two teams play every week",
-          "description": "The Isles of Scilly, 30 miles off England's southwest coast, is proudly home to a league comprising two teams that play each other 24 times a season.",
-          "url": "https://www.espn.com/soccer/story/_/id/50368109/the-worlds-smallest-soccer-league-isles-scilly-two-teams-garrison-gunners-woolpack-wanderers",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1109/r1743724_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-22T10:41:26Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -8146,7 +8146,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-24T08:37:29.069Z",
+      "updatedUtc": "2026-12-24T17:08:49.077Z",
       "matches": [
         {
           "id": "401882805",
@@ -9770,6 +9770,36 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+          "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+          "description": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+          "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T15:28:43Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50872274/has-hansi-flick-created-perfect-winning-culture-barcelona",
+          "title": "Has Hansi Flick created the perfect winning culture at Barcelona?",
+          "description": "ESPN's Steve Nicol and Shaka Hislop join Dan Thomas to discuss Hansi Flick's time as Barcelona head coach.",
+          "url": "https://www.espn.com/video/clip/_/id/50872274/has-hansi-flick-created-perfect-winning-culture-barcelona",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/dm_261224_COM_SOC_Analysis_Has_Hansi_Flick_created_the_perfect_winning_culture_at_Barcelona3F__GLOBAL_2026-12/dm_261224_COM_SOC_Analysis_Has_Hansi_Flick_created_the_perfect_winning_culture_at_Barcelona3F__GLOBAL_2026-12.jpg",
+          "publishedUtc": "2026-12-24T10:45:08Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T08:57:04Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50865736/jude-bellingham-receives-freedom-home-borough",
           "title": "Jude Bellingham receives freedom of home borough",
           "description": "Real Madrid's Jude Bellingham receives the freedom of Dudley.",
@@ -9978,36 +10008,6 @@
           "publishedUtc": "2026-12-19T18:05:15Z",
           "source": "ESPN",
           "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50828045/valencia-vs-espanyol-game-highlights",
-          "title": "Valencia vs. Espanyol - Game Highlights",
-          "description": "Watch the Game Highlights from Valencia vs. Espanyol, 12/21/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50828045/valencia-vs-espanyol-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/1299f5b2-11cc-48f9-909c-3686ff13c660/1299f5b2-11cc-48f9-909c-3686ff13c660.jpg",
-          "publishedUtc": "2026-12-19T17:18:15Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50827160/sevilla-vs-racing-santander-game-highlights",
-          "title": "Sevilla vs. Racing Santander - Game Highlights",
-          "description": "Watch the Game Highlights from Sevilla vs. Racing Santander, 12/21/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50827160/sevilla-vs-racing-santander-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/d1017665-4d93-4082-b655-ca50d29396ef/d1017665-4d93-4082-b655-ca50d29396ef.jpg",
-          "publishedUtc": "2026-12-19T15:04:46Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50826369/jose-mourinho-endrick-exiting-real-madrid",
-          "title": "José Mourinho: Door 'even more firmly shut' to Endrick exiting Real Madrid",
-          "description": "José Mourinho has said the door is \"even more firmly shut\" to Endrick departing Real Madrid.",
-          "url": "https://www.espn.com/soccer/story/_/id/50826369/jose-mourinho-endrick-exiting-real-madrid",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1219/r1761898_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-19T12:35:40Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -10752,7 +10752,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-24T08:37:28.972Z",
+      "updatedUtc": "2026-12-24T17:08:49.020Z",
       "matches": [
         {
           "id": "401875056",
@@ -12304,6 +12304,26 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+          "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+          "description": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+          "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T15:28:43Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T08:57:04Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como",
           "title": "USMNT star Christian Pulisic scores 50th AC Milan goal in draw with Como",
           "description": "Christian Pulisic scored his 50th goal for AC Milan in a 1-1 draw with Como at home on Saturday.",
@@ -12330,16 +12350,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50819562/ruben-amorim-ac-milan-man-united",
           "imageUrl": "https://a.espncdn.com/photo/2026/1218/r1761657_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-18T18:01:06Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
-          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-17T13:19:44Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -12530,16 +12540,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50653226/cesc-fabregas-spain-election-pp-vox-como-barcelona",
           "imageUrl": "https://a.espncdn.com/photo/2025/0604/r1502409_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-01T13:24:14Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50652790/ac-milan-former-frankfurt-chief-krosche-ceo-football",
-          "title": "AC Milan name ex-Frankfurt chief Markus Krosche as CEO of football",
-          "description": "Former Leipzig and Eintracht Frankfurt sports director Markus Krosche is taking over as AC Milan CEO of football.",
-          "url": "https://www.espn.com/soccer/story/_/id/50652790/ac-milan-former-frankfurt-chief-krosche-ceo-football",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1126/r1751757_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-01T12:19:30Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -13291,7 +13291,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-24T08:37:28.932Z",
+      "updatedUtc": "2026-12-24T17:08:48.989Z",
       "matches": [
         {
           "id": "401884736",
@@ -14689,6 +14689,26 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+          "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+          "description": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+          "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T15:28:43Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T08:57:04Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
           "title": "Transfer rumors, news: Arsenal prepared to sign Antonio Nusa in club-record deal",
           "description": "Arsenal could need to spend €100m in transfer fees to get Antonio Nusa from RB Leipzig, a figure they're prepared to pay. Transfer Talk has the latest.",
@@ -14747,16 +14767,6 @@
           "publishedUtc": "2026-12-17T11:04:35Z",
           "source": "ESPN",
           "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
-          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-17T13:19:44Z",
-          "source": "ESPN",
-          "transfer": false
         },
         {
           "id": "https://www.espn.com/soccer/story/_/id/50778976/vincent-kompany-bayern-munich-shocking-slump-no-excuse",
@@ -14917,16 +14927,6 @@
           "publishedUtc": "2026-12-01T13:18:59Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50683044/january-transfer-window-close-premier-league-serie-laliga-bundesliga-ligue-1",
-          "title": "When does the 2027 January transfer window open and close for Premier League, more?",
-          "description": "Find out when the 2027 winter transfer window will close in the Premier League, LaLiga, Serie A, Bundesliga and Ligue 1.",
-          "url": "https://www.espn.com/soccer/story/_/id/50683044/january-transfer-window-close-premier-league-serie-laliga-bundesliga-ligue-1",
-          "imageUrl": "https://a.espncdn.com/photo/2026/0904/r1711182_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-04T09:58:08Z",
-          "source": "ESPN",
-          "transfer": true
         }
       ],
       "leaders": {
@@ -15672,7 +15672,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-24T08:37:28.880Z",
+      "updatedUtc": "2026-12-24T17:08:48.957Z",
       "matches": [
         {
           "id": "401876395",
@@ -16854,6 +16854,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-24T08:57:04Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50821440/will-nusa-end-arsenal-psg",
           "title": "Will Nusa end up at Arsenal or PSG?",
           "description": "The FC TV crew react to Antonio Nusa being linked to Arsenal and Paris Saint Germain in the January transfer window.",
@@ -16870,16 +16880,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50817775/marseille-docked-one-point-financial-watchdog-ruling",
           "imageUrl": "https://a.espncdn.com/photo/2026/0920/r1719690_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-18T19:18:35Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
-          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-17T13:19:44Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -17829,7 +17829,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-24T08:37:28.780Z",
+      "updatedUtc": "2026-12-24T17:08:48.912Z",
       "matches": [
         {
           "id": "401861118",
@@ -21730,7 +21730,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-24T08:37:29.140Z",
+      "updatedUtc": "2026-12-24T17:08:49.144Z",
       "matches": [
         {
           "id": "401933535",
@@ -23931,7 +23931,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-24T08:37:28.747Z",
+      "updatedUtc": "2026-12-24T17:08:48.896Z",
       "matches": [
         {
           "id": "760415",
@@ -27526,16 +27526,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50592349/infantino-challenger-tashima-term-limits-fifa-president",
           "imageUrl": "https://a.espncdn.com/photo/2026/1015/r1731163_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-25T13:59:05Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50587357/guardiola-embarrassed-italy-national-team-next",
-          "title": "Guardiola 'embarrassed' to say no to Italy, national team my 'next step'",
-          "description": "Pep Guardiola said he felt \"embarrassed\" to turn down the head coaching position with Italy, but added he could return to coaching in the future and, if he did, would like to do it with a national team.",
-          "url": "https://www.espn.com/soccer/story/_/id/50587357/guardiola-embarrassed-italy-national-team-next",
-          "imageUrl": "https://a.espncdn.com/photo/2026/0729/r1695077_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-25T02:11:10Z",
           "source": "ESPN",
           "transfer": false
         }
