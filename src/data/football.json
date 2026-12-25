@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-25T19:41:37.930Z",
+  "updatedUtc": "2026-12-25T23:50:18.276Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T19:41:37.763Z",
+      "updatedUtc": "2026-12-25T23:50:17.844Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T19:41:37.582Z",
+      "updatedUtc": "2026-12-25T23:50:18.170Z",
       "matches": [
         {
           "id": "401915506",
@@ -4969,7 +4969,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T19:41:37.641Z",
+      "updatedUtc": "2026-12-25T23:50:17.943Z",
       "matches": [
         {
           "id": "401879233",
@@ -7161,12 +7161,22 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
+          "title": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
+          "description": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
+          "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1031/r1738998_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-25T22:44:37Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
           "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
           "description": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
           "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
           "imageUrl": "https://a.espncdn.com/photo/2026/1210/r1758110_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-25T11:27:06Z",
+          "publishedUtc": "2026-12-25T20:20:52Z",
           "source": "ESPN",
           "transfer": true
         },
@@ -7387,16 +7397,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50867198/xabi-alsono-mick-mccarthy-meme-chelsea-can",
           "imageUrl": "https://a.espncdn.com/photo/2026/1223/r1763621_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-23T16:59:40Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
-          "title": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
-          "description": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future.",
-          "url": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1216/r1760839_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-23T16:35:09Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -8146,32 +8146,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T19:41:37.824Z",
+      "updatedUtc": "2026-12-25T23:50:18.060Z",
       "matches": [
-        {
-          "id": "401882805",
-          "utc": "2026-11-20T20:00Z",
-          "phase": "2026 27 Laliga",
-          "home": {
-            "id": "93",
-            "name": "Athletic",
-            "abbreviation": "ATH",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
-          },
-          "away": {
-            "id": "88",
-            "name": "Espanyol",
-            "abbreviation": "ESP",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
-          },
-          "venue": "San Mamés, Bilbao",
-          "status": "finished",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "note": "FT"
-        },
         {
           "id": "401882806",
           "utc": "2026-11-21T13:00Z",
@@ -10752,7 +10728,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T19:41:37.759Z",
+      "updatedUtc": "2026-12-25T23:50:18.097Z",
       "matches": [
         {
           "id": "401875056",
@@ -13291,7 +13267,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T19:41:37.859Z",
+      "updatedUtc": "2026-12-25T23:50:17.987Z",
       "matches": [
         {
           "id": "401884732",
@@ -15648,32 +15624,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T19:41:37.882Z",
+      "updatedUtc": "2026-12-25T23:50:18.276Z",
       "matches": [
-        {
-          "id": "401876395",
-          "utc": "2026-11-20T19:45Z",
-          "phase": "2026 27 Ligue 1",
-          "home": {
-            "id": "170",
-            "name": "Troyes",
-            "abbreviation": "TRY",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png"
-          },
-          "away": {
-            "id": "3236",
-            "name": "Le Havre AC",
-            "abbreviation": "HAC",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png"
-          },
-          "venue": "Stade de l'Aube, Paris",
-          "status": "finished",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "note": "FT"
-        },
         {
           "id": "401876398",
           "utc": "2026-11-21T16:15Z",
@@ -17805,7 +17757,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-25T19:41:37.789Z",
+      "updatedUtc": "2026-12-25T23:50:18.069Z",
       "matches": [
         {
           "id": "401861118",
@@ -21706,7 +21658,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T19:41:37.718Z",
+      "updatedUtc": "2026-12-25T23:50:18.140Z",
       "matches": [
         {
           "id": "401933733",
@@ -23859,7 +23811,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-25T19:41:37.930Z",
+      "updatedUtc": "2026-12-25T23:50:17.994Z",
       "matches": [
         {
           "id": "760415",
