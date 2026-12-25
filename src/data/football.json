@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-25T05:36:04.710Z",
+  "updatedUtc": "2026-12-25T13:28:47.534Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T05:36:04.358Z",
+      "updatedUtc": "2026-12-25T13:28:47.099Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T05:36:04.323Z",
+      "updatedUtc": "2026-12-25T13:28:47.172Z",
       "matches": [
         {
           "id": "401915506",
@@ -4969,7 +4969,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T05:36:04.571Z",
+      "updatedUtc": "2026-12-25T13:28:47.365Z",
       "matches": [
         {
           "id": "401879233",
@@ -7161,6 +7161,36 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+          "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
+          "description": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1210/r1758110_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-25T11:27:06Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
+          "title": "ESPN FC's favorite home, away and third kits from Premier League clubs",
+          "description": "We voted on our favorite home, away and third kits from the biggest Premier League clubs to come up with ESPN's favorite shirts.",
+          "url": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_01_16x9.jpg",
+          "publishedUtc": "2026-12-25T08:26:15Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+          "title": "Which Premier League players are banned for Boxing Day?",
+          "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+          "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+          "imageUrl": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-25T07:51:27Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
           "title": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
           "description": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
@@ -7301,16 +7331,6 @@
           "transfer": false
         },
         {
-          "id": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-          "title": "Which Premier League players are banned for Boxing Day?",
-          "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-          "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-          "imageUrl": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T07:33:31Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
           "id": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd",
           "title": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
           "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
@@ -7379,26 +7399,6 @@
           "publishedUtc": "2026-12-23T16:35:09Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50866163/maresca-admits-man-city-need-rest-haaland",
-          "title": "Maresca admits Man City need to rest Haaland",
-          "description": "Enzo Maresca says it's \"impossible\" for Erling Haaland to play every game for Man City over the festive period.",
-          "url": "https://www.espn.com/video/clip/_/id/50866163/maresca-admits-man-city-need-rest-haaland",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_COM_SOC_Presser_Maresca_admits_Man_City_need_to_rest_Haaland_20261223_GLOBAL/dm_261223_COM_SOC_Presser_Maresca_admits_Man_City_need_to_rest_Haaland_20261223_GLOBAL.jpg",
-          "publishedUtc": "2026-12-23T12:10:10Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
-          "title": "Piero Hincapié signs new long-term Arsenal contract",
-          "description": "Piero Hincapié has signed a new long-term contract with Arsenal, the club confirmed on Wednesday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1223/r1763572_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-23T15:42:39Z",
-          "source": "ESPN",
-          "transfer": true
         }
       ],
       "leaders": {
@@ -8146,7 +8146,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T05:36:04.630Z",
+      "updatedUtc": "2026-12-25T13:28:47.462Z",
       "matches": [
         {
           "id": "401882805",
@@ -10752,7 +10752,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T05:36:04.497Z",
+      "updatedUtc": "2026-12-25T13:28:47.405Z",
       "matches": [
         {
           "id": "401875056",
@@ -13291,7 +13291,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T05:36:04.634Z",
+      "updatedUtc": "2026-12-25T13:28:47.326Z",
       "matches": [
         {
           "id": "401884736",
@@ -15672,7 +15672,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T05:36:04.503Z",
+      "updatedUtc": "2026-12-25T13:28:47.272Z",
       "matches": [
         {
           "id": "401876395",
@@ -17829,7 +17829,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-25T05:36:04.356Z",
+      "updatedUtc": "2026-12-25T13:28:47.227Z",
       "matches": [
         {
           "id": "401861118",
@@ -21730,7 +21730,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-25T05:36:04.710Z",
+      "updatedUtc": "2026-12-25T13:28:47.533Z",
       "matches": [
         {
           "id": "401933733",
@@ -23883,7 +23883,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-25T05:36:04.582Z",
+      "updatedUtc": "2026-12-25T13:28:47.205Z",
       "matches": [
         {
           "id": "760415",
@@ -27262,6 +27262,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+          "title": "Roberto Martínez is a risky USMNT coach hire for these three reasons",
+          "description": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+          "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763808_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-25T08:35:13Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/espn/story/_/id/50865245/nigeria-proud-amaju-pinnick-2030-fifa-world-cup-appointment",
           "title": "Nigeria proud of Amaju Pinnick's 2030 FIFA World Cup appointment",
           "description": "Chairman of Nigeria's National Sports Commission Shehu Dikko says the country is proud of the appointment of former NFF president Amaju Pinnick to the Advisory Council of the Morocco 2030 Foundation.",
@@ -27468,16 +27478,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50610076/ronaldo-harry-kane-ballon-dor-stick-football-disney+",
           "imageUrl": "https://a.espncdn.com/photo/2026/1127/r1751972_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-27T10:57:21Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50592349/infantino-challenger-tashima-term-limits-fifa-president",
-          "title": "Infantino challenger Tashima wants term limits for FIFA president",
-          "description": "FIFA presidential candidate Kohzo Tashima blasted Gianni Infantino for seeking a fourth term.",
-          "url": "https://www.espn.com/soccer/story/_/id/50592349/infantino-challenger-tashima-term-limits-fifa-president",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1015/r1731163_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-25T13:59:05Z",
           "source": "ESPN",
           "transfer": false
         }
