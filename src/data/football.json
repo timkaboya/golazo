@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-26T18:43:43.465Z",
+  "updatedUtc": "2026-12-26T23:30:06.803Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T18:43:43.207Z",
+      "updatedUtc": "2026-12-26T23:30:06.334Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T18:43:43.358Z",
+      "updatedUtc": "2026-12-26T23:30:06.570Z",
       "matches": [
         {
           "id": "401915506",
@@ -4969,7 +4969,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T18:43:43.145Z",
+      "updatedUtc": "2026-12-26T23:30:06.290Z",
       "matches": [
         {
           "id": "401879234",
@@ -6380,12 +6380,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
           },
           "venue": "The MKM Stadium, Hull",
-          "status": "live",
+          "status": "finished",
           "score": {
-            "home": 0,
+            "home": 1,
             "away": 1
           },
-          "note": "56'"
+          "note": "FT"
         },
         {
           "id": "401878732",
@@ -6404,8 +6404,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
           },
           "venue": "St. James' Park, Newcastle-upon-Tyne",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "finished",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "note": "FT"
         },
         {
           "id": "401878736",
@@ -6691,12 +6695,29 @@
             },
             {
               "team": {
+                "id": "382",
+                "name": "Man City",
+                "abbreviation": "MNC",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+              },
+              "rank": 2,
+              "played": 17,
+              "won": 10,
+              "drawn": 4,
+              "lost": 3,
+              "gf": 34,
+              "ga": 22,
+              "gd": 12,
+              "points": 34
+            },
+            {
+              "team": {
                 "id": "331",
                 "name": "Brighton",
                 "abbreviation": "BHA",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
               },
-              "rank": 2,
+              "rank": 3,
               "played": 17,
               "won": 10,
               "drawn": 3,
@@ -6708,37 +6729,20 @@
             },
             {
               "team": {
-                "id": "382",
-                "name": "Man City",
-                "abbreviation": "MNC",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
-              },
-              "rank": 3,
-              "played": 16,
-              "won": 9,
-              "drawn": 4,
-              "lost": 3,
-              "gf": 32,
-              "ga": 21,
-              "gd": 11,
-              "points": 31
-            },
-            {
-              "team": {
                 "id": "364",
                 "name": "Liverpool",
                 "abbreviation": "LIV",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
               },
               "rank": 4,
-              "played": 16,
+              "played": 17,
               "won": 8,
-              "drawn": 5,
+              "drawn": 6,
               "lost": 3,
-              "gf": 23,
-              "ga": 16,
+              "gf": 24,
+              "ga": 17,
               "gd": 7,
-              "points": 29
+              "points": 30
             },
             {
               "team": {
@@ -6793,37 +6797,37 @@
             },
             {
               "team": {
-                "id": "361",
-                "name": "Newcastle",
-                "abbreviation": "NEW",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
-              },
-              "rank": 8,
-              "played": 16,
-              "won": 7,
-              "drawn": 4,
-              "lost": 5,
-              "gf": 25,
-              "ga": 21,
-              "gd": 4,
-              "points": 25
-            },
-            {
-              "team": {
                 "id": "306",
                 "name": "Hull",
                 "abbreviation": "HUL",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
               },
-              "rank": 9,
-              "played": 16,
+              "rank": 8,
+              "played": 17,
               "won": 6,
-              "drawn": 6,
+              "drawn": 7,
               "lost": 4,
-              "gf": 22,
-              "ga": 16,
+              "gf": 23,
+              "ga": 17,
               "gd": 6,
-              "points": 24
+              "points": 25
+            },
+            {
+              "team": {
+                "id": "361",
+                "name": "Newcastle",
+                "abbreviation": "NEW",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+              },
+              "rank": 9,
+              "played": 17,
+              "won": 7,
+              "drawn": 4,
+              "lost": 6,
+              "gf": 26,
+              "ga": 23,
+              "gd": 3,
+              "points": 25
             },
             {
               "team": {
@@ -7017,22 +7021,192 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
+          "title": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
+          "description": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle.",
+          "url": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764447_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T22:58:22Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50886962/arsenal-mikel-arteta-crystal-palace",
+          "title": "Arsenal's Mikel Arteta wary of 'very dangerous' Crystal Palace clash",
+          "description": "Mikel Arteta has sounded the alarm bell ahead of Arsenal's \"very dangerous\" clash with Crystal Palace as he demanded his Premier League champions keep their foot on the gas in their quest for back-to-back titles.",
+          "url": "https://www.espn.com/soccer/story/_/id/50886962/arsenal-mikel-arteta-crystal-palace",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764446_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T22:52:04Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+          "title": "Gianluigi Donnarumma's Newcastle error sees Man City keeper take unwanted stat",
+          "description": "Gianluigi Donnarumma leads the Premier League for errors leading to a goal after his fourth of the season during Manchester City's 2-1 win at Newcastle United.",
+          "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764443_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T22:39:33Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50886704/was-very-disappointed-liverpool-draw-hull",
+          "title": "Iraola: 'I was very disappointed' on Liverpool's draw against Hull",
+          "description": "Andoni Iraola spoke to the press after Liverpool's 1-1 draw away to Hull City in the Premier League and how he found the result dissapointing.",
+          "url": "https://www.espn.com/video/clip/_/id/50886704/was-very-disappointed-liverpool-draw-hull",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Iraola_I_was_very_disappointed_on_Liverpools_draw_against_Hull/dm_261226_Iraola_I_was_very_disappointed_on_Liverpools_draw_against_Hull.jpg",
+          "publishedUtc": "2026-12-26T22:10:36Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401878732",
+          "title": "Man City overcome Newcastle United despite latest Gianluigi Donnarumma error",
+          "description": "Jérémy Doku scored the winning goal as Manchester City claimed a 2-1 Premier League victory at Newcastle despite an error from goalkeeper Gianluigi Donnarumma.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401878732",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764436_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T22:18:56Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
+          "title": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
+          "description": "Joe Gomez has expressed his frustration with the controversial decision to make him wait for a minute on the touchline in Liverpool's 1-1 draw at Hull City, during which time the hosts equalised.",
+          "url": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764426_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T21:38:29Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+          "title": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
+          "description": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
+          "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764434_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T21:47:25Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+          "title": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
+          "description": "The biggest clubs in England, Spain and Germany are monitoring Arsenal defender Ben White. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1106/r1741947_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T20:28:52Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50885899/scott-parker-west-ham-championship",
+          "title": "Scott Parker takes positives from Norwich draw as West Ham extend unbeaten run",
+          "description": "West Ham manager Scott Parker found the positives in his side extending their unbeaten run to three games after a 1-1 draw with Norwich at the London Stadium.",
+          "url": "https://www.espn.com/soccer/story/_/id/50885899/scott-parker-west-ham-championship",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764405_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T20:00:11Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401878733",
+          "title": "Hull maintain unbeaten home record, hold Liverpool to 1-1 draw",
+          "description": "Hull's unbeaten home record still stands after they held Liverpool to a hard-fought 1-1 Boxing Day draw at the MKM Stadium.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401878733",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764402_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T20:42:03Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+          "title": "Premier League recap: Liverpool settle for draw at Hull; Spurs best Bournemouth",
+          "description": "It's Boxing Day, so what better time for some post-Christmas soccer action than a Saturday full of Premier League games. Relive all the action with ESPN.",
+          "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764353_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T20:10:48Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league",
+          "title": "Roberto De Zerbi on dropped Omar Marmoush: 'What he is doing so far is not enough'",
+          "description": "Roberto De Zerbi fired a warning to his faltering Tottenham attackers after he dropped Omar Marmoush for Saturday's 1-0 home win over Bournemouth.",
+          "url": "https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764393_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T19:07:23Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50885646/alvaro-arbeloa-fulham-sacking",
+          "title": "Álvaro Arbeloa says he feels Fulham owners' backing despite latest defeat",
+          "description": "Alvaro Arbeloa believes he still has the backing of Fulham's owners despite their 4-0 Boxing Day defeat to Brighton adding to the increasingly serious threat of relegation.",
+          "url": "https://www.espn.com/soccer/story/_/id/50885646/alvaro-arbeloa-fulham-sacking",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764367_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T19:01:57Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50885552/david-moyes-everton-premier-league-sack",
+          "title": "David Moyes brushes off sacking chants from Everton fans: 'Used to it'",
+          "description": "Everton manager David Moyes brushed off \"sacked in the morning\" chants from some of his own fans after a 2-0 defeat at home to Sunderland made it seven matches without victory.",
+          "url": "https://www.espn.com/soccer/story/_/id/50885552/david-moyes-everton-premier-league-sack",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764347_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T18:45:23Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50885395/forest-clash-win-game",
+          "title": "Pochettino: Forest clash is a 'must-win game'",
+          "description": "Mauricio Pochettino admitted that Manchester United are in \"surviving\" mode and need any incoming signings to perform immediately ahead of Sunday's Premier League clash with Nottingham Forest.",
+          "url": "https://www.espn.com/video/clip/_/id/50885395/forest-clash-win-game",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Pochettino_Forest_clash_is_a_must_win_game/dm_261226_Pochettino_Forest_clash_is_a_must_win_game.jpg",
+          "publishedUtc": "2026-12-26T18:19:47Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401878731",
+          "title": "James Maddison on target again as Spurs get crucial win against Bournemouth",
+          "description": "James Maddison's fifth goal of the season helped Tottenham Hotspur return to winning ways with a 1-0 victory at home to Bournemouth.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401878731",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764327_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T17:27:46Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401879197",
+          "title": "Everton's woes continue after 2-0 home defeat to Sunderland",
+          "description": "Goals from Nilson Angulo and Noah Sadiki plunged Everton further into trouble with manager David Moyes under increasing pressure as Sunderland ended a run of one win in six Premier League matches with a 2-0 victory at Hill Dickinson Stadium.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401879197",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764342_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T17:24:31Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401879196",
+          "title": "Ipswich secure first clean sheet in goalless draw with Brentford\n\n\n",
+          "description": "Managerless Ipswich grabbed a precious point in their bid for Premier League survival following a creditable and hard-fought 0-0 draw against European-chasing Brentford at Portman Road.\n\n",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401879196",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764341_594x334_16-9.jpg",
+          "publishedUtc": "2026-12-26T17:27:09Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "http://www.espn.com/soccer/report/_/gameId/401878734",
           "title": "Fulham's worries deepen after home thrashing to Brighton",
           "description": "Drenched Boxing Day conditions at Craven Cottage proved all-too symbolic as Fulham find themselves slipping into the relegation battle.",
           "url": "http://www.espn.com/soccer/report/_/gameId/401878734",
           "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764337_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-26T16:59:20Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
-          "title": "Premier League live updates: James Maddison powers Spurs past Bournemouth",
-          "description": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
-          "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764316_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T16:53:44Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7067,16 +7241,6 @@
           "transfer": false
         },
         {
-          "id": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-          "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
-          "description": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-          "imageUrl": "https://a.espncdn.com/photo/2026/0826/r1707044_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T14:16:42Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
           "id": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
           "title": "Alysson misses Aston Villa's clash against Leeds due to 'personal issue'",
           "description": "Rising star Alysson wasn't available for Aston Villa's game against Leeds on Saturday because of a \"personal issue,\" head coach Unai Emery said.",
@@ -7095,166 +7259,6 @@
           "publishedUtc": "2026-12-26T12:54:52Z",
           "source": "ESPN",
           "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-          "title": "Which Premier League players are banned for Boxing Day?",
-          "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-          "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-          "imageUrl": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T12:12:29Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
-          "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
-          "description": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
-          "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1222/r1763208_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T11:57:27Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
-          "title": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
-          "description": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
-          "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1031/r1738998_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-25T22:44:37Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
-          "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-          "description": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1210/r1758110_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-25T20:20:52Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
-          "title": "ESPN FC's favorite home, away and third kits from Premier League clubs",
-          "description": "We voted on our favorite home, away and third kits from the biggest Premier League clubs to come up with ESPN's favorite shirts.",
-          "url": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_01_16x9.jpg",
-          "publishedUtc": "2026-12-25T08:26:15Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
-          "title": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
-          "description": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
-          "url": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1208/r1757498_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T21:30:26Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
-          "title": "Transfer rumors, news: Arsenal eye move for Brentford's Kevin Schade",
-          "description": "Arsenal are among the clubs reportedly looking to sign Brentford winger Kevin Schade. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1764003_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T21:25:47Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
-          "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
-          "description": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
-          "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T18:06:09Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-          "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
-          "description": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
-          "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T19:59:11Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
-          "title": "Chelsea goalkeeper Mike Penders re-signs until 2033",
-          "description": "Chelsea goalkeeper Mike Penders has extended his contract until 2033.",
-          "url": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763892_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T12:05:42Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
-          "title": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
-          "description": "Richarlison has completed his transfer to Trabzonspor from Tottenham, the Premier League club have announced.",
-          "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763895_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T16:24:06Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50872472/no-credible-player-join-man-city",
-          "title": "Ogden: No credible player will join Man City",
-          "description": "Mark Ogden believes Manchester City will struggle to attract top players in January with the Premier League charges hanging over the club.",
-          "url": "https://www.espn.com/video/clip/_/id/50872472/no-credible-player-join-man-city",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/dm_261224_COM_SOC_ANALYSIS_Ogden_No_credible_player_will_join_Man_City_2026_12_24/dm_261224_COM_SOC_ANALYSIS_Ogden_No_credible_player_will_join_Man_City_2026_12_24.jpg",
-          "publishedUtc": "2026-12-24T11:52:59Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
-          "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
-          "description": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
-          "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1011/r1729104_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T09:12:47Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window",
-          "title": "The Premier League's transfer bubble is about to pop, and the fallout could be ugly",
-          "description": "Soccer's transfer window has been fueled by player trading and fee inflation for years as teams use it to offset their spending. But now that bubble looks set to pop, and it won't be pretty when it does.",
-          "url": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763887_2_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T10:05:05Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-          "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-          "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
-          "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T08:57:04Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50871890/crystal-palace-jean-philippe-mateta-thomas-frank",
-          "title": "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank",
-          "description": "Crystal Palace manager Thomas Frank confirmed that Jean-Philippe Mateta will be sidelined for \"some weeks\" with a hamstring injury he picked up in the draw against Sunderland.",
-          "url": "https://www.espn.com/soccer/story/_/id/50871890/crystal-palace-jean-philippe-mateta-thomas-frank",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763876_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T08:47:01Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -8002,32 +8006,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T18:43:43.465Z",
+      "updatedUtc": "2026-12-26T23:30:06.463Z",
       "matches": [
-        {
-          "id": "401882798",
-          "utc": "2026-11-21T20:00Z",
-          "phase": "2026 27 Laliga",
-          "home": {
-            "id": "86",
-            "name": "Real Madrid",
-            "abbreviation": "RMA",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-          },
-          "away": {
-            "id": "85",
-            "name": "Celta Vigo",
-            "abbreviation": "CEL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
-          },
-          "venue": "Santiago Bernabéu, Madrid",
-          "status": "finished",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "note": "FT"
-        },
         {
           "id": "401882804",
           "utc": "2026-11-22T13:00Z",
@@ -9531,11 +9511,11 @@
       "news": [
         {
           "id": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-          "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
-          "description": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
+          "title": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
+          "description": "The biggest clubs in England, Spain and Germany are monitoring Arsenal defender Ben White. Transfer Talk has the latest.",
           "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-          "imageUrl": "https://a.espncdn.com/photo/2026/0826/r1707044_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T14:16:42Z",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1106/r1741947_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T20:28:52Z",
           "source": "ESPN",
           "transfer": true
         },
@@ -10512,32 +10492,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T18:43:43.338Z",
+      "updatedUtc": "2026-12-26T23:30:06.664Z",
       "matches": [
-        {
-          "id": "401875067",
-          "utc": "2026-11-21T19:45Z",
-          "phase": "2026 27 Italian Serie A",
-          "home": {
-            "id": "114",
-            "name": "Napoli",
-            "abbreviation": "NAP",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
-          },
-          "away": {
-            "id": "239",
-            "name": "Torino",
-            "abbreviation": "TOR",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
-          },
-          "venue": "Stadio Diego Armando Maradona, Napoli",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "note": "FT"
-        },
         {
           "id": "401875008",
           "utc": "2026-11-22T11:30Z",
@@ -12979,7 +12935,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T18:43:43.324Z",
+      "updatedUtc": "2026-12-26T23:30:06.803Z",
       "matches": [
         {
           "id": "401884733",
@@ -15192,104 +15148,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T18:43:43.265Z",
+      "updatedUtc": "2026-12-26T23:30:06.572Z",
       "matches": [
-        {
-          "id": "401876399",
-          "utc": "2026-11-21T19:45Z",
-          "phase": "2026 27 Ligue 1",
-          "home": {
-            "id": "174",
-            "name": "Monaco",
-            "abbreviation": "MON",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
-          },
-          "away": {
-            "id": "172",
-            "name": "Auxerre",
-            "abbreviation": "AUX",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png"
-          },
-          "venue": "Stade Louis II, Monaco",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401876403",
-          "utc": "2026-11-21T19:45Z",
-          "phase": "2026 27 Ligue 1",
-          "home": {
-            "id": "175",
-            "name": "Lens",
-            "abbreviation": "RCL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
-          },
-          "away": {
-            "id": "179",
-            "name": "Toulouse",
-            "abbreviation": "TOU",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
-          },
-          "venue": "Stade Bollaert-Delelis, Lens",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401876402",
-          "utc": "2026-11-21T19:45Z",
-          "phase": "2026 27 Ligue 1",
-          "home": {
-            "id": "166",
-            "name": "Lille",
-            "abbreviation": "LILL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png"
-          },
-          "away": {
-            "id": "167",
-            "name": "Lyon",
-            "abbreviation": "LYON",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
-          },
-          "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille",
-          "status": "finished",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401876396",
-          "utc": "2026-11-21T19:45Z",
-          "phase": "2026 27 Ligue 1",
-          "home": {
-            "id": "180",
-            "name": "Strasbourg",
-            "abbreviation": "STR",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png"
-          },
-          "away": {
-            "id": "6997",
-            "name": "Brest",
-            "abbreviation": "BRE",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png"
-          },
-          "venue": "Stade de la Meinau, Strasbourg",
-          "status": "finished",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "note": "FT"
-        },
         {
           "id": "401876397",
           "utc": "2026-11-22T14:00Z",
@@ -17301,7 +17161,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-26T18:43:43.226Z",
+      "updatedUtc": "2026-12-26T23:30:06.601Z",
       "matches": [
         {
           "id": "401861118",
@@ -21202,80 +21062,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T18:43:43.417Z",
+      "updatedUtc": "2026-12-26T23:30:06.632Z",
       "matches": [
-        {
-          "id": "401933733",
-          "utc": "2026-11-21T19:00Z",
-          "phase": "Eastern Conference Playoffs   Round One",
-          "home": {
-            "id": "189",
-            "name": "New England",
-            "abbreviation": "NE",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png"
-          },
-          "away": {
-            "id": "10739",
-            "name": "Philadelphia",
-            "abbreviation": "PHI",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10739.png"
-          },
-          "venue": "Gillette Stadium, Foxborough, Massachusetts",
-          "status": "finished",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401933732",
-          "utc": "2026-11-21T21:00Z",
-          "phase": "Western Conference Playoffs   Round One",
-          "home": {
-            "id": "185",
-            "name": "Dallas",
-            "abbreviation": "DAL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/185.png"
-          },
-          "away": {
-            "id": "9723",
-            "name": "Portland",
-            "abbreviation": "POR",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9723.png"
-          },
-          "venue": "Toyota Stadium, Toyota Stadium",
-          "status": "finished",
-          "score": {
-            "home": 3,
-            "away": 0
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401933739",
-          "utc": "2026-11-21T23:00Z",
-          "phase": "Eastern Conference Playoffs   Round One",
-          "home": {
-            "id": "20232",
-            "name": "Miami",
-            "abbreviation": "MIA",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20232.png"
-          },
-          "away": {
-            "id": "183",
-            "name": "Columbus",
-            "abbreviation": "CLB",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/183.png"
-          },
-          "venue": "Nu Stadium, Miami, Florida",
-          "status": "finished",
-          "score": {
-            "home": 0,
-            "away": 3
-          },
-          "note": "FT"
-        },
         {
           "id": "401933731",
           "utc": "2026-11-22T21:00Z",
@@ -23355,7 +23143,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-26T18:43:43.177Z",
+      "updatedUtc": "2026-12-26T23:30:06.580Z",
       "matches": [
         {
           "id": "760415",
