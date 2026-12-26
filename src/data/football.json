@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-26T05:30:54.736Z",
+  "updatedUtc": "2026-12-26T12:47:16.626Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T05:30:54.224Z",
+      "updatedUtc": "2026-12-26T12:47:14.199Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T05:30:54.304Z",
+      "updatedUtc": "2026-12-26T12:47:13.901Z",
       "matches": [
         {
           "id": "401915506",
@@ -4969,32 +4969,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T05:30:54.604Z",
+      "updatedUtc": "2026-12-26T12:47:14.610Z",
       "matches": [
-        {
-          "id": "401879233",
-          "utc": "2026-11-21T12:30Z",
-          "phase": "2026 27 English Premier League",
-          "home": {
-            "id": "382",
-            "name": "Man City",
-            "abbreviation": "MNC",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
-          },
-          "away": {
-            "id": "370",
-            "name": "Fulham",
-            "abbreviation": "FUL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
-          },
-          "venue": "Etihad Stadium, Manchester",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "note": "FT"
-        },
         {
           "id": "401879238",
           "utc": "2026-11-21T15:00Z",
@@ -6428,8 +6404,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
           },
           "venue": "Villa Park, Birmingham",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "live",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "note": "16'"
         },
         {
           "id": "401879197",
@@ -7161,6 +7141,36 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+          "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+          "description": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0826/r1707044_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T09:14:27Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
+          "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
+          "description": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
+          "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1222/r1763208_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T09:11:52Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+          "title": "Premier League live updates: Spurs host Bournemouth for Boxing Day bash",
+          "description": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
+          "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1019/r1733102_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T08:36:53Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
           "title": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
           "description": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
@@ -7367,36 +7377,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
           "publishedUtc": "2026-12-23T16:59:06Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action",
-          "title": "Arteta won't rush Bukayo Saka back into Arsenal action",
-          "description": "Mikel Arteta gives an injury update on Bukayo Saka as the England winger nears a return to action.",
-          "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action.jpg",
-          "publishedUtc": "2026-12-23T16:36:54Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record",
-          "title": "Iraola wary of Hull's unbeaten home record",
-          "description": "Andoni Iraola talks up Hull City's flying start as Liverpool look to become the first away team to win at the MKM Stadium this season.",
-          "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2/dm_261223_Iraola_wary_of_Hulls_unbeaten_home_record_2.jpg",
-          "publishedUtc": "2026-12-23T16:33:12Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50867198/xabi-alsono-mick-mccarthy-meme-chelsea-can",
-          "title": "Xabi Alonso channels Mick McCarthy as he warns Chelsea position could get worse",
-          "description": "Xabi Alonso channelled Mick McCarthy in his assessment that Chelsea's league position of 10th could yet get worse in the second half of the Premier League season.",
-          "url": "https://www.espn.com/soccer/story/_/id/50867198/xabi-alsono-mick-mccarthy-meme-chelsea-can",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1223/r1763621_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-23T16:59:40Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -8146,7 +8126,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T05:30:54.665Z",
+      "updatedUtc": "2026-12-26T12:47:14.078Z",
       "matches": [
         {
           "id": "401882806",
@@ -9746,6 +9726,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+          "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+          "description": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+          "imageUrl": "https://a.espncdn.com/photo/2026/0826/r1707044_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T09:14:27Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
           "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
           "description": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
@@ -9974,16 +9964,6 @@
           "publishedUtc": "2026-12-19T19:36:44Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50828381/mourinho-rules-endrick-exit-saying-door-closed",
-          "title": "Mourinho rules out Endrick exit saying 'the door is closed'",
-          "description": "Jose Mourinho has insisted that forward Endrick won't be leaving the club when the transfer window opens in the new year.",
-          "url": "https://www.espn.com/video/clip/_/id/50828381/mourinho-rules-endrick-exit-saying-door-closed",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/dm_261219_Mourinho_rules_out_Endrick_exit_saying_the_door_is_closed/dm_261219_Mourinho_rules_out_Endrick_exit_saying_the_door_is_closed.jpg",
-          "publishedUtc": "2026-12-19T18:05:15Z",
-          "source": "ESPN",
-          "transfer": true
         }
       ],
       "leaders": {
@@ -10728,7 +10708,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T05:30:54.611Z",
+      "updatedUtc": "2026-12-26T12:47:14.054Z",
       "matches": [
         {
           "id": "401875056",
@@ -13267,7 +13247,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T05:30:54.509Z",
+      "updatedUtc": "2026-12-26T12:47:16.626Z",
       "matches": [
         {
           "id": "401884732",
@@ -15624,7 +15604,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T05:30:54.477Z",
+      "updatedUtc": "2026-12-26T12:47:14.669Z",
       "matches": [
         {
           "id": "401876398",
@@ -17757,7 +17737,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-26T05:30:54.414Z",
+      "updatedUtc": "2026-12-26T12:47:14.039Z",
       "matches": [
         {
           "id": "401861118",
@@ -21658,7 +21638,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T05:30:54.735Z",
+      "updatedUtc": "2026-12-26T12:47:14.176Z",
       "matches": [
         {
           "id": "401933733",
@@ -23811,7 +23791,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-26T05:30:54.427Z",
+      "updatedUtc": "2026-12-26T12:47:14.192Z",
       "matches": [
         {
           "id": "760415",
@@ -27190,6 +27170,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+          "title": "How USMNT's Jack McGlynn bounced back after 'worst day of my life' World Cup snub",
+          "description": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
+          "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1218/r1761573_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T11:57:09Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
           "title": "Roberto Martínez is a risky USMNT coach hire for these three reasons",
           "description": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
@@ -27396,16 +27386,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/47978642/lionel-messi-2026-tracker-inter-miami-argentina-games-goals-assists-stats",
           "imageUrl": "https://a.espncdn.com/photo/2026/1011/r1729118_1296x729_16-9.jpg",
           "publishedUtc": "2026-11-28T04:17:12Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50610076/ronaldo-harry-kane-ballon-dor-stick-football-disney+",
-          "title": "Ronaldo on Harry Kane's 'deserved' Ballon d'Or: 'The No. 9 is back'",
-          "description": "Ronaldo has said that Harry Kane's Ballon d'Or was \"well deserved\" and that he was delighted to see a fellow No. 9 win the award.",
-          "url": "https://www.espn.com/soccer/story/_/id/50610076/ronaldo-harry-kane-ballon-dor-stick-football-disney+",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1127/r1751972_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-27T10:57:21Z",
           "source": "ESPN",
           "transfer": false
         }
