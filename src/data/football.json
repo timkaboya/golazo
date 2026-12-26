@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-26T12:47:16.626Z",
+  "updatedUtc": "2026-12-26T18:43:43.465Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T12:47:14.199Z",
+      "updatedUtc": "2026-12-26T18:43:43.207Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T12:47:13.901Z",
+      "updatedUtc": "2026-12-26T18:43:43.358Z",
       "matches": [
         {
           "id": "401915506",
@@ -4969,152 +4969,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T12:47:14.610Z",
+      "updatedUtc": "2026-12-26T18:43:43.145Z",
       "matches": [
-        {
-          "id": "401879238",
-          "utc": "2026-11-21T15:00Z",
-          "phase": "2026 27 English Premier League",
-          "home": {
-            "id": "349",
-            "name": "Bournemouth",
-            "abbreviation": "BOU",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
-          },
-          "away": {
-            "id": "393",
-            "name": "Nottm Forest",
-            "abbreviation": "NFO",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
-          },
-          "venue": "Vitality Stadium, Bournemouth",
-          "status": "finished",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401878756",
-          "utc": "2026-11-21T15:00Z",
-          "phase": "2026 27 English Premier League",
-          "home": {
-            "id": "362",
-            "name": "Aston Villa",
-            "abbreviation": "AVL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-          },
-          "away": {
-            "id": "366",
-            "name": "Sunderland",
-            "abbreviation": "SUN",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
-          },
-          "venue": "Villa Park, Birmingham",
-          "status": "finished",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401879236",
-          "utc": "2026-11-21T15:00Z",
-          "phase": "2026 27 English Premier League",
-          "home": {
-            "id": "363",
-            "name": "Chelsea",
-            "abbreviation": "CHE",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
-          },
-          "away": {
-            "id": "357",
-            "name": "Leeds",
-            "abbreviation": "LEE",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
-          },
-          "venue": "Stamford Bridge, London",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 4
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401879235",
-          "utc": "2026-11-21T15:00Z",
-          "phase": "2026 27 English Premier League",
-          "home": {
-            "id": "388",
-            "name": "Coventry",
-            "abbreviation": "COV",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
-          },
-          "away": {
-            "id": "384",
-            "name": "C Palace",
-            "abbreviation": "CRY",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
-          },
-          "venue": "Coventry Building Society Arena, Coventry",
-          "status": "finished",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401878754",
-          "utc": "2026-11-21T15:00Z",
-          "phase": "2026 27 English Premier League",
-          "home": {
-            "id": "367",
-            "name": "Spurs",
-            "abbreviation": "TOT",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
-          },
-          "away": {
-            "id": "373",
-            "name": "Ipswich",
-            "abbreviation": "IPS",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
-          },
-          "venue": "Tottenham Hotspur Stadium, London",
-          "status": "finished",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401879232",
-          "utc": "2026-11-21T17:30Z",
-          "phase": "2026 27 English Premier League",
-          "home": {
-            "id": "361",
-            "name": "Newcastle",
-            "abbreviation": "NEW",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
-          },
-          "away": {
-            "id": "359",
-            "name": "Arsenal",
-            "abbreviation": "ARS",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
-          },
-          "venue": "St. James' Park, Newcastle-upon-Tyne",
-          "status": "finished",
-          "score": {
-            "home": 2,
-            "away": 2
-          },
-          "note": "FT"
-        },
         {
           "id": "401879234",
           "utc": "2026-11-22T14:00Z",
@@ -6404,12 +6260,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
           },
           "venue": "Villa Park, Birmingham",
-          "status": "live",
+          "status": "finished",
           "score": {
-            "home": 1,
+            "home": 2,
             "away": 0
           },
-          "note": "16'"
+          "note": "FT"
         },
         {
           "id": "401879197",
@@ -6428,8 +6284,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
           },
           "venue": "Hill Dickinson Stadium, Liverpool",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "finished",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "note": "FT"
         },
         {
           "id": "401878734",
@@ -6448,8 +6308,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
           },
           "venue": "Craven Cottage, London",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "finished",
+          "score": {
+            "home": 0,
+            "away": 4
+          },
+          "note": "FT"
         },
         {
           "id": "401879196",
@@ -6468,8 +6332,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
           },
           "venue": "Portman Road, Ipswich",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "finished",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "note": "FT"
         },
         {
           "id": "401878731",
@@ -6488,8 +6356,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
           },
           "venue": "Tottenham Hotspur Stadium, London",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "finished",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "note": "FT"
         },
         {
           "id": "401878733",
@@ -6508,8 +6380,12 @@
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
           },
           "venue": "The MKM Stadium, Hull",
-          "status": "upcoming",
-          "note": "Scheduled"
+          "status": "live",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "note": "56'"
         },
         {
           "id": "401878732",
@@ -6815,12 +6691,29 @@
             },
             {
               "team": {
+                "id": "331",
+                "name": "Brighton",
+                "abbreviation": "BHA",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+              },
+              "rank": 2,
+              "played": 17,
+              "won": 10,
+              "drawn": 3,
+              "lost": 4,
+              "gf": 36,
+              "ga": 11,
+              "gd": 25,
+              "points": 33
+            },
+            {
+              "team": {
                 "id": "382",
                 "name": "Man City",
                 "abbreviation": "MNC",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
               },
-              "rank": 2,
+              "rank": 3,
               "played": 16,
               "won": 9,
               "drawn": 4,
@@ -6829,23 +6722,6 @@
               "ga": 21,
               "gd": 11,
               "points": 31
-            },
-            {
-              "team": {
-                "id": "331",
-                "name": "Brighton",
-                "abbreviation": "BHA",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
-              },
-              "rank": 3,
-              "played": 16,
-              "won": 9,
-              "drawn": 3,
-              "lost": 4,
-              "gf": 32,
-              "ga": 11,
-              "gd": 21,
-              "points": 30
             },
             {
               "team": {
@@ -6866,19 +6742,36 @@
             },
             {
               "team": {
+                "id": "362",
+                "name": "Aston Villa",
+                "abbreviation": "AVL",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+              },
+              "rank": 5,
+              "played": 17,
+              "won": 7,
+              "drawn": 7,
+              "lost": 3,
+              "gf": 31,
+              "ga": 23,
+              "gd": 8,
+              "points": 28
+            },
+            {
+              "team": {
                 "id": "357",
                 "name": "Leeds",
                 "abbreviation": "LEE",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
               },
-              "rank": 5,
-              "played": 16,
+              "rank": 6,
+              "played": 17,
               "won": 7,
               "drawn": 6,
-              "lost": 3,
+              "lost": 4,
               "gf": 22,
-              "ga": 12,
-              "gd": 10,
+              "ga": 14,
+              "gd": 8,
               "points": 27
             },
             {
@@ -6888,32 +6781,15 @@
                 "abbreviation": "BRE",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
               },
-              "rank": 6,
-              "played": 16,
+              "rank": 7,
+              "played": 17,
               "won": 6,
-              "drawn": 7,
+              "drawn": 8,
               "lost": 3,
               "gf": 29,
               "ga": 17,
               "gd": 12,
-              "points": 25
-            },
-            {
-              "team": {
-                "id": "362",
-                "name": "Aston Villa",
-                "abbreviation": "AVL",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-              },
-              "rank": 7,
-              "played": 16,
-              "won": 6,
-              "drawn": 7,
-              "lost": 3,
-              "gf": 29,
-              "ga": 23,
-              "gd": 6,
-              "points": 25
+              "points": 26
             },
             {
               "team": {
@@ -6968,37 +6844,37 @@
             },
             {
               "team": {
-                "id": "349",
-                "name": "Bournemouth",
-                "abbreviation": "BOU",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
-              },
-              "rank": 11,
-              "played": 16,
-              "won": 6,
-              "drawn": 5,
-              "lost": 5,
-              "gf": 22,
-              "ga": 22,
-              "gd": 0,
-              "points": 23
-            },
-            {
-              "team": {
                 "id": "367",
                 "name": "Spurs",
                 "abbreviation": "TOT",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
               },
-              "rank": 12,
-              "played": 16,
-              "won": 5,
+              "rank": 11,
+              "played": 17,
+              "won": 6,
               "drawn": 5,
               "lost": 6,
-              "gf": 17,
+              "gf": 18,
               "ga": 17,
-              "gd": 0,
-              "points": 20
+              "gd": 1,
+              "points": 23
+            },
+            {
+              "team": {
+                "id": "349",
+                "name": "Bournemouth",
+                "abbreviation": "BOU",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+              },
+              "rank": 12,
+              "played": 17,
+              "won": 6,
+              "drawn": 5,
+              "lost": 6,
+              "gf": 22,
+              "ga": 23,
+              "gd": -1,
+              "points": 23
             },
             {
               "team": {
@@ -7025,14 +6901,31 @@
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
               },
               "rank": 14,
-              "played": 16,
+              "played": 17,
               "won": 4,
               "drawn": 6,
-              "lost": 6,
+              "lost": 7,
               "gf": 18,
-              "ga": 23,
-              "gd": -5,
+              "ga": 25,
+              "gd": -7,
               "points": 18
+            },
+            {
+              "team": {
+                "id": "366",
+                "name": "Sunderland",
+                "abbreviation": "SUN",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+              },
+              "rank": 15,
+              "played": 17,
+              "won": 4,
+              "drawn": 5,
+              "lost": 8,
+              "gf": 16,
+              "ga": 25,
+              "gd": -9,
+              "points": 17
             },
             {
               "team": {
@@ -7041,7 +6934,7 @@
                 "abbreviation": "COV",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
               },
-              "rank": 15,
+              "rank": 16,
               "played": 16,
               "won": 5,
               "drawn": 1,
@@ -7053,36 +6946,36 @@
             },
             {
               "team": {
-                "id": "366",
-                "name": "Sunderland",
-                "abbreviation": "SUN",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
-              },
-              "rank": 16,
-              "played": 16,
-              "won": 3,
-              "drawn": 5,
-              "lost": 8,
-              "gf": 14,
-              "ga": 25,
-              "gd": -11,
-              "points": 14
-            },
-            {
-              "team": {
                 "id": "370",
                 "name": "Fulham",
                 "abbreviation": "FUL",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
               },
               "rank": 17,
-              "played": 16,
+              "played": 17,
               "won": 2,
               "drawn": 7,
-              "lost": 7,
+              "lost": 8,
               "gf": 15,
-              "ga": 23,
-              "gd": -8,
+              "ga": 27,
+              "gd": -12,
+              "points": 13
+            },
+            {
+              "team": {
+                "id": "373",
+                "name": "Ipswich",
+                "abbreviation": "IPS",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
+              },
+              "rank": 18,
+              "played": 17,
+              "won": 3,
+              "drawn": 4,
+              "lost": 10,
+              "gf": 18,
+              "ga": 35,
+              "gd": -17,
               "points": 13
             },
             {
@@ -7092,7 +6985,7 @@
                 "abbreviation": "CRY",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
               },
-              "rank": 18,
+              "rank": 19,
               "played": 16,
               "won": 3,
               "drawn": 3,
@@ -7100,23 +6993,6 @@
               "gf": 22,
               "ga": 38,
               "gd": -16,
-              "points": 12
-            },
-            {
-              "team": {
-                "id": "373",
-                "name": "Ipswich",
-                "abbreviation": "IPS",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
-              },
-              "rank": 19,
-              "played": 16,
-              "won": 3,
-              "drawn": 3,
-              "lost": 10,
-              "gf": 18,
-              "ga": 35,
-              "gd": -17,
               "points": 12
             },
             {
@@ -7141,14 +7017,94 @@
       ],
       "news": [
         {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401878734",
+          "title": "Fulham's worries deepen after home thrashing to Brighton",
+          "description": "Drenched Boxing Day conditions at Craven Cottage proved all-too symbolic as Fulham find themselves slipping into the relegation battle.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401878734",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764337_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T16:59:20Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+          "title": "Premier League live updates: James Maddison powers Spurs past Bournemouth",
+          "description": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
+          "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764316_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T16:53:44Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
+          "title": "Ellery Balcombe gets Premier League debut for Brentford, 19 years after joining club",
+          "description": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut at managerless Ipswich -- 19 years after joining the club.",
+          "url": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764339_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T16:39:28Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings",
+          "title": "Mauricio Pochettino: Any Man United arrivals in January must 'perform' right away",
+          "description": "Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact.",
+          "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764306_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T14:52:29Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "http://www.espn.com/soccer/report/_/gameId/401878737",
+          "title": "Aston Villa beat Leeds as Ilia Gruev own goal extends unbeaten run to 13 games",
+          "description": "Ilia Gruev's calamitous own goal helped Aston Villa beat Leeds 2-0 to extend their unbeaten Premier League run to 13 games.",
+          "url": "http://www.espn.com/soccer/report/_/gameId/401878737",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764304_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T14:41:03Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
           "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
           "description": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
           "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
           "imageUrl": "https://a.espncdn.com/photo/2026/0826/r1707044_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T09:14:27Z",
+          "publishedUtc": "2026-12-26T14:16:42Z",
           "source": "ESPN",
           "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
+          "title": "Alysson misses Aston Villa's clash against Leeds due to 'personal issue'",
+          "description": "Rising star Alysson wasn't available for Aston Villa's game against Leeds on Saturday because of a \"personal issue,\" head coach Unai Emery said.",
+          "url": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764291_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T13:22:39Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors",
+          "title": "Premier League to end sponsorship deals with unlicensed betting firms",
+          "description": "Premier League clubs will need to axe their sponsorship deals with unlicensed betting firms when the next season starts, Culture Secretary Lisa Nandy has said.",
+          "url": "https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764285_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T12:54:52Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+          "title": "Which Premier League players are banned for Boxing Day?",
+          "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+          "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+          "imageUrl": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T12:12:29Z",
+          "source": "ESPN",
+          "transfer": false
         },
         {
           "id": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
@@ -7156,19 +7112,9 @@
           "description": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
           "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
           "imageUrl": "https://a.espncdn.com/photo/2026/1222/r1763208_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T09:11:52Z",
+          "publishedUtc": "2026-12-26T11:57:27Z",
           "source": "ESPN",
           "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
-          "title": "Premier League live updates: Spurs host Bournemouth for Boxing Day bash",
-          "description": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
-          "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1019/r1733102_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T08:36:53Z",
-          "source": "ESPN",
-          "transfer": false
         },
         {
           "id": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
@@ -7197,16 +7143,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
           "imageUrl": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_01_16x9.jpg",
           "publishedUtc": "2026-12-25T08:26:15Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-          "title": "Which Premier League players are banned for Boxing Day?",
-          "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-          "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-          "imageUrl": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-25T07:51:27Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7317,66 +7253,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50871890/crystal-palace-jean-philippe-mateta-thomas-frank",
           "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763876_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-24T08:47:01Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett",
-          "title": "Roberto De Zerbi explains Luca Williams-Barnett role as Tottenham prepare to rotate",
-          "description": "Tottenham boss Roberto De Zerbi will rotate during a busy festive period, but will not use highly-rated attacker Luca Williams-Barnett as an alternative to James Maddison.",
-          "url": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1224/r1763874_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T08:28:06Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50871748/morgan-rogers-jude-bellingham-chelsea",
-          "title": "Morgan Rogers follows Jude Bellingham by receiving Freedom of Dudley",
-          "description": "Morgan Rogers will follow in the footsteps of England teammate Jude Bellingham by receiving the freedom of his home borough.",
-          "url": "https://www.espn.com/soccer/story/_/id/50871748/morgan-rogers-jude-bellingham-chelsea",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1112/r1745051_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T07:56:11Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united",
-          "title": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'",
-          "description": "Sam Allardyce has responded to Jamie Carragher's claim that Manchester United would never hire him.",
-          "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united",
-          "imageUrl": "https://a.espncdn.com/photo/2023/0503/r1168035_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-24T07:36:16Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd",
-          "title": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
-          "description": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
-          "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd/dm_261223_Ogden_Lewandowski_would_be_a_transformative_signing_for_Man_Utd.jpg",
-          "publishedUtc": "2026-12-23T22:21:03Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-          "title": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
-          "description": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
-          "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-23T21:46:14Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line",
-          "title": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
-          "description": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
-          "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line/dm_261223_Reporters_teach_Alonso_about_Mick_McCarthys_iconic_it_can_line.jpg",
-          "publishedUtc": "2026-12-23T16:59:06Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -8126,80 +8002,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T12:47:14.078Z",
+      "updatedUtc": "2026-12-26T18:43:43.465Z",
       "matches": [
-        {
-          "id": "401882806",
-          "utc": "2026-11-21T13:00Z",
-          "phase": "2026 27 Laliga",
-          "home": {
-            "id": "96",
-            "name": "Alavés",
-            "abbreviation": "ALA",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
-          },
-          "away": {
-            "id": "90",
-            "name": "Deportivo",
-            "abbreviation": "DEP",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
-          },
-          "venue": "Mendizorrotza, Vitoria-Gasteiz",
-          "status": "finished",
-          "score": {
-            "home": 3,
-            "away": 1
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401882799",
-          "utc": "2026-11-21T15:15Z",
-          "phase": "2026 27 Laliga",
-          "home": {
-            "id": "101",
-            "name": "Rayo",
-            "abbreviation": "RAY",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
-          },
-          "away": {
-            "id": "94",
-            "name": "Valencia",
-            "abbreviation": "VAL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
-          },
-          "venue": "Estadio de Vallecas, Madrid",
-          "status": "finished",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401882797",
-          "utc": "2026-11-21T17:30Z",
-          "phase": "2026 27 Laliga",
-          "home": {
-            "id": "243",
-            "name": "Sevilla",
-            "abbreviation": "SEV",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
-          },
-          "away": {
-            "id": "244",
-            "name": "Betis",
-            "abbreviation": "BET",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
-          },
-          "venue": "Ramón Sánchez Pizjuán Stadium, Sevilla",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "note": "FT"
-        },
         {
           "id": "401882798",
           "utc": "2026-11-21T20:00Z",
@@ -9731,7 +9535,7 @@
           "description": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
           "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
           "imageUrl": "https://a.espncdn.com/photo/2026/0826/r1707044_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T09:14:27Z",
+          "publishedUtc": "2026-12-26T14:16:42Z",
           "source": "ESPN",
           "transfer": true
         },
@@ -10708,80 +10512,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T12:47:14.054Z",
+      "updatedUtc": "2026-12-26T18:43:43.338Z",
       "matches": [
-        {
-          "id": "401875056",
-          "utc": "2026-11-21T14:00Z",
-          "phase": "2026 27 Italian Serie A",
-          "home": {
-            "id": "2572",
-            "name": "Como",
-            "abbreviation": "COMO",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
-          },
-          "away": {
-            "id": "2925",
-            "name": "Cagliari",
-            "abbreviation": "CAG",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
-          },
-          "venue": "Giuseppe Sinigaglia, Como",
-          "status": "finished",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401874981",
-          "utc": "2026-11-21T14:00Z",
-          "phase": "2026 27 Italian Serie A",
-          "home": {
-            "id": "112",
-            "name": "Lazio",
-            "abbreviation": "LAZ",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
-          },
-          "away": {
-            "id": "113",
-            "name": "Lecce",
-            "abbreviation": "LEC",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png"
-          },
-          "venue": "Olimpico, Roma",
-          "status": "finished",
-          "score": {
-            "home": 3,
-            "away": 0
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401874967",
-          "utc": "2026-11-21T17:00Z",
-          "phase": "2026 27 Italian Serie A",
-          "home": {
-            "id": "115",
-            "name": "Parma",
-            "abbreviation": "PAR",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png"
-          },
-          "away": {
-            "id": "104",
-            "name": "AS Roma",
-            "abbreviation": "ROMA",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
-          },
-          "venue": "Ennio Tardini, Parma",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 5
-          },
-          "note": "FT"
-        },
         {
           "id": "401875067",
           "utc": "2026-11-21T19:45Z",
@@ -13247,152 +12979,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T12:47:16.626Z",
+      "updatedUtc": "2026-12-26T18:43:43.324Z",
       "matches": [
-        {
-          "id": "401884732",
-          "utc": "2026-11-21T14:30Z",
-          "phase": "2026 27 German Bundesliga",
-          "home": {
-            "id": "598",
-            "name": "Union Berlin",
-            "abbreviation": "FCU",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png"
-          },
-          "away": {
-            "id": "11420",
-            "name": "RB Leipzig",
-            "abbreviation": "RBL",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
-          },
-          "venue": "Stadion An der Alten Försterei, Berlin",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 5
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401884735",
-          "utc": "2026-11-21T14:30Z",
-          "phase": "2026 27 German Bundesliga",
-          "home": {
-            "id": "131",
-            "name": "Leverkusen",
-            "abbreviation": "B04",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
-          },
-          "away": {
-            "id": "3307",
-            "name": "Paderborn",
-            "abbreviation": "SCP",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png"
-          },
-          "venue": "BayArena, Leverkusen",
-          "status": "finished",
-          "score": {
-            "home": 4,
-            "away": 0
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401884731",
-          "utc": "2026-11-21T14:30Z",
-          "phase": "2026 27 German Bundesliga",
-          "home": {
-            "id": "268",
-            "name": "Gladbach",
-            "abbreviation": "BMG",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png"
-          },
-          "away": {
-            "id": "124",
-            "name": "Dortmund",
-            "abbreviation": "DOR",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
-          },
-          "venue": "BORUSSIA-PARK, Mönchengladbach",
-          "status": "finished",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401884734",
-          "utc": "2026-11-21T14:30Z",
-          "phase": "2026 27 German Bundesliga",
-          "home": {
-            "id": "125",
-            "name": "Frankfurt",
-            "abbreviation": "SGE",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png"
-          },
-          "away": {
-            "id": "7911",
-            "name": "Hoffenheim",
-            "abbreviation": "TSG",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
-          },
-          "venue": "Deutsche Bank Park, Frankfurt",
-          "status": "finished",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401884728",
-          "utc": "2026-11-21T14:30Z",
-          "phase": "2026 27 German Bundesliga",
-          "home": {
-            "id": "10388",
-            "name": "Elversberg",
-            "abbreviation": "ELV",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png"
-          },
-          "away": {
-            "id": "126",
-            "name": "Freiburg",
-            "abbreviation": "SCF",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
-          },
-          "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg",
-          "status": "finished",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "note": "FT"
-        },
-        {
-          "id": "401884729",
-          "utc": "2026-11-21T17:30Z",
-          "phase": "2026 27 German Bundesliga",
-          "home": {
-            "id": "133",
-            "name": "Schalke",
-            "abbreviation": "S04",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
-          },
-          "away": {
-            "id": "134",
-            "name": "Stuttgart",
-            "abbreviation": "VFB",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png"
-          },
-          "venue": "Veltins Arena, Gelsenkirchen",
-          "status": "finished",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "note": "FT"
-        },
         {
           "id": "401884733",
           "utc": "2026-11-22T14:30Z",
@@ -15604,32 +15192,8 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T12:47:14.669Z",
+      "updatedUtc": "2026-12-26T18:43:43.265Z",
       "matches": [
-        {
-          "id": "401876398",
-          "utc": "2026-11-21T16:15Z",
-          "phase": "2026 27 Ligue 1",
-          "home": {
-            "id": "2502",
-            "name": "Nice",
-            "abbreviation": "NICE",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png"
-          },
-          "away": {
-            "id": "160",
-            "name": "PSG",
-            "abbreviation": "PSG",
-            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
-          },
-          "venue": "Allianz Riviera, Nice",
-          "status": "finished",
-          "score": {
-            "home": 2,
-            "away": 3
-          },
-          "note": "FT"
-        },
         {
           "id": "401876399",
           "utc": "2026-11-21T19:45Z",
@@ -17737,7 +17301,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-26T12:47:14.039Z",
+      "updatedUtc": "2026-12-26T18:43:43.226Z",
       "matches": [
         {
           "id": "401861118",
@@ -21638,7 +21202,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T12:47:14.176Z",
+      "updatedUtc": "2026-12-26T18:43:43.417Z",
       "matches": [
         {
           "id": "401933733",
@@ -23791,7 +23355,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-26T12:47:14.192Z",
+      "updatedUtc": "2026-12-26T18:43:43.177Z",
       "matches": [
         {
           "id": "760415",
