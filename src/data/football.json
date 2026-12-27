@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-26T23:30:06.803Z",
+  "updatedUtc": "2026-12-27T05:20:28.609Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T23:30:06.334Z",
+      "updatedUtc": "2026-12-27T05:20:28.305Z",
       "matches": [
         {
           "id": "401915380",
@@ -2490,7 +2490,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T23:30:06.570Z",
+      "updatedUtc": "2026-12-27T05:20:28.270Z",
       "matches": [
         {
           "id": "401915506",
@@ -4969,7 +4969,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T23:30:06.290Z",
+      "updatedUtc": "2026-12-27T05:20:28.469Z",
       "matches": [
         {
           "id": "401879234",
@@ -7021,6 +7021,56 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50887782/doku-saves-donnarumma-excellent-goal",
+          "title": "Doku saves Donnarumma with an excellent goal",
+          "description": "Another Gianluigi Donnarumma mistake draws Newcastle level before Jérémy Doku give Manchester City the win with a spectacular strike.",
+          "url": "https://www.espn.com/video/clip/_/id/50887782/doku-saves-donnarumma-excellent-goal",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Soccer_HIGHLIGHT_Doku_saves_Donnarumma_with_an_excellent_goal_20261227_AUS/dm_261226_Soccer_HIGHLIGHT_Doku_saves_Donnarumma_with_an_excellent_goal_20261227_AUS.jpg",
+          "publishedUtc": "2026-12-27T00:55:32Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
+          "title": "Ellery Balcombe keeps clean sheet on Premier League debut, 19 years after joining Brentford",
+          "description": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut 19 years after joining the club and kept an impressive clean sheet in a goalless draw with Ipswich on Saturday.",
+          "url": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764450_594x334_16-9.jpg",
+          "publishedUtc": "2026-12-26T23:53:07Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50887445/referee-whistle-was-blown-too-quickly-liverpool-fixture",
+          "title": "Hislop: The referee's whistle was blown too quickly in Liverpool fixture",
+          "description": "Shaka Hislop voices his concern over the refereeing in Hull's recent fixture vs. Liverpool, calling it 'poor officiating'.",
+          "url": "https://www.espn.com/video/clip/_/id/50887445/referee-whistle-was-blown-too-quickly-liverpool-fixture",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Hislop_The_referees_whistle_was_blown_too_quickly_in_Liverpool_fixture/dm_261226_Hislop_The_referees_whistle_was_blown_too_quickly_in_Liverpool_fixture.jpg",
+          "publishedUtc": "2026-12-26T23:59:42Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/video/clip/_/id/50887438/donnarumma-making-unbelievable-mistakes-man-city",
+          "title": "Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
+          "description": "Jan Åge Fjørtoft expresses his concerns over Gianluigi Donnarumma's major error against Newcastle in the Premier League.",
+          "url": "https://www.espn.com/video/clip/_/id/50887438/donnarumma-making-unbelievable-mistakes-man-city",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City.jpg",
+          "publishedUtc": "2026-12-26T23:59:46Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+          "title": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
+          "description": "Enzo Maresca has said he will consider dropping Gianluigi Donnarumma after the Manchester City goalkeeper made another error to gift Newcastle United an equaliser during City's 2-1 win on Tyneside.",
+          "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764443_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-26T23:40:42Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
           "title": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
           "description": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle.",
@@ -7037,16 +7087,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50886962/arsenal-mikel-arteta-crystal-palace",
           "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764446_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-26T22:52:04Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-          "title": "Gianluigi Donnarumma's Newcastle error sees Man City keeper take unwanted stat",
-          "description": "Gianluigi Donnarumma leads the Premier League for errors leading to a goal after his fourth of the season during Manchester City's 2-1 win at Newcastle United.",
-          "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764443_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T22:39:33Z",
           "source": "ESPN",
           "transfer": false
         },
@@ -7211,52 +7251,12 @@
           "transfer": false
         },
         {
-          "id": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
-          "title": "Ellery Balcombe gets Premier League debut for Brentford, 19 years after joining club",
-          "description": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut at managerless Ipswich -- 19 years after joining the club.",
-          "url": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764339_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T16:39:28Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
           "id": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings",
           "title": "Mauricio Pochettino: Any Man United arrivals in January must 'perform' right away",
           "description": "Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact.",
           "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings",
           "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764306_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-26T14:52:29Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "http://www.espn.com/soccer/report/_/gameId/401878737",
-          "title": "Aston Villa beat Leeds as Ilia Gruev own goal extends unbeaten run to 13 games",
-          "description": "Ilia Gruev's calamitous own goal helped Aston Villa beat Leeds 2-0 to extend their unbeaten Premier League run to 13 games.",
-          "url": "http://www.espn.com/soccer/report/_/gameId/401878737",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764304_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T14:41:03Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
-          "title": "Alysson misses Aston Villa's clash against Leeds due to 'personal issue'",
-          "description": "Rising star Alysson wasn't available for Aston Villa's game against Leeds on Saturday because of a \"personal issue,\" head coach Unai Emery said.",
-          "url": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764291_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T13:22:39Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors",
-          "title": "Premier League to end sponsorship deals with unlicensed betting firms",
-          "description": "Premier League clubs will need to axe their sponsorship deals with unlicensed betting firms when the next season starts, Culture Secretary Lisa Nandy has said.",
-          "url": "https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764285_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-26T12:54:52Z",
           "source": "ESPN",
           "transfer": true
         }
@@ -8006,7 +8006,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T23:30:06.463Z",
+      "updatedUtc": "2026-12-27T05:20:28.609Z",
       "matches": [
         {
           "id": "401882804",
@@ -9510,6 +9510,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50887469/a-risk-vinicius-junior-go-arsenal",
+          "title": "Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
+          "description": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
+          "url": "https://www.espn.com/video/clip/_/id/50887469/a-risk-vinicius-junior-go-arsenal",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal.jpg",
+          "publishedUtc": "2026-12-26T23:59:37Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
           "title": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
           "description": "The biggest clubs in England, Spain and Germany are monitoring Arsenal defender Ben White. Transfer Talk has the latest.",
@@ -9736,16 +9746,6 @@
           "url": "http://www.espn.com/soccer/report/_/gameId/401882762",
           "imageUrl": "https://a.espncdn.com/photo/2026/1219/r1762102_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-19T22:24:43Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50829251/osasuna-vs-villarreal-game-highlights",
-          "title": "Osasuna vs. Villarreal - Game Highlights",
-          "description": "Watch the Game Highlights from Osasuna vs. Villarreal, 12/19/2026",
-          "url": "https://www.espn.com/video/clip/_/id/50829251/osasuna-vs-villarreal-game-highlights",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/fad61a40-0f38-46a9-ba87-47ed66f2b2e6/fad61a40-0f38-46a9-ba87-47ed66f2b2e6.jpg",
-          "publishedUtc": "2026-12-19T19:36:44Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -10492,7 +10492,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T23:30:06.664Z",
+      "updatedUtc": "2026-12-27T05:20:28.424Z",
       "matches": [
         {
           "id": "401875008",
@@ -12935,7 +12935,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T23:30:06.803Z",
+      "updatedUtc": "2026-12-27T05:20:28.376Z",
       "matches": [
         {
           "id": "401884733",
@@ -15148,7 +15148,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T23:30:06.572Z",
+      "updatedUtc": "2026-12-27T05:20:28.348Z",
       "matches": [
         {
           "id": "401876397",
@@ -17161,7 +17161,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-26T23:30:06.601Z",
+      "updatedUtc": "2026-12-27T05:20:28.241Z",
       "matches": [
         {
           "id": "401861118",
@@ -21062,7 +21062,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-26T23:30:06.632Z",
+      "updatedUtc": "2026-12-27T05:20:28.542Z",
       "matches": [
         {
           "id": "401933731",
@@ -23143,7 +23143,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-26T23:30:06.580Z",
+      "updatedUtc": "2026-12-27T05:20:28.210Z",
       "matches": [
         {
           "id": "760415",
@@ -26522,6 +26522,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/video/clip/_/id/50887469/a-risk-vinicius-junior-go-arsenal",
+          "title": "Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
+          "description": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
+          "url": "https://www.espn.com/video/clip/_/id/50887469/a-risk-vinicius-junior-go-arsenal",
+          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal.jpg",
+          "publishedUtc": "2026-12-26T23:59:37Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
           "title": "How USMNT's Jack McGlynn bounced back after 'worst day of my life' World Cup snub",
           "description": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
@@ -26730,16 +26740,6 @@
           "publishedUtc": "2026-12-02T08:13:24Z",
           "source": "ESPN",
           "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/47978642/lionel-messi-2026-tracker-inter-miami-argentina-games-goals-assists-stats",
-          "title": "Messi tracker: Goals, assists, key moments in 2026",
-          "description": "ESPN provides game-by-game analysis of Lionel Messi's performances for Inter Miami and Argentina.",
-          "url": "https://www.espn.com/soccer/story/_/id/47978642/lionel-messi-2026-tracker-inter-miami-argentina-games-goals-assists-stats",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1011/r1729118_1296x729_16-9.jpg",
-          "publishedUtc": "2026-11-28T04:17:12Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
