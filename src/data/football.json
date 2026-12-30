@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedUtc": "2026-12-30T05:53:26.628Z",
+  "updatedUtc": "2026-12-30T13:58:59.837Z",
   "competitions": [
     {
       "config": {
@@ -17,7 +17,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-30T05:53:26.124Z",
+      "updatedUtc": "2026-12-30T13:58:59.613Z",
       "matches": [
         {
           "id": "401915378",
@@ -2274,7 +2274,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-30T05:53:26.286Z",
+      "updatedUtc": "2026-12-30T13:58:59.624Z",
       "matches": [
         {
           "id": "401915506",
@@ -4753,7 +4753,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-30T05:53:26.344Z",
+      "updatedUtc": "2026-12-30T13:58:59.695Z",
       "matches": [
         {
           "id": "401879225",
@@ -6757,6 +6757,86 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
+          "title": "Chelsea ban players and staff from Fantasy Premier League - sources",
+          "description": "Chelsea have banned players and staff from playing Fantasy Premier League (FPL) amid concerns over team news leaks, sources have told ESPN.",
+          "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1230/r1765593_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-30T13:04:22Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
+          "title": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
+          "description": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
+          "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1226/r1764272_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-30T13:03:45Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+          "title": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+          "description": "Manchester United winger Amad Diallo will be allowed to leave in January and could move to Paris Saint-Germain. Transfer Talk has the latest.",
+          "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1108/r1743054_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-30T11:50:01Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
+          "title": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
+          "description": "Dougie Freedman, who has been linked with taking on the vacant director of football job at Manchester United, has left his role at a club in Saudi Arabia.",
+          "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1230/r1765582_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-30T12:31:15Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50918952/david-moyes-everton-man-city-transfer-market",
+          "title": "David Moyes warns Everton fans: 'Be careful what you wish for'",
+          "description": "David Moyes has warned Everton fans to be \"careful what you wish for\" after coming under pressure in recent weeks.",
+          "url": "https://www.espn.com/soccer/story/_/id/50918952/david-moyes-everton-man-city-transfer-market",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1230/r1765568_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-30T10:44:56Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+          "title": "January transfer window preview: What do Europe's big clubs need?",
+          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
+          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-30T10:57:55Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50918216/wayne-rooney-marcus-rashford-man-united",
+          "title": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
+          "description": "Wayne Rooney has said he does not believe Marcus Rashford \"wants to be\" at Manchester United and has identified Ivan Toney as the ideal January signing.",
+          "url": "https://www.espn.com/soccer/story/_/id/50918216/wayne-rooney-marcus-rashford-man-united",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1230/r1765541_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-30T08:01:12Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
+          "id": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league",
+          "title": "Ayew and crew - African players leading the Championship charge to the Premier League",
+          "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion race.",
+          "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-30T08:18:34Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50913390/manchester-city-enzo-maresca-transfers",
           "title": "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
           "description": "With Manchester City's future uncertain, Enzo Maresca may have to get more from his squad to sustain a title challenge without January signings.",
@@ -6915,86 +6995,6 @@
           "publishedUtc": "2026-12-29T17:34:12Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training",
-          "title": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
-          "description": "Mauricio Pochettino has said he will continue to be \"tough\" on his players as he looks to move Manchester United away from the relegation zone.",
-          "url": "https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1228/r1764900_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-29T20:05:34Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
-          "title": "Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
-          "description": "Wesley Fofana has apologised to Chelsea supporters after facing an angry backlash to an unauthorised interview in which he appeared to joke about the club's Carabao Cup exit.",
-          "url": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
-          "imageUrl": "https://a.espncdn.com/photo/2025/0405/r1474272_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-29T20:45:07Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50908676/declan-rice-real-madrid-marko-arnautovic",
-          "title": "Declan Rice must join Real Madrid - Marko Arnautovic",
-          "description": "Declan Rice \"needs to go to\" Real Madrid or Barcelona, according to his former teammate Marko Arnautovic.",
-          "url": "https://www.espn.com/soccer/story/_/id/50908676/declan-rice-real-madrid-marko-arnautovic",
-          "imageUrl": "https://a.espncdn.com/photo/2025/0416/r1479742_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-29T20:08:06Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
-          "title": "Man United's January transfer window: Budget, needs and potential exits",
-          "description": "Man United need to address a lot of issues in January's transfer window and with limited funds. Which signings are Pochettino & Co. targeting, and which players are set to move on?",
-          "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1228/r1765051_2_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-29T14:28:09Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50899944/arsenal-mikel-arteta-premier-league-latest",
-          "title": "Arsenal's Mikel Arteta: Premier League 'more difficult now for creative players'",
-          "description": "Arsenal boss Mikel Arteta has said the Premier League is more unforgiving for attacking players than in the past.",
-          "url": "https://www.espn.com/soccer/story/_/id/50899944/arsenal-mikel-arteta-premier-league-latest",
-          "imageUrl": "https://a.espncdn.com/photo/2026/0906/r1712330_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-29T07:00:43Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
-          "title": "Olley: Don't rule out Rashford leaving Man United in January",
-          "description": "James Olley debates Marcus Rashford's future at Manchester United ahead of the January transfer window.",
-          "url": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL.jpg",
-          "publishedUtc": "2026-12-28T23:08:12Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
-          "title": "Could Arsenal return to sign Vinícius Júnior in January?",
-          "description": "James Olley assesses Arsenal's hopes in the January transfer window.",
-          "url": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_Analysis_Could_Arsenal_return_to_sign_Vinicius_Junior_in_January_20261228_GLOBAL/dm_261228_COM_SOC_Analysis_Could_Arsenal_return_to_sign_Vinicius_Junior_in_January_20261228_GLOBAL.jpg",
-          "publishedUtc": "2026-12-28T22:50:40Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50904134/tottenham-roberto-de-zerbi-brighton-premier-league",
-          "title": "Tottenham's Roberto De Zerbi backs former club Brighton as genuine title contenders",
-          "description": "Tottenham boss and former Brighton manager Roberto De Zerbi believes his old side are genuine title contenders this season.",
-          "url": "https://www.espn.com/soccer/story/_/id/50904134/tottenham-roberto-de-zerbi-brighton-premier-league",
-          "imageUrl": "https://a.espncdn.com/photo/2026/0828/r1708096_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-28T23:10:44Z",
-          "source": "ESPN",
-          "transfer": false
         }
       ],
       "leaders": {
@@ -7012,6 +7012,18 @@
             "assists": 1
           },
           {
+            "id": "197717",
+            "name": "Dominic Calvert-Lewin",
+            "team": {
+              "id": "357",
+              "name": "Leeds United",
+              "abbreviation": "LEE",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
+            },
+            "goals": 10,
+            "assists": 2
+          },
+          {
             "id": "308524",
             "name": "Nicolas Jackson",
             "team": {
@@ -7022,18 +7034,6 @@
             },
             "goals": 10,
             "assists": 1
-          },
-          {
-            "id": "197717",
-            "name": "Dominic Calvert-Lewin",
-            "team": {
-              "id": "357",
-              "name": "Leeds United",
-              "abbreviation": "LEE",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
-            },
-            "goals": 9,
-            "assists": 2
           },
           {
             "id": "243386",
@@ -7153,7 +7153,7 @@
               "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
             },
             "goals": 6,
-            "assists": 4
+            "assists": 5
           },
           {
             "id": "265653",
@@ -7168,6 +7168,18 @@
             "assists": 3
           },
           {
+            "id": "387655",
+            "name": "Charalambos Kostoulas",
+            "team": {
+              "id": "331",
+              "name": "Brighton & Hove Albion",
+              "abbreviation": "BHA",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+            },
+            "goals": 6,
+            "assists": 2
+          },
+          {
             "id": "243364",
             "name": "Marcus Tavernier",
             "team": {
@@ -7178,18 +7190,6 @@
             },
             "goals": 6,
             "assists": 1
-          },
-          {
-            "id": "387655",
-            "name": "Charalambos Kostoulas",
-            "team": {
-              "id": "331",
-              "name": "Brighton & Hove Albion",
-              "abbreviation": "BHA",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
-            },
-            "goals": 5,
-            "assists": 2
           },
           {
             "id": "203669",
@@ -7446,6 +7446,18 @@
             "assists": 5
           },
           {
+            "id": "132659",
+            "name": "Pascal Gross",
+            "team": {
+              "id": "331",
+              "name": "Brighton & Hove Albion",
+              "abbreviation": "BHA",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+            },
+            "goals": 6,
+            "assists": 5
+          },
+          {
             "id": "256115",
             "name": "Pedro Neto",
             "team": {
@@ -7492,18 +7504,6 @@
             },
             "goals": 0,
             "assists": 5
-          },
-          {
-            "id": "132659",
-            "name": "Pascal Gross",
-            "team": {
-              "id": "331",
-              "name": "Brighton & Hove Albion",
-              "abbreviation": "BHA",
-              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
-            },
-            "goals": 6,
-            "assists": 4
           },
           {
             "id": "296395",
@@ -7741,7 +7741,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-30T05:53:26.393Z",
+      "updatedUtc": "2026-12-30T13:58:59.785Z",
       "matches": [
         {
           "id": "401882791",
@@ -9125,6 +9125,26 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50909074/disney-laliga-espn",
+          "title": "Disney+ to show every LaLiga match in UK and Ireland",
+          "description": "Disney+ will be the home of every LaLiga match in the UK and Ireland from January, with all games available to watch live on ESPN on Disney+ at no extra cost to subscribers.",
+          "url": "https://www.espn.com/soccer/story/_/id/50909074/disney-laliga-espn",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1230/r1765554_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-30T10:42:12Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
+          "id": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+          "title": "January transfer window preview: What do Europe's big clubs need?",
+          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
+          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-30T10:57:55Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50908728/lamine-yamal-barcelona-jorge-mendes",
           "title": "Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
           "description": "Lamine Yamal will spend his whole career at Barcelona because the Spanish champions will never let him leave, the player's agent has said.",
@@ -9341,26 +9361,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50837641/rayo-vallecano-vs-malaga-game-highlights",
           "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/7b25bca5-8dbb-4afd-8b49-dab170c9d11a/7b25bca5-8dbb-4afd-8b49-dab170c9d11a.jpg",
           "publishedUtc": "2026-12-20T15:06:03Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50831566/barcelona-goalkeeper-joan-garcia-broken-nose-cubarsi",
-          "title": "Barcelona keeper Joan García suffers broken nose after collision with Cubarsí",
-          "description": "Barcelona coach Hansi Flick confirmed goalkeeper Joan García broke his nose in Saturday's 3-0 LaLiga win over Real Sociedad at Spotify Camp Nou.",
-          "url": "https://www.espn.com/soccer/story/_/id/50831566/barcelona-goalkeeper-joan-garcia-broken-nose-cubarsi",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1219/r1762142_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-19T23:28:22Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/video/clip/_/id/50831316/raphinha-scores-quick-fire-double-10-man-barcelona-win",
-          "title": "Raphinha scores quick-fire double as 10-man Barcelona win",
-          "description": "Raphinha's double and a stunner from Joao Cancelo power 10-man Barcelona to the win over Real Sociedad.",
-          "url": "https://www.espn.com/video/clip/_/id/50831316/raphinha-scores-quick-fire-double-10-man-barcelona-win",
-          "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/dm_261219_Raphinha_scores_quick-fire_double_as_10-man_Barcelona_beat_Real_Sociedad/dm_261219_Raphinha_scores_quick-fire_double_as_10-man_Barcelona_beat_Real_Sociedad.jpg",
-          "publishedUtc": "2026-12-19T22:52:16Z",
           "source": "ESPN",
           "transfer": false
         }
@@ -10107,7 +10107,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-30T05:53:26.483Z",
+      "updatedUtc": "2026-12-30T13:58:59.837Z",
       "matches": [
         {
           "id": "401875004",
@@ -11419,6 +11419,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+          "title": "January transfer window preview: What do Europe's big clubs need?",
+          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
+          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-30T10:57:55Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50894487/summer-free-agents-january-transfer-window",
           "title": "Which summer free agents should top clubs look to sign in January?",
           "description": "Players with expiring contracts can sign with a new club starting Jan. 1. Who are the stars set to enter the free agency pool, and which teams would fit them best?",
@@ -11645,16 +11655,6 @@
           "url": "https://www.espn.com/soccer/story/_/id/50661558/transfer-rumors-news-bayern-munich-liverpool-rio-ngumoha",
           "imageUrl": "https://a.espncdn.com/photo/2026/1202/r1754748_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-02T23:03:05Z",
-          "source": "ESPN",
-          "transfer": true
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-          "title": "January transfer window preview: What do Europe's big clubs need?",
-          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
-          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-02T09:12:07Z",
           "source": "ESPN",
           "transfer": true
         }
@@ -12406,7 +12406,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-30T05:53:26.580Z",
+      "updatedUtc": "2026-12-30T13:58:59.666Z",
       "matches": [
         {
           "id": "401884720",
@@ -13588,6 +13588,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+          "title": "January transfer window preview: What do Europe's big clubs need?",
+          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
+          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-30T10:57:55Z",
+          "source": "ESPN",
+          "transfer": true
+        },
+        {
           "id": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
           "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
           "description": "Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest.",
@@ -13806,16 +13816,6 @@
           "publishedUtc": "2026-12-02T17:52:04Z",
           "source": "ESPN",
           "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-          "title": "January transfer window preview: What do Europe's big clubs need?",
-          "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
-          "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-          "imageUrl": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-02T09:12:07Z",
-          "source": "ESPN",
-          "transfer": true
         },
         {
           "id": "https://www.espn.com/soccer/story/_/id/50654968/bayern-munich-kimmich-3-game-bundesliga-ban-hair-pull",
@@ -14571,7 +14571,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-30T05:53:26.587Z",
+      "updatedUtc": "2026-12-30T13:58:59.644Z",
       "matches": [
         {
           "id": "401876392",
@@ -16512,7 +16512,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2395.png",
         "transfers": false
       },
-      "updatedUtc": "2026-12-30T05:53:26.480Z",
+      "updatedUtc": "2026-12-30T13:58:59.574Z",
       "matches": [
         {
           "id": "401861118",
@@ -20413,7 +20413,7 @@
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/19.png",
         "transfers": true
       },
-      "updatedUtc": "2026-12-30T05:53:26.628Z",
+      "updatedUtc": "2026-12-30T13:58:59.776Z",
       "matches": [
         {
           "id": "401933727",
@@ -22374,7 +22374,7 @@
         "transfers": false,
         "archiveHref": "/world-cup"
       },
-      "updatedUtc": "2026-12-30T05:53:26.577Z",
+      "updatedUtc": "2026-12-30T13:58:59.583Z",
       "matches": [
         {
           "id": "760415",
@@ -25753,6 +25753,16 @@
       ],
       "news": [
         {
+          "id": "https://www.espn.com/soccer/story/_/id/50918646/lautaro-martinez-world-cup-winner-england-diego-maradona",
+          "title": "Lautaro Martínez: World Cup winner vs. England will be remembered alongside Maradona",
+          "description": "Argentina striker Lautaro Martínez has compared his World Cup goal against England to a famous strike from Diego Maradona back in 1986.",
+          "url": "https://www.espn.com/soccer/story/_/id/50918646/lautaro-martinez-world-cup-winner-england-diego-maradona",
+          "imageUrl": "https://a.espncdn.com/photo/2026/1230/r1765552_1296x729_16-9.jpg",
+          "publishedUtc": "2026-12-30T10:30:08Z",
+          "source": "ESPN",
+          "transfer": false
+        },
+        {
           "id": "https://www.espn.com/video/clip/_/id/50910019/balogun-red-card-controversy-impacted-usmnt-negatively",
           "title": "Pochettino: Balogun red card controversy impacted USMNT negatively",
           "description": "Former USMNT head coach Mauricio Pochettino believes the controversy following Folarin Balogun's red card against Bosnia and Herzegovina in the 2026 FIFA World Cup Impacted the team 'negatively'.",
@@ -25959,16 +25969,6 @@
           "url": "https://www.espn.com/espn/story/_/id/50778264/former-fifa-nba-execs-real-madrid-external-advisor-unite-fight-stadium-decay-africa",
           "imageUrl": "https://a.espncdn.com/photo/2017/0729/r237513_1296x729_16-9.jpg",
           "publishedUtc": "2026-12-14T10:27:58Z",
-          "source": "ESPN",
-          "transfer": false
-        },
-        {
-          "id": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
-          "title": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
-          "description": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
-          "url": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
-          "imageUrl": "https://a.espncdn.com/photo/2026/0729/r1695066_1296x729_16-9.jpg",
-          "publishedUtc": "2026-12-11T18:28:06Z",
           "source": "ESPN",
           "transfer": false
         }
